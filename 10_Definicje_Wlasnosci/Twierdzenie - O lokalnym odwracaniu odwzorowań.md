@@ -71,3 +71,7 @@ powiązane:
 >    $$J_f(r, \alpha) = \begin{bmatrix} \cos\alpha & -r\sin\alpha \\ \sin\alpha & r\cos\alpha \end{bmatrix} \implies J_f\!\left(2, \frac{\pi}{6}\right) = \begin{bmatrix} \frac{\sqrt{3}}{2} & -1 \\ \frac{1}{2} & \sqrt{3} \end{bmatrix}$$
 > 3. Wyznacznik: $\det J_f\!\left(2, \frac{\pi}{6}\right) = \frac{3}{2} - \left(-\frac{1}{2}\right) = 2 \neq 0 \implies$ w otoczeniu $(\sqrt{3}, 1)$ istnieje odwzorowanie odwrotne $g = f^{-1}$ klasy $C^1$ oraz:
 >    $$J_g(\sqrt{3}, 1) = \left[J_f\!\left(2, \frac{\pi}{6}\right)\right]^{-1} = \frac{1}{2} \begin{bmatrix} \sqrt{3} & 1 \\ -\frac{1}{2} & \frac{\sqrt{3}}{2} \end{bmatrix} = \begin{bmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} \\ -\frac{1}{4} & \frac{\sqrt{3}}{4} \end{bmatrix}$$
+
+---
+
+← [[Twierdzenie - O funkcji uwikłanej|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Obliczanie pochodnych kierunkowych z definicji|Następna]] →

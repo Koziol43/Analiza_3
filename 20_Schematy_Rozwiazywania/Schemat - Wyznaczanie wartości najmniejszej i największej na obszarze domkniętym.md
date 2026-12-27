@@ -19,6 +19,11 @@ flowchart TD
     B --> C["Krok 2: GŁADKIE KRAWĘDZIE BRZEGU<br/>sparametryzuj każdy odcinek/łuk<br/>do funkcji 1 zmiennej $$g_k(t)$$"]
     C --> D["Krok 3: WIERZCHOŁKI BRZEGU<br/>wypisz wszystkie punkty<br/>załamania brzegu"]
     D --> E["Oblicz wartości $$f$$ we WSZYSTKICH<br/>zebranych kandydatach<br/>i wybierz $$\min$$ oraz $$\max$$"]
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,B,C,D,E start
 ```
 
 <svg viewBox="0 0 340 175" style="max-width: 100%; height: auto; display: block; margin: 0.5rem auto;">
@@ -78,3 +83,7 @@ flowchart TD
 > 5. **Porównanie i odpowiedź:**
 >    - **Wartość największa:** $f_{\max} = \mathbf{7}$ w punkcie $(1, 2)$.
 >    - **Wartość najmniejsza:** $f_{\min} = \mathbf{-61}$ w punkcie $(9, 0)$.
+
+---
+
+← [[Schemat - Znajdowanie ekstremów lokalnych funkcji|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Wyznaczanie ekstremów warunkowych|Następna]] →

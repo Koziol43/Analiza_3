@@ -33,6 +33,29 @@ powiązane:
 > **3. Twierdzenie Fubiniego na zbiorze mierzalnym $A \subseteq X \times Y$:**
 > Niech $A$ będzie mierzalny w sensie Jordana, $f: A \to \mathbb{R}$ całkowalna (w szczególności **ciągła i ograniczona** na $A$), cięcie $A_x = \{y \in Y : (x, y) \in A\}$ oraz rzut $A_1 = \{x \in X : A_x \neq \emptyset\}$. Jeśli dla każdego $x \in X$ zbiór $A_x$ jest mierzalny oraz $A_1$ jest mierzalny, to:
 > $$\int_A f(z)\,dz = \int_{A_1} \left(\int_{A_x} f(x, y)\,dy\right) dx$$
+
+<svg viewBox="0 0 360 175" style="max-width: 100%; height: auto; display: block; margin: 0.5rem auto;">
+  <defs>
+    <marker id="arr-fub" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L6,3 z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <line x1="78" y1="132" x2="78" y2="18" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-fub)"/>
+  <line x1="78" y1="132" x2="318" y2="132" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-fub)"/>
+  <line x1="78" y1="132" x2="28" y2="164" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-fub)"/>
+  <polygon points="104,142 252,142 288,118 140,118" fill="#4ea8de" fill-opacity="0.16" stroke="#4ea8de" stroke-width="1.8"/>
+  <path d="M 104,76 Q 178,42 252,66 L 288,42 Q 214,18 140,52 Z" fill="#4ea8de" fill-opacity="0.22" stroke="#4ea8de" stroke-width="1.8"/>
+  <line x1="104" y1="142" x2="104" y2="76" stroke="#4ea8de" stroke-width="1.4"/>
+  <line x1="252" y1="142" x2="252" y2="66" stroke="#4ea8de" stroke-width="1.4"/>
+  <line x1="288" y1="118" x2="288" y2="42" stroke="#4ea8de" stroke-width="1.4"/>
+  <polygon points="172,142 208,118 208,40 172,62" fill="#f97316" fill-opacity="0.34" stroke="#f97316" stroke-width="2.2"/>
+  <text x="84" y="23" fill="currentColor" font-size="11">z</text>
+  <text x="313" y="125" fill="currentColor" font-size="11">x</text>
+  <text x="20" y="166" fill="currentColor" font-size="11">y</text>
+  <text x="166" y="158" fill="#f97316" font-size="11" font-weight="bold">ustalone x</text>
+  <text x="214" y="76" fill="#f97316" font-size="11" font-weight="bold">plaster A(x)</text>
+  <text x="148" y="26" fill="#4ea8de" font-size="11">z = f(x, y)</text>
+</svg>
 >
 > **4. Wniosek dla zbiorów normalnych w $\mathbb{R}^2$ ($f \in C(D)$):**
 > - **Normalny względem $OX$** ($a \leqslant x \leqslant b, \; \varphi(x) \leqslant y \leqslant \psi(x)$):
@@ -75,3 +98,7 @@ powiązane:
 > &= \int_0^{\pi/2} \left[ \frac{x^3}{3}y + \cos x \cos y \right]_{x=0}^{x=\pi} dy \\
 > &= \int_0^{\pi/2} \left( \frac{\pi^3}{3}y - 2\cos y \right) dy = \left[ \frac{\pi^3}{6}y^2 - 2\sin y \right]_0^{\pi/2} = \frac{\pi^5}{24} - 2
 > \end{aligned}$$
+
+---
+
+← [[Definicja - Miara Jordana i zastosowania geometryczne całek|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Twierdzenie - O zamianie zmiennych w całce wielokrotnej|Następna]] →

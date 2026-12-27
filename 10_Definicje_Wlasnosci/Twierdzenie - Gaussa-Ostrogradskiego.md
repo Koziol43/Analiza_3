@@ -77,3 +77,7 @@ powiązane:
 > 2. Dywergencja: $\operatorname{div} F = 3x^2 + 3y^2 + 3z^2 = 3(x^2 + y^2 + z^2)$.
 > 3. Całka potrójna po kuli $V = \{x^2 + y^2 + z^2 \leqslant R^2\}$ we współrzędnych sferycznych (jakobian $r^2\sin\theta$):
 >    $$\iiint_V 3(x^2 + y^2 + z^2) \, dV = \int_0^{2\pi} d\varphi \int_0^\pi \sin\theta \, d\theta \int_0^R 3r^2 \cdot r^2 \, dr = 2\pi \cdot 2 \cdot \frac{3}{5} R^5 = \mathbf{\frac{12\pi}{5} R^5}$$
+
+---
+
+← [[Definicja - Całka powierzchniowa zorientowana|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Twierdzenie - Stokesa|Następna]] →

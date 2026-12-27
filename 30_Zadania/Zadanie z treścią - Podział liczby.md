@@ -55,3 +55,7 @@ powiązane:
 > Jeśli którakolwiek z czterech liczb (np. $t$) jest równa $0$, to suma trzech pozostałych wynosi $8$, a suma ich kwadratów jest z nierówności między średnimi nie mniejsza niż $\frac{8^2}{3} = 21\frac{1}{3} > 16$ (lub równoważnie: $f$ jest funkcją ściśle wypukłą, więc jedyne minimum lokalne we wnętrzu jest minimum globalnym).
 >
 > **Odpowiedź:** Liczbę $8$ należy rozłożyć na sumę czterech równych liczb: **$2 + 2 + 2 + 2$** (najmniejsza suma kwadratów wynosi **$16$**).
+
+---
+
+← [[Schemat - Wyznaczanie ekstremów warunkowych|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Zadanie z treścią - Paczka kurierska|Następna]] →

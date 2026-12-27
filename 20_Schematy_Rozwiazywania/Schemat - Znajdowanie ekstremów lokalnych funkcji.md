@@ -24,6 +24,14 @@ flowchart TD
     E -->|"Naprzemiennie od $$-$$:<br/>$$M_1 \lt 0,\, M_2 \gt 0,\, \dots$$"| G["MAKSIMUM lokalne właściwe"]
     E -->|"Znaki inne i wszystkie $$\neq 0$$"| H["BRAK ekstremum<br/>(punkt siodłowy)"]
     E -->|"Którykolwiek $$M_i = 0$$"| I["Nierozstrzygalne!<br/>Zbadaj znak $$f(x) - f(P_k)$$<br/>z definicji w otoczeniu $$P_k$$"]
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,B,C,D start
+    class E dec
+    class F,G ok
+    class H,I warn
 ```
 
 > [!abstract] Procedura 5 kroków (2D i 3D)
@@ -58,3 +66,7 @@ flowchart TD
 >   3. **Minory wiodące:**
 >      $$M_1 = -4 < 0, \qquad M_2 = \det\begin{bmatrix} -4 & 4 \\ 4 & -2 \end{bmatrix} = 8 - 16 = -8 < 0, \qquad M_3 = (-8)\cdot(-2) = 16 > 0$$
 >      Układ znaków $(-, -, +)$ oznacza macierz **nieokreśloną** $\implies$ funkcja **nie ma ekstremów lokalnych**.
+
+---
+
+← [[Definicja - Wartość najmniejsza i największa funkcji na zbiorze|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Wyznaczanie wartości najmniejszej i największej na obszarze domkniętym|Następna]] →

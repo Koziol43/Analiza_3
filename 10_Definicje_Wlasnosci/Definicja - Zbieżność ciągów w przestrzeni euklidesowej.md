@@ -53,3 +53,7 @@ powiązane:
 > [!example]- Przykłady zbieżności i rozbieżności
 > - **Zbieżny:** $x^{(n)} = \left(\dfrac{2n + 1}{n}, \; \dfrac{\sin n}{n}, \; e^{-n}\right) \xrightarrow{n \to \infty} (2, 0, 0)$, ponieważ granice po współrzędnych wynoszą kolejno $2$, $0$ i $0$.
 > - **Rozbieżny:** $y^{(n)} = \left(\dfrac{1}{n}, \; (-1)^n\right)$ jest rozbieżny, ponieważ druga współrzędna nie ma granicy.
+
+---
+
+← [[Definicja - Iloczyn skalarny|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Zbiory otwarte, domknięte i zwarte|Następna]] →

@@ -78,3 +78,7 @@ powiązane:
 > - **Całka $\int_L x^2 y \, ds$**, gdzie $L$ to górny półokrąg $x^2 + y^2 = R^2$, $y \geqslant 0$:
 >   - Parametryzacja: $\gamma(t) = (R\cos t, \, R\sin t)$, $t \in [0, \pi]$, skąd $\|\gamma'(t)\| = R$.
 >   - $\int_L x^2 y \, ds = \int_0^\pi (R^2\cos^2 t)(R\sin t) \cdot R \, dt = R^4 \left[-\dfrac{\cos^3 t}{3}\right]_0^\pi = \mathbf{\dfrac{2}{3}R^4}$.
+
+---
+
+← [[Zadanie - Objętość bryły we współrzędnych walcowych i sferycznych|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Pole wektorowe, dywergencja, rotacja i strumień|Następna]] →

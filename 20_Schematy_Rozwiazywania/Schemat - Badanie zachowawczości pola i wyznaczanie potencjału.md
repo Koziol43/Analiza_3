@@ -23,6 +23,14 @@ flowchart TD
     E -->|Tak| F["Pole JEST zachowawcze!<br/>Wyznacz potencjał $$\varphi$$<br/>przez kolejne całkowanie"]
     E -->|Nie| G["Sprawdź całkę po pętli<br/>wokół dziury lub próbuj<br/>jawnie zbudować $$\varphi$$ na $$U$$"]
     F --> H["Oblicz całkę wzorem:<br/>$$\int_L \langle F, d\gamma \rangle = \varphi(B) - \varphi(A)$$"]
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,B,G,H start
+    class C,E dec
+    class F ok
+    class D warn
 ```
 
 > [!abstract] Algorytm wyznaczania potencjału $\varphi(x, y, z)$ w 4 krokach (dla $F = (P, Q, R)$)
@@ -57,3 +65,7 @@ flowchart TD
 >    - $\varphi_y = x e^y + x^2 + C_1'(y) = x e^y + x^2 - 3y^2 \implies C_1'(y) = -3y^2 \implies C_1(y) = -y^3 + C$.
 >    - Zatem $\varphi(x, y) = x e^y + x^2 y - y^3$.
 > 4. Całka: $\varphi(2, 0) - \varphi(0, 1) = (2 \cdot 1 + 0 - 0) - (0 + 0 - 1) = 2 - (-1) = \mathbf{3}$.
+
+---
+
+← [[Schemat - Obliczanie całek krzywoliniowych pierwszego i drugiego rodzaju|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Obliczanie całek powierzchniowych|Następna]] →

@@ -21,6 +21,14 @@ flowchart TD
     C --> E{"Czy granice dla $$t \to 0^+$$<br/>i $$t \to 0^-$$ są równe i skończone?"}
     E -->|"Tak"| F["Pochodna istnieje<br/>i wynosi $$L \in \mathbb{R}$$"]
     E -->|"Nie"| G["Pochodna kierunkowa<br/>NIE ISTNIEJE"]
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,C,D start
+    class B,E dec
+    class F ok
+    class G warn
 ```
 
 > [!abstract] Porównanie dwóch metod (Lista 2, zad. 1 vs zad. 6)
@@ -57,3 +65,7 @@ flowchart TD
 >      $$\frac{\partial f}{\partial x} = \frac{-1}{z + y}, \qquad \frac{\partial f}{\partial y} = \frac{x - z}{(z + y)^2}, \qquad \frac{\partial f}{\partial z} = \frac{x + y}{(z + y)^2}$$
 >   3. $\nabla f(1, 0, -3) = \left(\dfrac{1}{3}, \dfrac{4}{9}, \dfrac{1}{9}\right) = \left(\dfrac{3}{9}, \dfrac{4}{9}, \dfrac{1}{9}\right)$.
 >   4. $\dfrac{\partial f}{\partial h}(1, 0, -3) = \dfrac{3}{9}\!\left(-\dfrac{6}{7}\right) + \dfrac{4}{9}\cdot\dfrac{3}{7} + \dfrac{1}{9}\!\left(-\dfrac{2}{7}\right) = \dfrac{-18 + 12 - 2}{63} = \mathbf{-\dfrac{8}{63}}$.
+
+---
+
+← [[Twierdzenie - O lokalnym odwracaniu odwzorowań|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Wyznaczanie pochodnych cząstkowych pierwszego i drugiego rzędu|Następna]] →

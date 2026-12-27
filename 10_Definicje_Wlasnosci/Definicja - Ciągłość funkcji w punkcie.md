@@ -85,3 +85,7 @@ powiązane:
 > - **Zad. 11)** Dobór parametru $a$, aby $f(x, y) = \dfrac{x^2 y^4}{x^2 + y^8}$ dla $(x, y) \neq (0, 0)$ oraz $f(0, 0) = a$ była ciągła w $\mathbb{R}^2$:
 >   - Ponieważ $0 \leqslant \dfrac{x^2}{x^2 + y^8} \leqslant 1$, mamy $0 \leqslant \dfrac{x^2 y^4}{x^2 + y^8} \leqslant y^4 \xrightarrow{(x, y) \to (0, 0)} 0$.
 >   - Z tw. o trzech funkcjach $\lim_{(x, y) \to (0, 0)} f(x, y) = 0 \implies$ ciągłość zachodzi dla **$a = 0$**.
+
+---
+
+← [[Definicja - Granica funkcji w sensie Cauchy'ego|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Wyznaczanie i rysowanie dziedziny funkcji w układzie współrzędnych|Następna]] →

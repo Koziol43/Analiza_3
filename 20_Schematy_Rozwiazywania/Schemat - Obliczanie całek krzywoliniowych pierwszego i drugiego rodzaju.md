@@ -23,6 +23,13 @@ flowchart TD
     D -->|"Tak"| E["SKRÓT: wyznacz potencjał $$\varphi$$<br/>i policz $$\varphi(B) - \varphi(A)$$<br/>(dla pętli zamkniętej wynik $$= 0$$)"]
     D -->|"Nie, ale krzywa $$L$$ jest ZAMKNIĘTA"| F["Sprawdź twierdzenie Greena (2D)<br/>lub twierdzenie Stokesa (3D)"]
     D -->|"Nie (krzywa otwarta lub prosta)"| G["Krok 1: Sparametryzuj $$\gamma(t)$$ ZGODNIE z kierunkiem $$L$$<br/>Krok 2: Podstaw $$x(t), y(t), z(t)$$ i $$dx = x'(t)\,dt$$ itp.<br/>Krok 3: Oblicz $$\int_a^b \langle F(\gamma(t)), \gamma'(t) \rangle\,dt$$"]
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,C,G start
+    class B,D dec
+    class E,F ok
 ```
 
 > [!abstract] Porównanie obu rodzajów całek krzywoliniowych
@@ -49,3 +56,7 @@ flowchart TD
 >   $$\int_0^1 t \sqrt{1 + 4t^2} \, dt = \left[ \frac{1}{12}(1 + 4t^2)^{3/2} \right]_0^1 = \mathbf{\frac{5\sqrt{5} - 1}{12}}$$
 > - **Całka II rodzaju** $\int_L y \, dx + x^2 \, dy$:
 >   $$\int_0^1 \big( t^2 \cdot 1 + t^2 \cdot 2t \big) \, dt = \int_0^1 (t^2 + 2t^3) \, dt = \frac{1}{3} + \frac{1}{2} = \mathbf{\frac{5}{6}}$$
+
+---
+
+← [[Twierdzenie - Stokesa|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Badanie zachowawczości pola i wyznaczanie potencjału|Następna]] →

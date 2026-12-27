@@ -59,3 +59,7 @@ powiązane:
 > Rozważamy $f$ na domkniętym trójkącie $\overline{D} = \{(a, b) \in \mathbb{R}^2 : a \leqslant p, \; b \leqslant p, \; a + b \geqslant p\}$. Ponieważ $\overline{D}$ jest zwarty, a $f$ ciągła, z Twierdzenia Weierstrassa osiąga na $\overline{D}$ wartość największą. Na całym brzegu $\partial \overline{D}$ zachodzi $f = 0$, a we wnętrzu $f > 0$, więc maksimum globalne osiągane jest w jedynym punkcie stacjonarnym $P_0$.
 >
 > **Odpowiedź:** Spośród wszystkich trójkątów o obwodzie $2p$ największe pole ma **trójkąt równoboczny** o boku długości **$a = b = c = \dfrac{2}{3}p$** (jego pole wynosi $P_{\max} = \dfrac{\sqrt{3}}{9}p^2$).
+
+---
+
+← [[Zadanie z treścią - Minimalna odległość|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Kostka N-wymiarowa i jej objętość|Następna]] →

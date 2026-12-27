@@ -39,3 +39,7 @@ powiązane:
 > [!example]- Dowód nieistotności zbioru przeliczalnego $A = \{a_1, a_2, \dots\} \subset \mathbb{R}^N$ oraz brak mierzalności $\mathbb{Q} \cap [0, 1]$
 > - **Nieistotność zbioru przeliczalnego:** ustalmy $\varepsilon > 0$. Każdy punkt $a_k$ pokrywamy kostką $C_k$ o środku w $a_k$ i objętości $\lvert C_k \rvert = \dfrac{\varepsilon}{2^{k+1}}$. Wówczas $A \subseteq \bigcup_{k=1}^{\infty} C_k$ oraz $\sum_{k=1}^{\infty} \lvert C_k \rvert = \dfrac{\varepsilon}{2} < \varepsilon \implies A$ jest **nieistotny**.
 > - **Brak mierzalności w sensie Jordana zbioru $B = \mathbb{Q} \cap [0, 1]$:** dla każdego podziału odcinka $[0, 1]$ na każdym podprzedziale funkcja $\chi_B$ przyjmuje zarówno $0$, jak i $1$, więc całka dolna wynosi $0$, a górna $1$ ($0 \neq 1 \implies B$ nie jest mierzalny w sensie Jordana).
+
+---
+
+← [[Definicja - Kostka N-wymiarowa i jej objętość|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Zbiór normalny i regularny|Następna]] →

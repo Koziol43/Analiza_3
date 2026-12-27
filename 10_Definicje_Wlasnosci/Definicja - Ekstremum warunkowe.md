@@ -76,3 +76,7 @@ powiązane:
 > 2. **Funkcja Lagrange'a:** $L(x, y, \lambda) = x + y + \lambda(x^2 + y^2 - 2)$.
 >    $$\begin{cases} 1 + 2\lambda x = 0 \implies x = -\frac{1}{2\lambda} \\ 1 + 2\lambda y = 0 \implies y = -\frac{1}{2\lambda} \\ x^2 + y^2 = 2 \end{cases} \implies \frac{1}{4\lambda^2} + \frac{1}{4\lambda^2} = 2 \implies \lambda = \pm\frac{1}{2}$$
 > 3. **Kandydaci i rozstrzygnięcie:** dla $\lambda = -\frac{1}{2}$ mamy $P_1(1, 1)$ ($f = 2$, maksimum warunkowe), a dla $\lambda = \frac{1}{2}$ mamy $P_2(-1, -1)$ ($f = -2$, minimum warunkowe — okrąg $H$ jest zwarty, więc z Tw. Weierstrassa to ekstrema globalne na $H$).
+
+---
+
+← [[Definicja - Ekstremum lokalne|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Wartość najmniejsza i największa funkcji na zbiorze|Następna]] →

@@ -53,3 +53,7 @@ powiązane:
 > - $f_x = 2x e^{3y} + y\cos(xy) \implies f_{xy} = 6x e^{3y} + \cos(xy) - xy\sin(xy)$,
 > - $f_y = 3x^2 e^{3y} + x\cos(xy) \implies f_{yx} = 6x e^{3y} + \cos(xy) - xy\sin(xy)$.
 > Zgodność $f_{xy} = f_{yx}$ potwierdza poprawność różniczkowania.
+
+---
+
+← [[Definicja - Pochodna cząstkowa|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Gradient funkcji|Następna]] →

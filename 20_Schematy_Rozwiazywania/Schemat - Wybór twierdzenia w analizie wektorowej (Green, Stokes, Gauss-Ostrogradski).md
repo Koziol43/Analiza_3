@@ -30,6 +30,13 @@ flowchart TD
     I -->|Nie| K{"Czy pole ma postać $$\operatorname{rot} G$$?"}
     K -->|Tak| L["TWIERDZENIE STOKESA:<br/>zamień na prostszy płat lub brzeg $$\partial\Sigma$$"]
     K -->|Nie| M["Licz bezpośrednio ze wzoru na płat"]
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,H,M start
+    class B,C,E,I,K dec
+    class D,F,G,J,L ok
 ```
 
 > [!abstract] Szybka tabela porównawcza czterech głównych narzędzi
@@ -62,3 +69,7 @@ flowchart TD
 > 4. Strumień przez wieczko $\Sigma_0$ ($z = 0$, $\vec{n}_0 = (0, 0, -1)$):
 >    $$\langle F(x, y, 0), (0, 0, -1) \rangle = -0^2 = 0 \implies \iint_{\Sigma_0} \langle F, \vec{n}_0 \rangle \, dS = 0$$
 > 5. Wynik: $\iint_\Sigma \langle F, \vec{n} \rangle \, dS = \dfrac{11\pi}{6} - 0 = \mathbf{\dfrac{11\pi}{6}}$.
+
+---
+
+← [[Schemat - Obliczanie całek powierzchniowych|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Zadanie - Całka krzywoliniowa i potencjał pola zachowawczego|Następna]] →

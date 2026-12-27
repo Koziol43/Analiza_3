@@ -97,3 +97,7 @@ powiązane:
 >   - **a)** $\operatorname{rot} F = (0, 0, 2)$, płaski dysk $z = 3, \; x^2 + y^2 \leqslant 4$ z $\vec{n} = (0, 0, 1) \implies \iint_D 2 \, dx \, dy = 2 \cdot 4\pi = \mathbf{8\pi}$.
 >   - **b)** $\operatorname{rot} F = (-2, -2, -2)$, płaski płat $z = 1 - x$ nad kołem $D = \{x^2 + y^2 \leqslant 1\}$ z wektorem normalnym w górę $\vec{N} = (1, 0, 1)$.
 >     $\langle \operatorname{rot} F, \vec{N} \rangle = -2 - 2 = -4 \implies \iint_D (-4) \, dx \, dy = \mathbf{-4\pi}$.
+
+---
+
+← [[Listy zadań|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]]

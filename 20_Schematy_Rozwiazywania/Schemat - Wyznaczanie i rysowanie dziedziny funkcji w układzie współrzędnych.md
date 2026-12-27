@@ -21,6 +21,12 @@ flowchart TD
     C -->|"$$\lt,\, \gt,\, \neq$$"| E["Narysuj brzeg<br/>LINIĄ PRZERYWANĄ"]
     D --> F["Wyklucz pojedyncze punkty<br/>pustym kółkiem i zakreskuj<br/>obszar (test punktu)"]
     E --> F
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,B,D,E,F start
+    class C dec
 ```
 
 <svg viewBox="0 0 360 175" style="max-width: 100%; height: auto; display: block; margin: 0.5rem auto;">
@@ -92,3 +98,7 @@ flowchart TD
 >   $$\begin{cases} 3 - x^2 > 0 \iff -\sqrt{3} < x < \sqrt{3} \\ y^2 - 5 > 0 \iff y < -\sqrt{5} \;\lor\; y > \sqrt{5} \end{cases}$$
 >   $$D_f = \{(x, y) \in \mathbb{R}^2 : -\sqrt{3} < x < \sqrt{3} \;\land\; (y < -\sqrt{5} \lor y > \sqrt{5})\}$$
 >   *Rysunek:* cztery proste $x = \pm\sqrt{3}$ i $y = \pm\sqrt{5}$ **linią przerywaną**, zakreskowane dwa otwarte półpasy (górny i dolny) wewnątrz pasa $-\sqrt{3} < x < \sqrt{3}$.
+
+---
+
+← [[Definicja - Ciągłość funkcji w punkcie|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Szkicowanie wykresów na podstawie poziomic|Następna]] →

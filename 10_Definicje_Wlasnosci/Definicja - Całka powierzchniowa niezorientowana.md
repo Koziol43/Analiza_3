@@ -54,3 +54,7 @@ powiązane:
 > [!example]- Obliczenie całki $\iint_\Sigma z \, dS$ po górnej półsferze $x^2 + y^2 + z^2 = R^2, \; z \geqslant 0$
 > Parametryzacja: $\theta \in \left[0, \frac{\pi}{2}\right]$, $\varphi \in [0, 2\pi]$, $z = R\cos\theta$, $dS = R^2\sin\theta \, d\theta \, d\varphi$.
 > $$\iint_\Sigma z \, dS = \int_0^{2\pi} \left( \int_0^{\pi/2} (R\cos\theta) \cdot R^2 \sin\theta \, d\theta \right) d\varphi = 2\pi R^3 \left[ \frac{\sin^2\theta}{2} \right]_0^{\pi/2} = \mathbf{\pi R^3}$$
+
+---
+
+← [[Definicja - Płat powierzchniowy, powierzchnia i orientacja|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Całka powierzchniowa zorientowana|Następna]] →

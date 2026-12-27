@@ -82,3 +82,7 @@ powiązane:
 > - Parametryzacja zgodna: $\gamma(t) = (\cos t, \sin t)$, $t \in [0, 2\pi]$, $\gamma'(t) = (-\sin t, \cos t)$.
 > - $\langle F(\gamma(t)), \gamma'(t) \rangle = (-\sin t)(-\sin t) + (\cos t)(\cos t) = \sin^2 t + \cos^2 t = 1$.
 > - Wynik: $\int_0^{2\pi} 1 \, dt = \mathbf{2\pi}$ (dla orientacji przeciwnej wynik wynosiłby $-2\pi$).
+
+---
+
+← [[Definicja - Pole wektorowe, dywergencja, rotacja i strumień|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Pole wektorowe zachowawcze i potencjał|Następna]] →

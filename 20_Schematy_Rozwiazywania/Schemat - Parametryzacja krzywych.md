@@ -66,3 +66,7 @@ powiązane:
 >   $$r(t) = (t, \; 1 - t^2), \quad t \in [-1, 1]$$
 > - **Zad. 4a (szkic $r(t) = (2 - 3t, -4t)$, $t \in [-\frac{1}{2}, \frac{1}{2}]$):**
 >   Funkcje liniowe $\implies$ odcinek od punktu $r\left(-\frac{1}{2}\right) = \left(\frac{7}{2}, 2\right)$ do $r\left(\frac{1}{2}\right) = \left(\frac{1}{2}, -2\right)$, przechodzący przez $(2, 0)$ dla $t = 0$.
+
+---
+
+← [[Definicja - Zbiory otwarte, domknięte i zwarte|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Badanie zbieżności ciągów w przestrzeni euklidesowej|Następna]] →

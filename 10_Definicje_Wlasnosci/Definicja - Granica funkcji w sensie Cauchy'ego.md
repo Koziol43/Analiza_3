@@ -70,3 +70,7 @@ powiązane:
 >   $$0 \leqslant \left|(x + y)\sin\frac{1}{x}\sin\frac{1}{y} - 0\right| \leqslant |x + y| \cdot 1 \cdot 1 \leqslant |x| + |y| \leqslant 2\|(x, y) - (0, 0)\|$$
 > - Dla dowolnego $\varepsilon > 0$ wystarczy przyjąć $\delta = \dfrac{\varepsilon}{2} > 0$: wówczas z $0 < \|(x, y) - (0, 0)\| < \delta$ wynika $|f(x, y) - 0| \leqslant 2\delta = \varepsilon$.
 > - **Odpowiedź:** $\lim_{(x, y) \to (0, 0)} f(x, y) = 0$.
+
+---
+
+← [[Definicja - Granica funkcji w sensie Heinego|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Ciągłość funkcji w punkcie|Następna]] →

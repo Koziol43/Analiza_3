@@ -50,3 +50,7 @@ powiązane:
 
 > [!success]- Odpowiedź końcowa
 > $I = -8\pi$.
+
+---
+
+← [[Zadanie - Twierdzenie Greena z osobliwością (obszar z dziurą)|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Zadanie - Twierdzenie Gaussa-Ostrogradskiego z domykaniem czaszy|Następna]] →

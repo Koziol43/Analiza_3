@@ -22,6 +22,12 @@ flowchart TD
     E -->|Tak| F["Zróżniczkuj $$f_x, f_y, f_z$$ ponownie<br/>i sprawdź symetrię $$f_{xy} = f_{yx}$$"]
     E -->|Nie| G["Zapisz wynik<br/>(dla klamry: w klamrze!)"]
     C --> G
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,C,D,F,G start
+    class B,E dec
 ```
 
 > [!info] Wzorce różniczkowania złożonych wyrażeń (Lista 2, zad. 3)
@@ -60,3 +66,7 @@ flowchart TD
 >   - I rząd: $f_x = 3e^{3x+4y}\cos 5z$, $\quad f_y = 4e^{3x+4y}\cos 5z$, $\quad f_z = -5e^{3x+4y}\sin 5z$.
 >   - II rząd (czyste): $f_{xx} = 9e^{3x+4y}\cos 5z$, $\quad f_{yy} = 16e^{3x+4y}\cos 5z$, $\quad f_{zz} = -25e^{3x+4y}\cos 5z$.
 >   - II rząd (mieszane): $f_{xy} = f_{yx} = 12e^{3x+4y}\cos 5z$, $\quad f_{xz} = f_{zx} = -15e^{3x+4y}\sin 5z$, $\quad f_{yz} = f_{zy} = -20e^{3x+4y}\sin 5z$.
+
+---
+
+← [[Schemat - Obliczanie pochodnych kierunkowych z definicji|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Badanie różniczkowalności funkcji w punkcie|Następna]] →

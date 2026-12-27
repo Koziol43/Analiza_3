@@ -77,3 +77,7 @@ powiązane:
 > - **Względem $OX$** wymaga rozbicia na dwa obszary ($x \in [0, 1]$ pod $y = \sqrt{x}$ oraz $x \in [1, 2]$ pod $y = 2 - x$).
 > - **Względem $OY$** jest jednym obszarem normalnym: $0 \leqslant y \leqslant 1$ oraz $y^2 \leqslant x \leqslant 2 - y$:
 >   $$\iint_D 15x\,dx\,dy = \int_0^1 \left(\int_{y^2}^{2-y} 15x\,dx\right) dy = \frac{15}{2}\int_0^1 \big((2 - y)^2 - y^4\big)\,dy = \frac{15}{2}\left(\frac{7}{3} - \frac{1}{5}\right) = \mathbf{16}$$
+
+---
+
+← [[Definicja - Zbiór nieistotny i zbiór mierzalny w sensie Jordana|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Miara Jordana i zastosowania geometryczne całek|Następna]] →

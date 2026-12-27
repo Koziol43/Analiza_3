@@ -26,6 +26,13 @@ flowchart TD
     F --> G
     G -->|"Niezorientowana (I rodzaju)"| H["$$\iint_D f(\Phi)\,\Vert \vec{N} \Vert\,du\,dv$$"]
     G -->|"Zorientowana (II rodzaju)"| I["Sprawdź zwrot $$\vec{N}$$ w punkcie testowym!<br/>$$\pm\iint_D \langle F(\Phi), \vec{N} \rangle\,du\,dv$$"]
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,E,F,H,I start
+    class B,D,G dec
+    class C ok
 ```
 
 > [!abstract] Zestawienie kroków dla obu rodzajów całek powierzchniowych
@@ -54,3 +61,7 @@ flowchart TD
 > - **II rodzaju** $\iint_\Sigma \langle (x, y, z), \vec{n} \rangle \, dS$ (orientacja w górę, zgodna z $\vec{N} = (1, 1, 1)$):
 >   Na płaszczyźnie $x + y + z = 1$ mamy $\langle (x, y, z), (1, 1, 1) \rangle = x + y + z = 1$, więc:
 >   $$\iint_D 1 \, dx \, dy = |D| = \mathbf{\frac{1}{2}}$$
+
+---
+
+← [[Schemat - Badanie zachowawczości pola i wyznaczanie potencjału|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Wybór twierdzenia w analizie wektorowej (Green, Stokes, Gauss-Ostrogradski)|Następna]] →

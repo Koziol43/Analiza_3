@@ -56,3 +56,7 @@ powiązane:
 >
 > **Odpowiedź:** Optymalne opakowanie jest **sześcianem** o wymiarach **$22{,}5\text{ cm} \times 22{,}5\text{ cm} \times 22{,}5\text{ cm}$** ($\frac{45}{2}\text{ cm}$), a jego maksymalna objętość wynosi:
 > $$V_{\max} = \left(\frac{45}{2}\right)^3 = \frac{91\,125}{8} = \mathbf{11\,390{,}625\text{ cm}^3}$$
+
+---
+
+← [[Zadanie z treścią - Podział liczby|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Zadanie z treścią - Minimalna odległość|Następna]] →

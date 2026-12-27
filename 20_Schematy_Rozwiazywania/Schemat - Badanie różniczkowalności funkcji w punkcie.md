@@ -24,6 +24,14 @@ flowchart TD
     G --> H{"Czy granica istnieje<br/>i jest równa $$0$$?"}
     H -->|"Tak (np. zad. 5c)"| C
     H -->|"Nie (np. zad. 5d)"| F
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,D,G start
+    class B,E,H dec
+    class C ok
+    class F warn
 ```
 
 > [!info] Metody liczenia granicy z definicji przy $h = (h_1, h_2) \to (0, 0)$
@@ -59,3 +67,7 @@ flowchart TD
 >   4. Dobieramy ciąg $h_n = \left(\frac{1}{n}, \frac{1}{n}\right) \to (0, 0)$ ($n \geqslant 1$):
 >      $$\frac{\frac{1}{n} \cdot \frac{1}{n} \cdot \frac{2}{n}}{\left(\frac{1}{n^2} + \frac{1}{n^2}\right)^{3/2}} = \frac{\frac{2}{n^3}}{\frac{2\sqrt{2}}{n^3}} = \frac{1}{\sqrt{2}} \neq 0$$
 >   5. **Wniosek:** granica nie jest równa $0$ (dla $q_n = (\frac{1}{n}, 0)$ wynosi $0$, więc w ogóle nie istnieje) $\implies$ funkcja **nie jest różniczkowalna w punkcie $(0, 0)$**.
+
+---
+
+← [[Schemat - Wyznaczanie pochodnych cząstkowych pierwszego i drugiego rzędu|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Wyznaczanie macierzy Hessa|Następna]] →

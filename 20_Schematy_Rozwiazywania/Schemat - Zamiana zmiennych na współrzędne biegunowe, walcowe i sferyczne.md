@@ -24,6 +24,12 @@ flowchart TD
     C --> G["Wyznacz zakres kątów i $$r$$ (ew. $$z$$)<br/>i oblicz całkę iterowaną"]
     E --> G
     F --> G
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,C,E,F,G start
+    class B,D dec
 ```
 
 > [!abstract] Szybka ściągawka granic i jakobianów
@@ -65,3 +71,7 @@ flowchart TD
 >     &= \int_0^{2\pi} \left( \int_0^1 r^3(1 - r)\,dr \right) d\alpha = \int_0^{2\pi} \left[\frac{r^4}{4} - \frac{r^5}{5}\right]_0^1 d\alpha \\
 >     &= \int_0^{2\pi} \frac{1}{20}\,d\alpha = \frac{1}{20} \cdot 2\pi = \mathbf{\frac{\pi}{10}}
 >     \end{aligned}$$
+
+---
+
+← [[Schemat - Obliczanie całek podwójnych po obszarach normalnych|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Wyznaczanie pól, objętości i pól powierzchni całkowaniem|Następna]] →

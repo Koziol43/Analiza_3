@@ -51,3 +51,7 @@ powiązane:
 > - **2c) $f(x, y) = \dfrac{y}{x}$ w punkcie $(1, 1)$:**
 >   - $\dfrac{\partial f}{\partial x}(1, 1) = \lim_{x \to 1} \dfrac{\frac{1}{x} - 1}{x - 1} = \lim_{x \to 1} \dfrac{-(x - 1)}{x(x - 1)} = \lim_{x \to 1} \left(-\dfrac{1}{x}\right) = -1$.
 >   - $\dfrac{\partial f}{\partial y}(1, 1) = \lim_{y \to 1} \dfrac{\frac{y}{1} - 1}{y - 1} = \lim_{y \to 1} 1 = 1$.
+
+---
+
+← [[Definicja - Pochodna kierunkowa|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Twierdzenie - Schwarza o pochodnych mieszanych|Następna]] →

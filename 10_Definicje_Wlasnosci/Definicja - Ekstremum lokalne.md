@@ -29,6 +29,26 @@ powiązane:
 >
 > **2. Warunek wystarczający (Kryterium Sylvestera dla $f \in C^2$):** Niech $\nabla f(x_0) = \vec{0}$ oraz $M_1, M_2, \dots, M_N$ oznaczają główne minory wiodące [[Definicja - Macierz Hessa|macierzy Hessa]] $H_f(x_0)$ (wyznaczniki podmacierzy lewych górnych wymiaru $1\times 1, 2\times 2, \dots, N\times N$).
 
+<svg viewBox="0 0 360 155" style="max-width: 100%; height: auto; display: block; margin: 0.5rem auto;">
+  <path d="M 18 42 Q 62 126 106 42" fill="none" stroke="#22c55e" stroke-width="2.4"/>
+  <ellipse cx="62" cy="42" rx="44" ry="12" fill="#22c55e" fill-opacity="0.16" stroke="#22c55e" stroke-width="1.6"/>
+  <circle cx="62" cy="84" r="4" fill="#22c55e"/>
+  <text x="26" y="122" fill="#22c55e" font-size="11" font-weight="bold">Minimum (miska)</text>
+  <text x="22" y="138" fill="currentColor" font-size="10">M₁ &gt; 0, M₂ &gt; 0</text>
+
+  <path d="M 136 96 Q 180 12 224 96" fill="none" stroke="#4ea8de" stroke-width="2.4"/>
+  <ellipse cx="180" cy="96" rx="44" ry="12" fill="#4ea8de" fill-opacity="0.16" stroke="#4ea8de" stroke-width="1.6"/>
+  <circle cx="180" cy="54" r="4" fill="#4ea8de"/>
+  <text x="136" y="122" fill="#4ea8de" font-size="11" font-weight="bold">Maksimum (kopuła)</text>
+  <text x="142" y="138" fill="currentColor" font-size="10">M₁ &lt; 0, M₂ &gt; 0</text>
+
+  <path d="M 254 44 Q 298 106 342 44" fill="none" stroke="#ef4444" stroke-width="2.3"/>
+  <path d="M 264 98 Q 298 42 332 98" fill="none" stroke="#f97316" stroke-width="2.3" stroke-dasharray="4,2"/>
+  <circle cx="298" cy="73" r="4" fill="#ef4444"/>
+  <text x="260" y="122" fill="#ef4444" font-size="11" font-weight="bold">Siodło (brak eks.)</text>
+  <text x="274" y="138" fill="currentColor" font-size="10">M₂ &lt; 0</text>
+</svg>
+
 > [!info] Rozstrzyganie z Kryterium Sylvestera
 
 | Znaki minorów wiodących $M_1, \dots, M_N$ | Określoność macierzy $H_f(x_0)$ | Wniosek dla punktu $x_0$ |
@@ -56,3 +76,7 @@ powiązane:
 > - wzdłuż prostej $y = -x$ ($x \neq 0$): $f(x, -x) = 2x^4 - 8x^2 = 2x^2(x^2 - 4) < 0$ dla $0 < \lvert x \rvert < 2$.
 >
 > Ponieważ różnica przyjmuje zarówno wartości dodatnie, jak i ujemne w każdej kuli wokół $(0, 0)$, w punkcie $(0, 0)$ **nie ma ekstremum lokalnego**.
+
+---
+
+← [[Zadanie - Wyznaczanie macierzy Hessa dla zadanej funkcji|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Ekstremum warunkowe|Następna]] →

@@ -47,3 +47,7 @@ powiązane:
 >   Pierwiastki 4. stopnia stoją w mianownikach, więc wyrażenia muszą być ostro dodatnie:
 >   $$\begin{cases} 3 - x^2 > 0 \iff -\sqrt{3} < x < \sqrt{3} \\ y^2 - 5 > 0 \iff y < -\sqrt{5} \;\lor\; y > \sqrt{5} \end{cases}$$
 >   $$D_f = \{(x, y) \in \mathbb{R}^2 : -\sqrt{3} < x < \sqrt{3} \;\land\; (y < -\sqrt{5} \lor y > \sqrt{5})\}$$
+
+---
+
+← [[Zadanie - Określanie czy zbiór jest otwarty, domknięty czy zwarty|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Poziomica wykresu|Następna]] →

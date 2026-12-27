@@ -60,3 +60,7 @@ powiązane:
 > Bryła ograniczona powierzchniami $z = 1 - x^2 - y^2$ (odwrócona paraboloida obrotowa z wierzchołkiem $(0, 0, 1)$) oraz płaszczyzną $z = 1 - y$:
 > - Przyrównujemy wysokości: $1 - x^2 - y^2 = 1 - y \iff x^2 + y^2 - y = 0 \iff x^2 + \left(y - \frac{1}{2}\right)^2 = \frac{1}{4}$.
 > - Rzutem przecięcia na płaszczyznę $OXY$ jest koło o środku $\left(0, \frac{1}{2}\right)$ i promieniu $R = \frac{1}{2}$, a paraboloida leży nad płaszczyzną w jego wnętrzu.
+
+---
+
+← [[Definicja - Poziomica wykresu|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Granica funkcji w sensie Heinego|Następna]] →

@@ -64,3 +64,7 @@ powiązane:
 > - **1b) $f(x, y) = \sqrt{x^2 + y^2}$, $(x_0, y_0) = (0, 0)$, $h = \left(\dfrac{\sqrt{2}}{2}, \dfrac{\sqrt{2}}{2}\right)$:**
 >   - $f(0, 0) = 0$ oraz $f\!\left(\frac{\sqrt{2}}{2}t, \frac{\sqrt{2}}{2}t\right) = \sqrt{\frac{1}{2}t^2 + \frac{1}{2}t^2} = \sqrt{t^2} = \lvert t \rvert$.
 >   - $\lim_{t \to 0^+} \dfrac{\lvert t \rvert}{t} = 1 \neq -1 = \lim_{t \to 0^-} \dfrac{\lvert t \rvert}{t} \implies$ pochodna kierunkowa **nie istnieje**.
+
+---
+
+← [[Schemat - Badanie ciągłości funkcji|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Pochodna cząstkowa|Następna]] →

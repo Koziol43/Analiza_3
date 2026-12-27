@@ -59,3 +59,7 @@ powiązane:
 
 > [!success]- Odpowiedź końcowa
 > 1. $I = \dfrac{e - 1}{2}$, $\qquad$ 2. $\displaystyle\iint_D (x + 2y)\,dx\,dy = 36$.
+
+---
+
+← [[Schemat - Wyznaczanie pól, objętości i pól powierzchni całkowaniem|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Zadanie - Objętość bryły we współrzędnych walcowych i sferycznych|Następna]] →

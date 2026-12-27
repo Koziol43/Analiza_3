@@ -72,3 +72,7 @@ powiązane:
 > 1. **W punkcie $(0, 1)$:** $F(0, 1) = 0$ oraz $F_y(0, 1) = 2 \neq 0 \implies$ lokalnie istnieje jedyna funkcja $y = g(x) = \sqrt{1 - x^2}$ klasy $C^1$ i zachodzi $g'(0) = -\dfrac{0}{2} = 0$.
 > 2. **W punkcie $\left(\frac{\sqrt{2}}{2}, \frac{\sqrt{2}}{2}\right)$:** $F = 0$ oraz $F_y = \sqrt{2} \neq 0 \implies g'\!\left(\frac{\sqrt{2}}{2}\right) = -\dfrac{\sqrt{2}}{\sqrt{2}} = -1$.
 > 3. **W punkcie $(1, 0)$ (oraz $(-1, 0)$):** $F_y(1, 0) = 0$ — założenie twierdzenia **nie jest spełnione** (styczna jest pionowa, a w dowolnie małym otoczeniu $(1, 0)$ dla $x < 1$ istnieją dwa punkty okręgu $(x, \pm\sqrt{1 - x^2})$, więc nie istnieje jednoznaczna funkcja $y = g(x)$).
+
+---
+
+← [[Twierdzenie - Reguła łańcucha (pochodna złożenia)|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Twierdzenie - O lokalnym odwracaniu odwzorowań|Następna]] →

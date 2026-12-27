@@ -23,6 +23,14 @@ flowchart TD
     D --> G{"Czy istnieje $$R \gt 0$$:<br/>$$\Vert x \Vert \leqslant R$$ na $$D$$?"}
     G -->|"Tak"| H["ZWARTY<br/>(Tw. Heinego-Borela)"]
     G -->|"Nie"| I["Nieograniczony i niezwarty<br/>Wskaż $$(x_n) \subset D$$:<br/>$$\Vert x_n \Vert \to +\infty$$"]
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A start
+    class B,G dec
+    class C,D,H ok
+    class E,F,I warn
 ```
 
 <svg viewBox="0 0 380 185" style="max-width: 100%; height: auto; display: block; margin: 0.5rem auto;">
@@ -111,3 +119,7 @@ flowchart TD
 >   - *Nieotwarty:* $P_0 = (0, 0, -3) \in D$; dla każdego $r > 0$ punkt $Q = \left(0, 0, -3 - \frac{r}{2}\right)$ spełnia $\|Q - P_0\| = \frac{r}{2} < r$, ale $Q \notin D$.
 >   - *Niedomknięty:* ciąg $P_n = \left(2 - \frac{1}{n}, 0, 0\right) \subset D$ zbiega do $(2, 0, 0) \notin D$.
 >   - *Nieograniczony:* ciąg $P_n = (0, 0, n) \subset D$ ma $\|P_n\| = n \to +\infty \implies$ **niezwarty**.
+
+---
+
+← [[Schemat - Badanie zbieżności ciągów w przestrzeni euklidesowej|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Zadanie - Określanie czy zbiór jest otwarty, domknięty czy zwarty|Następna]] →

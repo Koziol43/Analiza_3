@@ -48,3 +48,7 @@ powiązane:
 > | **b), d), e), f), g)** | Nieotwarty, **domknięty** | **Tak** (domknięty i ograniczony) |
 > | **c)** $\lvert x \rvert \leqslant 1, \; \lvert y \rvert \geqslant 2$ | Nieotwarty, domknięty | Nie (nieograniczony) |
 > | **h)** $x^2 + y^2 < 4, \; z \geqslant -3$ | Ani otwarty, ani domknięty | Nie |
+
+---
+
+← [[Schemat - Określanie cech topologicznych zbiorów|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Dziedzina funkcji wielu zmiennych|Następna]] →

@@ -52,3 +52,7 @@ powiązane:
 > $$\lvert x_k - x_{0,k} \rvert = \sqrt{(x_k - x_{0,k})^2} \leqslant \sqrt{\sum_{i=1}^{N} (x_i - x_{0,i})^2} = \|x - x_0\| < \delta$$
 > W drugą stronę: jeśli $\lvert x_i - x_{0,i} \rvert < \frac{\varepsilon}{\sqrt{N}}$ dla każdego $i = 1, \dots, N$, to:
 > $$\|x - x_0\| = \sqrt{\sum_{i=1}^{N} (x_i - x_{0,i})^2} < \sqrt{N \cdot \frac{\varepsilon^2}{N}} = \varepsilon$$
+
+---
+
+[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Norma wektora i jej własności|Następna]] →

@@ -58,3 +58,7 @@ powiązane:
 >    $$\langle F, (-g_x, -g_y, 1) \rangle = x(2x) + y(2y) + (4 - x^2 - y^2)\cdot 1 = 4 + x^2 + y^2$$
 > 4. Całka podwójna we współrzędnych biegunowych ($r \in [0, 2]$, $\alpha \in [0, 2\pi]$):
 >    $$\iint_\Sigma \langle F, \vec{n} \rangle \, dS = \int_0^{2\pi} \left( \int_0^2 (4 + r^2) r \, dr \right) d\alpha = 2\pi \left[ 2r^2 + \frac{r^4}{4} \right]_0^2 = 2\pi(8 + 4) = \mathbf{24\pi}$$
+
+---
+
+← [[Definicja - Całka powierzchniowa niezorientowana|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Twierdzenie - Gaussa-Ostrogradskiego|Następna]] →

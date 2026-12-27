@@ -23,6 +23,14 @@ flowchart TD
     E --> F
     F -->|"$$\deg L \gt \deg M$$ lub<br/>$$0 \cdot \text{ograniczona}$$"| G["Podejrzenie: ISTNIEJE ($$= 0$$)<br/>Udowodnij: Tw. o 3 funkcjach<br/>lub współrzędne biegunowe"]
     F -->|"$$\deg L \leqslant \deg M$$"| H["Podejrzenie: NIE ISTNIEJE<br/>Obal z def. Heinego<br/>(dwa ciągi $$P_n, Q_n \to P_0$$)"]
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,C,E start
+    class B,D,F dec
+    class G ok
+    class H warn
 ```
 
 > [!abstract] Dobór metody dowodowej
@@ -74,3 +82,7 @@ flowchart TD
 >   Dla $x, y > 0$ mamy $x^2 - xy + y^2 \geqslant \frac{1}{2}(x^2 + y^2)$, więc z tw. o trzech funkcjach:
 >   $$0 \leqslant \frac{x + y}{x^2 - xy + y^2} \leqslant \frac{2(x + y)}{x^2 + y^2} = \frac{2x}{x^2 + y^2} + \frac{2y}{x^2 + y^2} \leqslant \frac{2x}{x^2} + \frac{2y}{y^2} = \frac{2}{x} + \frac{2}{y} \xrightarrow{(x,y) \to (+\infty,+\infty)} 0$$
 >   Zatem granica wynosi **$0$**.
+
+---
+
+← [[Schemat - Szkicowanie wykresów na podstawie poziomic|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Badanie ciągłości funkcji|Następna]] →

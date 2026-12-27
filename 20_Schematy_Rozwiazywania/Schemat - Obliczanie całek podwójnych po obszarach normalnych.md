@@ -22,6 +22,12 @@ flowchart TD
     D -->|"Jeden sufit i jedna podłoga<br/>bez rozcinania obszaru"| E["Normalny wzgl. $$OX$$:<br/>$$\int_a^b \left(\int_{\varphi(x)}^{\psi(x)} f(x,y)\,dy\right) dx$$"]
     D -->|"Jedna lewa i jedna prawa ściana<br/>bez rozcinania obszaru"| F["Normalny wzgl. $$OY$$:<br/>$$\int_c^d \left(\int_{\alpha(y)}^{\beta(y)} f(x,y)\,dx\right) dy$$"]
     D -->|"Obszar łamie się po obu osiach"| G["Podziel $$D = D_1 \cup D_2$$<br/>(obszar regularny) i zsumuj całki"]
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,C,E,F,G start
+    class B,D dec
 ```
 
 > [!abstract] Procedura 4 kroków na kolokwium
@@ -52,3 +58,7 @@ flowchart TD
 >    \end{aligned}$$
 > 3. **Podstawienie $t = 1 - y^2$** ($dt = -2y\,dy$, dla $y = 0 \implies t = 1$, dla $y = 1 \implies t = 0$):
 >    $$\int_0^1 4y\sqrt{1 - y^2}\,dy = -2\int_1^0 \sqrt{t}\,dt = 2\int_0^1 t^{1/2}\,dt = 2 \cdot \left[\frac{2}{3}t^{3/2}\right]_0^1 = \mathbf{\frac{4}{3}}$$
+
+---
+
+← [[Twierdzenie - O zamianie zmiennych w całce wielokrotnej|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Zamiana zmiennych na współrzędne biegunowe, walcowe i sferyczne|Następna]] →

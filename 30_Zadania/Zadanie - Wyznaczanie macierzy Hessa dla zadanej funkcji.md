@@ -45,3 +45,7 @@ powiązane:
 
 > [!success]- Odpowiedź końcowa
 > $$H_f(1, 1) = \begin{bmatrix} -\dfrac{1}{2} & 0 \\[8pt] 0 & \dfrac{1}{2} \end{bmatrix}, \qquad H_g(x, y, z) = \begin{bmatrix} -4 & 4 & 0 \\ 4 & -2 & 0 \\ 0 & 0 & -2 \end{bmatrix}$$
+
+---
+
+← [[Schemat - Wyznaczanie macierzy Hessa|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Ekstremum lokalne|Następna]] →

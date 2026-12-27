@@ -348,3 +348,7 @@ powiązane:
 >   - **b)** $\dfrac{\pi}{32}$,
 >   - **c)** $\dfrac{2R^3}{9}(3\pi - 4) = \left(\dfrac{2\pi}{3} - \dfrac{8}{9}\right)R^3$.
 > - **Zad. 8 (Pole powierzchni stożka):** $24\sqrt{2}\pi$.
+
+---
+
+← [[Zestawienie - Kontrprzykłady i ściągawka egzaminacyjna|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Zadania - Analiza wektorowa (całki krzywoliniowe i powierzchniowe)|Następna]] →

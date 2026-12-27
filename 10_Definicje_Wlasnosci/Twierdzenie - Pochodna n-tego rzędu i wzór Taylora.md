@@ -62,3 +62,7 @@ powiązane:
 > - $f_{xx}(0, 0) = 1$, $\quad f_{xy}(0, 0) = 0$, $\quad f_{yy}(0, 0) = -1$.
 > Podstawiając do wzoru Taylora w punkcie $(0, 0)$ ($h_1 = x, \; h_2 = y$):
 > $$e^x \cos y = 1 + x + \frac{1}{2}x^2 - \frac{1}{2}y^2 + o(x^2 + y^2)$$
+
+---
+
+← [[Definicja - Macierz Hessa|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Twierdzenie - Reguła łańcucha (pochodna złożenia)|Następna]] →

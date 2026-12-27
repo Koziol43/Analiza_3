@@ -28,6 +28,12 @@ flowchart TD
     B --> C["Ciągłość funkcji w $$x_0$$"]
     B --> D["Istnieją wszystkie pochodne<br/>kierunkowe $$\frac{\partial f}{\partial h}(x_0)$$"]
     D --> E["Istnieją wszystkie pochodne<br/>cząstkowe $$\frac{\partial f}{\partial x_i}(x_0)$$"]
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,C,D,E start
+    class B ok
 ```
 
 > [!info] Warunki i zależności na egzamin
@@ -58,3 +64,7 @@ flowchart TD
 >   3. Granica z definicji (korzystamy z $h_1^4 + h_2^4 \leqslant (h_1^2 + h_2^2)^2$):
 >      $$0 \leqslant \frac{f(h_1, h_2) - 0 - 0}{\sqrt{h_1^2 + h_2^2}} = \frac{h_1^4 + h_2^4}{(h_1^2 + h_2^2)^{3/2}} \leqslant \frac{(h_1^2 + h_2^2)^2}{(h_1^2 + h_2^2)^{3/2}} = \sqrt{h_1^2 + h_2^2} \xrightarrow{h \to 0} 0$$
 >   4. Granica z tw. o 3 funkcjach wynosi **$0$** $\implies$ funkcja **jest różniczkowalna w punkcie $(0, 0)$** oraz $f'(0, 0) \equiv 0$.
+
+---
+
+← [[Definicja - Gradient funkcji|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Odwzorowanie wektorowe, macierz Jacobiego i klasa C1|Następna]] →

@@ -91,3 +91,7 @@ powiązane:
 > - W konwencji wykładowej: $r \in [0, 1]$, $\alpha \in [0, 2\pi]$, $\theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$, jakobian $r^2\cos\theta$, oraz $x^2 + y^2 + z^2 = r^2$.
 > - Całka iterowana:
 >   $$\iiint_V \frac{1}{r^2 + 1}\cdot r^2\cos\theta\,dr\,d\theta\,d\alpha = \left(\int_0^{2\pi} d\alpha\right)\left(\int_{-\pi/2}^{\pi/2} \cos\theta\,d\theta\right)\left(\int_0^1 \frac{r^2}{r^2 + 1}\,dr\right) = 2\pi \cdot 2 \cdot \left[r - \operatorname{arctg} r\right]_0^1 = \mathbf{4\pi - \pi^2}$$
+
+---
+
+← [[Twierdzenie - Fubiniego i Lebesgue'a o całkowalności|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Obliczanie całek podwójnych po obszarach normalnych|Następna]] →

@@ -66,3 +66,7 @@ powiązane:
 > - **Rotacja:**
 >   $$\operatorname{rot} F = \left( \frac{\partial (xz - y^2)}{\partial y} - \frac{\partial (yz^2)}{\partial z}, \; \frac{\partial (x^2 y)}{\partial z} - \frac{\partial (xz - y^2)}{\partial x}, \; \frac{\partial (yz^2)}{\partial x} - \frac{\partial (x^2 y)}{\partial y} \right) = \left( -2y - 2yz, \; -z, \; -x^2 \right)$$
 > - **Kontrola $\operatorname{div}(\operatorname{rot} F) = 0$:** $\dfrac{\partial(-2y - 2yz)}{\partial x} + \dfrac{\partial(-z)}{\partial y} + \dfrac{\partial(-x^2)}{\partial z} = 0 + 0 + 0 = 0$.
+
+---
+
+← [[Definicja - Całka krzywoliniowa pierwszego rodzaju|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Całka krzywoliniowa drugiego rodzaju|Następna]] →

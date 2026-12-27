@@ -38,3 +38,7 @@ powiązane:
 >   Ponieważ $0 \neq \frac{1}{2}$, granica funkcji w punkcie $(0, 0)$ **nie istnieje**.
 > - **9f) $f(x, y) = \dfrac{x + y}{x^2 - xy + y^2}$ w punkcie $(+\infty, +\infty)$:**
 >   Dla dowolnych ciągów $x_n, y_n \to +\infty$ zachodzi $x^2 - xy + y^2 \geqslant \frac{1}{2}(x^2 + y^2)$, więc $0 < \frac{x + y}{x^2 - xy + y^2} \leqslant \frac{2(x + y)}{x^2 + y^2} \to 0$ (granica wynosi $0$).
+
+---
+
+← [[Zestawienie - Popularne wykresy, powierzchnie i bryły|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Granica funkcji w sensie Cauchy'ego|Następna]] →

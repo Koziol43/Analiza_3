@@ -19,6 +19,14 @@ flowchart TD
     C --> D{"Czy $$\lim_{P \to P_0} f(P)$$<br/>istnieje i jest równa $$f(P_0)$$?"}
     D -->|Tak| E["Funkcja CIĄGŁA w $$P_0$$<br/>(lub wyznacz parametr $$a = L$$)"]
     D -->|Nie| F["Funkcja NIECIĄGŁA w $$P_0$$<br/>(wypisz dokładny zbiór ciągłości)"]
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,B,C start
+    class D dec
+    class E ok
+    class F warn
 ```
 
 > [!abstract] Trzy typy zadań z ciągłości na kolokwium
@@ -65,3 +73,7 @@ flowchart TD
 >   - Dla $(x, y) \neq (0, 0)$ funkcja jest ciągła. W $(0, 0)$ z twierdzenia o trzech funkcjach:
 >     $$0 \leqslant \frac{x^2 y^4}{x^2 + y^8} = \frac{x^2}{x^2 + y^8} \cdot y^4 \leqslant 1 \cdot y^4 \xrightarrow{(x,y) \to (0,0)} 0$$
 >   - **Odpowiedź:** funkcja jest ciągła w całym $\mathbb{R}^2$ dla **$a = 0$**.
+
+---
+
+← [[Schemat - Badanie istnienia granicy funkcji wielu zmiennych|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Pochodna kierunkowa|Następna]] →

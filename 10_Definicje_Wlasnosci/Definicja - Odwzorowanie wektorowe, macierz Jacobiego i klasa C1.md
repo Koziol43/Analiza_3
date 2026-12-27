@@ -54,3 +54,7 @@ powiązane:
 > - Macierz Jacobiego ($2 \times 2$):
 >   $$J_g(r, \alpha) = \begin{bmatrix} \dfrac{\partial g_1}{\partial r} & \dfrac{\partial g_1}{\partial \alpha} \\[8pt] \dfrac{\partial g_2}{\partial r} & \dfrac{\partial g_2}{\partial \alpha} \end{bmatrix} = \begin{bmatrix} \cos\alpha & -r\sin\alpha \\ \sin\alpha & r\cos\alpha \end{bmatrix}$$
 > - Jakobian: $\det J_g(r, \alpha) = r\cos^2\alpha - (-r\sin^2\alpha) = r(\cos^2\alpha + \sin^2\alpha) = \mathbf{r} \neq 0$ dla $r > 0$.
+
+---
+
+← [[Definicja - Różniczkowalność funkcji w punkcie|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Macierz Hessa|Następna]] →

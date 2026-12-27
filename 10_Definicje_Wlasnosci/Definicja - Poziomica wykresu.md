@@ -71,3 +71,7 @@ powiązane:
 > - **3e) $f(x, y) = -\sqrt{9 - y^2}$:** $y = \pm\sqrt{9 - c^2}$ $\implies$ pary prostych równoległych do $OX$ dla $c \in (-3, 0]$, prosta $y = 0$ dla $c = -3$, $\emptyset$ poza $[-3, 0]$.
 > - **3f) $f(x, y) = x^2 - y^2$:** $x^2 - y^2 = c$ $\implies$ dwie proste $y = \pm x$ dla $c = 0$, hiperbole dla $c \neq 0$.
 > - **3g) $z = -\sqrt{x^2 + y^2}$:** $x^2 + y^2 = c^2$ $\implies$ okręgi o promieniu $\vert{}c\vert{}$ dla $c < 0$, punkt $(0, 0)$ dla $c = 0$, $\emptyset$ dla $c > 0$.
+
+---
+
+← [[Definicja - Dziedzina funkcji wielu zmiennych|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Zestawienie - Popularne wykresy, powierzchnie i bryły|Następna]] →

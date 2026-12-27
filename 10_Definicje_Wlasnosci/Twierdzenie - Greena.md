@@ -68,3 +68,7 @@ powiązane:
 > $$x \, dy - y \, dx = (a\cos t)(b\cos t \, dt) - (b\sin t)(-a\sin t \, dt) = ab(\cos^2 t + \sin^2 t) \, dt = ab \, dt$$
 > Ze wzoru symetrycznego:
 > $$|D| = \frac{1}{2} \oint_{\partial D^+} (x \, dy - y \, dx) = \frac{1}{2} \int_0^{2\pi} ab \, dt = \mathbf{\pi a b}$$
+
+---
+
+← [[Definicja - Pole wektorowe zachowawcze i potencjał|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Płat powierzchniowy, powierzchnia i orientacja|Następna]] →

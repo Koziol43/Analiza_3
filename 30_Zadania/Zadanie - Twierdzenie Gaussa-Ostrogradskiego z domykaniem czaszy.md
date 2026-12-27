@@ -58,3 +58,7 @@ powiązane:
 
 > [!success]- Odpowiedź końcowa
 > $\displaystyle\iint_{\Sigma} \langle F, \vec{n} \rangle\,dS = \dfrac{172\pi}{3}$.
+
+---
+
+← [[Zadanie - Twierdzenie Stokesa na przecięciu walca i płaszczyzny|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Zestawienie - Kontrprzykłady i ściągawka egzaminacyjna|Następna]] →

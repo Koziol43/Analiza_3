@@ -54,3 +54,7 @@ powiązane:
 > Ponieważ $f(0, 0) = 36$, a dla każdego punktu spoza zwartego koła $K = \{(x, y) \in \mathbb{R}^2 : x^2 + y^2 \leqslant 36\}$ zachodzi $f(x, y) \geqslant x^2 + y^2 > 36$, minimum globalne na $\mathbb{R}^2$ jest równe minimum globalnemu na zwartym kole $K$ (istniejącemu z Twierdzenia Weierstrassa) i jest osiągane w jedynym punkcie stacjonarnym.
 >
 > **Odpowiedź:** Szukanym punktem na płaszczyźnie jest **$P_0 = \left(\dfrac{9}{7}, \; \dfrac{6}{7}, \; \dfrac{3}{7}\right)$** *(a minimalna odległość od $(0, 0, 0)$ wynosi $d_{\min} = \sqrt{\frac{81 + 36 + 9}{49}} = \frac{6}{\sqrt{14}}$)*.
+
+---
+
+← [[Zadanie z treścią - Paczka kurierska|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Zadanie z treścią - Maksymalizacja pola trójkąta|Następna]] →

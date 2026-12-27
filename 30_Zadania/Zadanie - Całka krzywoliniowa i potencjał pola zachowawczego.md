@@ -59,3 +59,7 @@ powiązane:
 
 > [!success]- Odpowiedź końcowa
 > Potencjał: $\varphi(x, y, z) = x^2 y + z^2\sin x + y^3 z + C$ ($C \in \mathbb{R}$). Wartość całki: $4 - \dfrac{\pi^2}{4}$.
+
+---
+
+← [[Schemat - Wybór twierdzenia w analizie wektorowej (Green, Stokes, Gauss-Ostrogradski)|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Zadanie - Twierdzenie Greena z osobliwością (obszar z dziurą)|Następna]] →

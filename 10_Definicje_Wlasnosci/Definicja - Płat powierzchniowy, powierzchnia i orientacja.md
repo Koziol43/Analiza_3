@@ -85,3 +85,7 @@ powiązane:
 > Wówczas:
 > $$\Phi_\theta \times \Phi_\varphi = R^2 \sin\theta \cdot (\sin\theta\cos\varphi, \; \sin\theta\sin\varphi, \; \cos\theta) = R\sin\theta \cdot \Phi(\theta, \varphi)$$
 > Ponieważ $\sin\theta \geqslant 0$ na $[0, \pi]$, wektor $\Phi_\theta \times \Phi_\varphi$ wskazuje promieniście **na zewnątrz** sfery, a jego norma wynosi $\|\Phi_\theta \times \Phi_\varphi\| = R^2 \sin\theta$.
+
+---
+
+← [[Twierdzenie - Greena|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Całka powierzchniowa niezorientowana|Następna]] →

@@ -71,3 +71,7 @@ powiązane:
 >   - Mianownik $z + y = -3 \neq 0$, więc $f \in C^1$ w otoczeniu $p_0$.
 >   - $\nabla f(x, y, z) = \left(\dfrac{-1}{z + y}, \; \dfrac{x - z}{(z + y)^2}, \; \dfrac{x + y}{(z + y)^2}\right) \implies \nabla f(1, 0, -3) = \left(\dfrac{3}{9}, \dfrac{4}{9}, \dfrac{1}{9}\right)$.
 >   - $\dfrac{\partial f}{\partial h}(1, 0, -3) = \dfrac{3}{9}\!\left(-\dfrac{6}{7}\right) + \dfrac{4}{9}\cdot\dfrac{3}{7} + \dfrac{1}{9}\!\left(-\dfrac{2}{7}\right) = \mathbf{-\dfrac{8}{63}}$.
+
+---
+
+← [[Twierdzenie - Schwarza o pochodnych mieszanych|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Różniczkowalność funkcji w punkcie|Następna]] →

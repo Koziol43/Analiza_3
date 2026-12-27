@@ -49,3 +49,7 @@ powiązane:
 >    $$f_{xx} = \frac{-2xy}{(x^2 + y^2)^2}, \qquad f_{yy} = \frac{2xy}{(x^2 + y^2)^2}, \qquad f_{xy} = f_{yx} = \frac{x^2 - y^2}{(x^2 + y^2)^2}$$
 > 3. **Podstawienie punktu $(1, 1)$** (mianownik $(1^2 + 1^2)^2 = 4$):
 >    $$H_f(1, 1) = \begin{bmatrix} -\dfrac{1}{2} & 0 \\[8pt] 0 & \dfrac{1}{2} \end{bmatrix}$$
+
+---
+
+← [[Definicja - Odwzorowanie wektorowe, macierz Jacobiego i klasa C1|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Twierdzenie - Pochodna n-tego rzędu i wzór Taylora|Następna]] →

@@ -23,6 +23,14 @@ flowchart TD
     B --> C{"Czy KAŻDA współrzędna ma<br/>skończoną granicę w $$\mathbb{R}$$?"}
     C -->|"Tak"| D["Ciąg JEST ZBIEŻNY<br/>do wektora granic<br/>$$(g_1, g_2, \dots, g_N)$$"]
     C -->|"Nie"| E["Ciąg JEST ROZBIEŻNY<br/>(wystarczy 1 rozbieżna<br/>współrzędna)"]
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,B start
+    class C dec
+    class D ok
+    class E warn
 ```
 
 > [!info] Szybki zestaw narzędzi z Analizy 1
@@ -53,3 +61,7 @@ flowchart TD
 >   - $x_n \to 1$, $\quad y_n = \sqrt{\sqrt[n]{n}} \to 1$, $\quad z_n = (-1)^n(1 - 1) = 0 \to 0$,
 >   - z tw. o trzech ciągach: $\dfrac{(n/3 - 1) + (n/6 - 1)}{n} < t_n \leqslant \dfrac{n/3 + n/6}{n} \implies \dfrac{1}{2} - \dfrac{2}{n} < t_n \leqslant \dfrac{1}{2} \implies t_n \to \dfrac{1}{2}$.
 >   - **Wniosek:** ciąg zbieżny do $\left(1, \; 1, \; 0, \; \dfrac{1}{2}\right)$.
+
+---
+
+← [[Schemat - Parametryzacja krzywych|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Określanie cech topologicznych zbiorów|Następna]] →

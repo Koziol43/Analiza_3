@@ -45,3 +45,7 @@ powiązane:
 > **b) Jednorodność $\Vert{}ax\Vert{} = \vert{}a\vert{}\cdot\Vert{}x\Vert{}$:**
 > Ponieważ $ax = (ax_1, \dots, ax_N)$ oraz $a^2 \geqslant 0$:
 > $$\Vert{}ax\Vert{} = \sqrt{\sum_{i=1}^N (ax_i)^2} = \sqrt{a^2 \sum_{i=1}^N x_i^2} = \sqrt{a^2}\cdot\sqrt{\sum_{i=1}^N x_i^2} = \vert{}a\vert{}\cdot\Vert{}x\Vert{}$$
+
+---
+
+← [[Definicja - Przestrzeń euklidesowa RN|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Iloczyn skalarny|Następna]] →

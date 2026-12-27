@@ -52,3 +52,7 @@ powiązane:
 
 > [!success]- Odpowiedź końcowa
 > $$V = \frac{2R^3}{9}(3\pi - 4) = \left(\frac{2\pi}{3} - \frac{8}{9}\right)R^3$$
+
+---
+
+← [[Zadanie - Zmiana kolejności całkowania i obszar regularny|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Całka krzywoliniowa pierwszego rodzaju|Następna]] →

@@ -79,3 +79,7 @@ powiązane:
 >    $$\operatorname{rot} F = \left( \frac{\partial x}{\partial y} - \frac{\partial z}{\partial z}, \; \frac{\partial y}{\partial z} - \frac{\partial x}{\partial x}, \; \frac{\partial z}{\partial x} - \frac{\partial y}{\partial y} \right) = (-1, -1, -1)$$
 > 4. Z twierdzenia Stokesa:
 >    $$\oint_L \langle F, d\gamma \rangle = \iint_D \langle (-1, -1, -1), (1, 1, 1) \rangle \, dx \, dy = \iint_D (-3) \, dx \, dy = -3 \cdot |D| = \mathbf{-3\pi}$$
+
+---
+
+← [[Twierdzenie - Gaussa-Ostrogradskiego|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Obliczanie całek krzywoliniowych pierwszego i drugiego rodzaju|Następna]] →

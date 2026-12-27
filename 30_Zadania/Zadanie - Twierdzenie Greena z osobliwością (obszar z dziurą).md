@@ -51,3 +51,7 @@ powiązane:
 
 > [!success]- Odpowiedź końcowa
 > $I = 2\pi$ *(ten sam wynik $2\pi$ otrzymuje się dla dowolnej dodatnio zorientowanej krzywej zamkniętej otaczającej punkt $(0, 0)$ dokładnie raz)*.
+
+---
+
+← [[Zadanie - Całka krzywoliniowa i potencjał pola zachowawczego|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Zadanie - Twierdzenie Stokesa na przecięciu walca i płaszczyzny|Następna]] →

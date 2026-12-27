@@ -60,3 +60,7 @@ powiązane:
 >    - $\varphi_y = x^2 + C_y = x^2 \implies C_y = 0 \implies C = C(z)$,
 >    - $\varphi_z = 3xz^2 + C'(z) = 3xz^2 \implies C'(z) = 0 \implies \varphi(x, y, z) = x^2 y + xz^3$.
 > 3. Wynik: $\varphi(2, 3, 1) - \varphi(1, 0, 2) = (4 \cdot 3 + 2 \cdot 1) - (0 + 1 \cdot 8) = 14 - 8 = \mathbf{6}$.
+
+---
+
+← [[Definicja - Całka krzywoliniowa drugiego rodzaju|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Twierdzenie - Greena|Następna]] →

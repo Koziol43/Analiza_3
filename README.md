@@ -52,7 +52,7 @@ Następnie otwórz sklonowany folder `Analiza_3` w Obsidianie. Aby pobrać nowsz
 
 | Folder | Zawartość | Do czego służy |
 | :--- | :--- | :--- |
-| **`00_MOC`** | Spis treści (MOC) i lista 30 zagadnień | Punkt startowy nawigacji i checklista nauki do egzaminu |
+| **`00_MOC`** | Dashboard MOC (1–77), checklista 30 zagadnień i mapa kursu `.canvas` | Punkt startowy nawigacji, wizualna mapa kursu i checklista nauki |
 | **`10_Definicje_Wlasnosci`** | Definicje, twierdzenia i ściągawki (42 notatki) | Formalna teoria, własności, ilustracje SVG, kontrprzykłady i pułapki egzaminacyjne |
 | **`20_Schematy_Rozwiazywania`** | Algorytmy i diagramy (21 notatek) | Krokowe instrukcje rozwiązywania zadań z diagramami Mermaid |
 | **`30_Zadania`** | Wzorcowe zadania i listy 1–3 + analiza wektorowa (14 notatek) | Pełne rozwiązania krok po kroku oraz listy zadań ze zwijanym kluczem odpowiedzi |
@@ -63,8 +63,11 @@ Następnie otwórz sklonowany folder `Analiza_3` w Obsidianie. Aby pobrać nowsz
 ## 4. Jak efektywnie korzystać ze skarbca
 
 1. **Zacznij od spisu treści (`00_MOC`):**
-   - Otwórz notatkę **`Analiza Matematyczna 3 - Baza Wiedzy (MOC)`** — zawiera pełny, ponumerowany (1–77) spis wszystkich notatek w logicznej kolejności wykładów.
+   - Otwórz notatkę **`Analiza Matematyczna 3 - Baza Wiedzy (MOC)`** — 2-kolumnowy panel startowy z ponumerowanym spisem wszystkich 77 notatek.
+   - Otwórz **`Mapa kursu - Analiza 3.canvas`** — interaktywna mapa wizualna 6 działów kursu ze strzałkami zależności (działa natywnie w Obsidianie bez wtyczek).
    - Do powtórek przed egzaminem otwórz **`Zagadnienia na egzamin - Analiza Matematyczna 3 (2027)`** (checklista 30 zagadnień z checkboxami) oraz **`Zestawienie - Kontrprzykłady i ściągawka egzaminacyjna`**.
+   - Na dole każdej notatki masz pasek nawigacji **`← Poprzednia · Spis treści (MOC) · Następna →`** do czytania materiału po kolei.
+   - Archiwum **`Analiza_3.zip`** zawiera już wbudowany, lekki snippet CSS (`analiza3.css`) oraz kolory Widoku Grafu — wszystko uruchamia się automatycznie bez żadnych wtyczek JS i bez komunikatów bezpieczeństwa.
 2. **Korzystaj ze zwijanych bloków (calloutów):**
    - Sekcje **Wskazówki**, **Przykłady** oraz **Klucz odpowiedzi** są domyślnie zwinięte — najpierw spróbuj rozwiązać zadanie samodzielnie, a potem kliknij nagłówek bloku, aby odsłonić rozwiązanie.
 3. **Przełączaj widok czytania i edycji (`Ctrl + E`):**

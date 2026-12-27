@@ -73,3 +73,7 @@ powiązane:
 > **c) Tożsamość polaryzacyjna:**
 > $$\Vert{}x + y\Vert{}^2 - \Vert{}x - y\Vert{}^2 = \big(\Vert{}x\Vert{}^2 + 2\langle x, y \rangle + \Vert{}y\Vert{}^2\big) - \big(\Vert{}x\Vert{}^2 - 2\langle x, y \rangle + \Vert{}y\Vert{}^2\big) = 4\langle x, y \rangle$$
 > Dzieląc stronami przez $4$, dostajemy $\langle x, y \rangle = \dfrac{\Vert{}x + y\Vert{}^2 - \Vert{}x - y\Vert{}^2}{4}$.
+
+---
+
+← [[Definicja - Norma wektora i jej własności|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Definicja - Zbieżność ciągów w przestrzeni euklidesowej|Następna]] →

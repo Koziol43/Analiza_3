@@ -19,6 +19,12 @@ flowchart TD
     B --> C["Sprowadź $$f(x, y) = c$$ do postaci<br/>kanonicznej i wypisz przypadki<br/>brzegowe (punkt, $$\emptyset$$)"]
     C --> D["Naszkicuj 3–4 poziomice w 2D ($$OXY$$)<br/>LINIĄ CIĄGŁĄ i podpisz wartości $$c$$"]
     D --> E["Podnieś poziomice na wysokości<br/>$$z = c$$ i połącz przekrojami<br/>w wykres 3D ($$OXYZ$$)"]
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,C,D,E start
+    class B ok
 ```
 
 <svg viewBox="0 0 360 175" style="max-width: 100%; height: auto; display: block; margin: 0.5rem auto;">
@@ -101,3 +107,7 @@ flowchart TD
 > - **3g) $z = -\sqrt{x^2 + y^2}$:**
 >   - $x^2 + y^2 = c^2$: dla $c < 0$ okręgi o promieniu $\lvert c \rvert$; dla $c = 0$ punkt $(0,0)$; dla $c > 0$ zbiór $\emptyset$.
 >   - *Wykres 3D:* dolna powłoka stożka kołowego skierowana w dół z ostrzem w $(0, 0, 0)$.
+
+---
+
+← [[Schemat - Wyznaczanie i rysowanie dziedziny funkcji w układzie współrzędnych|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Schemat - Badanie istnienia granicy funkcji wielu zmiennych|Następna]] →

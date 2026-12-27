@@ -50,3 +50,7 @@ powiązane:
 >    $$J_g(u, v) = \begin{bmatrix} 2u & \cos v \end{bmatrix} \implies J_g(0, 1) = \begin{bmatrix} 0 & \cos 1 \end{bmatrix}$$
 > 3. **Mnożenie macierzy:**
 >    $$J_{g \circ f}(1, 0) = J_g(0, 1) \cdot J_f(1, 0) = \begin{bmatrix} 0 & \cos 1 \end{bmatrix} \begin{bmatrix} 0 & 1 \\ 1 & 1 \end{bmatrix} = \begin{bmatrix} \cos 1 & \cos 1 \end{bmatrix}$$
+
+---
+
+← [[Twierdzenie - Pochodna n-tego rzędu i wzór Taylora|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Twierdzenie - O funkcji uwikłanej|Następna]] →

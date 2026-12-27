@@ -21,6 +21,13 @@ flowchart TD
     C --> D{"Kontrola symetrii Schwarza:<br/>czy $$f_{xy} = f_{yx}$$ (dla $$f \in C^2$$)?"}
     D -->|Nie| E["BŁĄD RACHUNKOWY!<br/>Sprawdź pochodne II rzędu"]
     D -->|Tak| F["Złóż ogólną macierz $$H_f(x)$$<br/>i podstaw współrzędne punktu $$P_0$$"]
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,B,C,F start
+    class D dec
+    class E warn
 ```
 
 > [!abstract] Postać macierzy Hessa w 2D i 3D
@@ -46,3 +53,7 @@ flowchart TD
 >      $$f_{xy} = \frac{1\cdot(x^2 + y^2) - y\cdot 2y}{(x^2 + y^2)^2} = \frac{x^2 - y^2}{(x^2 + y^2)^2}, \qquad f_{yx} = \frac{-1\cdot(x^2 + y^2) - (-x)\cdot 2x}{(x^2 + y^2)^2} = \frac{x^2 - y^2}{(x^2 + y^2)^2}$$
 > 3. **Ogólna macierz Hessa i podstawienie $P_0 = (1, 1)$:**
 >    $$H_f(x, y) = \frac{1}{(x^2 + y^2)^2} \begin{bmatrix} -2xy & x^2 - y^2 \\ x^2 - y^2 & 2xy \end{bmatrix} \implies H_f(1, 1) = \begin{bmatrix} -\dfrac{1}{2} & 0 \\[8pt] 0 & \dfrac{1}{2} \end{bmatrix}$$
+
+---
+
+← [[Schemat - Badanie różniczkowalności funkcji w punkcie|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Zadanie - Wyznaczanie macierzy Hessa dla zadanej funkcji|Następna]] →

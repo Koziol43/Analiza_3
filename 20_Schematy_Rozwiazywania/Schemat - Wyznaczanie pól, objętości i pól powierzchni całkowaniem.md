@@ -21,6 +21,12 @@ flowchart TD
     B -->|"Pole obszaru 2D"| C["Oblicz<br/>$$\iint_D 1\,dx\,dy$$<br/>(często w biegunowych)"]
     B -->|"Objętość bryły 3D"| D["Oblicz $$\iiint_V 1\,dx\,dy\,dz$$<br/>lub $$\iint_{D_{xy}} (\varphi_2 - \varphi_1)\,dx\,dy$$"]
     B -->|"Pole powierzchni $$z = f(x, y)$$"| E["Policz $$f_x, f_y$$ i oblicz<br/>$$\iint_D \sqrt{1 + f_x^2 + f_y^2}\,dx\,dy$$"]
+    classDef start fill:#1e3a5f,stroke:#60a5fa,stroke-width:2px,color:#f8fafc
+    classDef dec fill:#5c3d0e,stroke:#fbbf24,stroke-width:2px,color:#fef3c7
+    classDef ok fill:#14452f,stroke:#34d399,stroke-width:2px,color:#ecfdf5
+    classDef warn fill:#5c1a22,stroke:#f87171,stroke-width:2px,color:#fef2f2
+    class A,C,D,E start
+    class B dec
 ```
 
 > [!abstract] Dobieranie zmiennych przy polach i objętościach
@@ -55,3 +61,7 @@ flowchart TD
 >    &= \left[\alpha - \frac{\sin(2\alpha)}{2}\right]_{\pi/4}^{3\pi/4} = \left(\frac{3\pi}{4} - \frac{\sin\frac{3\pi}{2}}{2}\right) - \left(\frac{\pi}{4} - \frac{\sin\frac{\pi}{2}}{2}\right) \\
 >    &= \left(\frac{3\pi}{4} + \frac{1}{2}\right) - \left(\frac{\pi}{4} - \frac{1}{2}\right) = \mathbf{\frac{\pi}{2} + 1}
 >    \end{aligned}$$
+
+---
+
+← [[Schemat - Zamiana zmiennych na współrzędne biegunowe, walcowe i sferyczne|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Zadanie - Zmiana kolejności całkowania i obszar regularny|Następna]] →

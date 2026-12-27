@@ -72,3 +72,7 @@ powiązane:
 > - Masz $\oint_L (e^{x^2} - y)\,dx + (2x + \cos y^3)\,dy$ po okręgu $x^2 + y^2 = 4$ $\implies$ **Green**: $Q_x - P_y = 3$, wynik $3 \cdot 4\pi = 12\pi$.
 > - Masz $\oint_L y\,dx + z\,dy + x\,dz$ po przecięciu walca z płaszczyzną $\implies$ **Stokes** na płaskim dysku.
 > - Masz $\iint_{\partial V} \langle (x^3, y^3, z^3), \vec{n} \rangle\,dS$ po sferze $\implies$ **Gauss-Ostrogradski**: $\operatorname{div} F = 3(x^2 + y^2 + z^2)$.
+
+---
+
+← [[Zadanie - Twierdzenie Gaussa-Ostrogradskiego z domykaniem czaszy|Poprzednia]] · [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)|Spis treści (MOC)]] · [[Listy zadań|Następna]] →
