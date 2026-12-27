@@ -5,13 +5,15 @@ tags:
   - MOC
   - spis_tresci
 powiązane:
+  - "[[Zagadnienia na egzamin - Analiza Matematyczna 3 (2027)]]"
   - "[[Listy zadań]]"
   - "[[Zadania - Analiza wektorowa (całki krzywoliniowe i powierzchniowe)]]"
 ---
 # Analiza Matematyczna 3 - Baza Wiedzy (MOC)
 
 > [!abstract] Zakres skarbca
-> Kompletna baza wiedzy do przedmiotu **Analiza Matematyczna 3**, pokrywająca **wszystkie 30 zagadnień egzaminacyjnych (2027)** oraz Listy zadań 1–3 i zadania z analizy wektorowej. Numeracja pozycji poniżej jest ciągła (1–70).
+> Kompletna baza wiedzy do przedmiotu **Analiza Matematyczna 3** (numeracja ciągła 1–70).
+> Czytelna checklista wszystkich **30 zagadnień egzaminacyjnych (2027)** z podziałem na działy znajduje się w osobnej notatce: [[Zagadnienia na egzamin - Analiza Matematyczna 3 (2027)]].
 
 ---
 
@@ -139,17 +141,3 @@ powiązane:
 
 69. [[Listy zadań]] (Lista 1, Lista 2 oraz Lista 3 wraz ze zwijanym kluczem odpowiedzi).
 70. [[Zadania - Analiza wektorowa (całki krzywoliniowe i powierzchniowe)]] (zestaw zadań egzaminacyjnych do zagadnień 22–30 z rozwiązaniami i kluczem).
-
----
-
-> [!tip]- Mapa pokrycia 30 zagadnień egzaminacyjnych (2027)
->
-> | Zagadnienia | Kluczowe notatki w skarbcu |
-> | :--- | :--- |
-> | **1–3** ($\mathbb{R}^N$, ciągi, topologia) | [[Definicja - Przestrzeń euklidesowa RN]], [[Definicja - Norma wektora i jej własności]], [[Definicja - Iloczyn skalarny]], [[Definicja - Zbieżność ciągów w przestrzeni euklidesowej]], [[Definicja - Zbiory otwarte, domknięte i zwarte]] |
-> | **4–5** (Granica i ciągłość) | [[Definicja - Granica funkcji w sensie Heinego]], [[Definicja - Granica funkcji w sensie Cauchy'ego]], [[Definicja - Ciągłość funkcji w punkcie]] |
-> | **6–10** (Pochodne, Schwarz, Hess, Taylor) | [[Definicja - Pochodna kierunkowa]], [[Definicja - Pochodna cząstkowa]], [[Definicja - Różniczkowalność funkcji w punkcie]], [[Twierdzenie - Schwarza o pochodnych mieszanych]], [[Definicja - Macierz Hessa]], [[Twierdzenie - Pochodna n-tego rzędu i wzór Taylora]] |
-> | **11–16** (Ekstrema, gradient, łańcuch, uwikłana) | [[Definicja - Ekstremum lokalne]], [[Definicja - Gradient funkcji]], [[Definicja - Odwzorowanie wektorowe, macierz Jacobiego i klasa C1]], [[Twierdzenie - Reguła łańcucha (pochodna złożenia)]], [[Twierdzenie - O funkcji uwikłanej]], [[Definicja - Ekstremum warunkowe]] |
-> | **17–21** (Całka Riemanna, Fubini, zamiana zmiennych) | [[Definicja - Kostka N-wymiarowa i jej objętość]], [[Twierdzenie - Fubiniego i Lebesgue'a o całkowalności]], [[Definicja - Zbiór nieistotny i zbiór mierzalny w sensie Jordana]], [[Definicja - Zbiór normalny i regularny]], [[Twierdzenie - O zamianie zmiennych w całce wielokrotnej]], [[Definicja - Miara Jordana i zastosowania geometryczne całek]] |
-> | **22–26** (Krzywoliniowe, pola, Green) | [[Definicja - Całka krzywoliniowa pierwszego rodzaju]], [[Definicja - Pole wektorowe, dywergencja, rotacja i strumień]], [[Definicja - Całka krzywoliniowa drugiego rodzaju]], [[Definicja - Pole wektorowe zachowawcze i potencjał]], [[Twierdzenie - Greena]] |
-> | **27–30** (Płaty, powierzchniowe, Gauss, Stokes) | [[Definicja - Płat powierzchniowy, powierzchnia i orientacja]], [[Definicja - Całka powierzchniowa niezorientowana]], [[Definicja - Całka powierzchniowa zorientowana]], [[Twierdzenie - Gaussa-Ostrogradskiego]], [[Twierdzenie - Stokesa]] |
