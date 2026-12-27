@@ -6,6 +6,9 @@ tags:
   - twierdzenie_greena
   - calka_krzywoliniowa
   - analiza_wektorowa
+aliases:
+  - "Green"
+  - "Pole obszaru z tw. Greena"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Definicja - Całka krzywoliniowa drugiego rodzaju]]"
@@ -20,6 +23,27 @@ powiązane:
 >
 > Jeżeli funkcje $P, Q: U \to \mathbb{R}$ są klasy $C^1(U)$ na pewnym otwartym otoczeniu $U \supseteq D$, to zachodzi równość:
 > $$\oint_{\partial D^+} P \, dx + Q \, dy = \iint_D \left( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \right) dx \, dy$$
+
+<svg viewBox="0 0 360 175" style="max-width: 100%; height: auto; display: block; margin: 0.5rem auto;">
+  <defs>
+    <marker id="arr-grn" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0,0 L0,7 L7,3.5 z" fill="#22c55e"/>
+    </marker>
+    <marker id="arr-grn-h" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0,0 L0,7 L7,3.5 z" fill="#ef4444"/>
+    </marker>
+  </defs>
+  <path d="M 65 45 C 120 12, 250 14, 290 68 C 325 115, 255 158, 165 154 C 85 150, 32 100, 65 45 Z" fill="#4ea8de" fill-opacity="0.2" stroke="#22c55e" stroke-width="2.4"/>
+  <path d="M 192 24 L 166 24" fill="none" stroke="#22c55e" stroke-width="2.6" marker-end="url(#arr-grn)"/>
+  <path d="M 162 154 L 194 154" fill="none" stroke="#22c55e" stroke-width="2.6" marker-end="url(#arr-grn)"/>
+  <circle cx="178" cy="88" r="28" fill="none" stroke="#ef4444" stroke-width="2.2" stroke-dasharray="4,2"/>
+  <path d="M 168 60 L 188 60" fill="none" stroke="#ef4444" stroke-width="2.4" marker-end="url(#arr-grn-h)"/>
+  <text x="90" y="92" fill="#4ea8de" font-size="16" font-weight="bold">D</text>
+  <text x="160" y="92" fill="#ef4444" font-size="10">dziura</text>
+  <text x="202" y="26" fill="#22c55e" font-size="11" font-weight="bold">brzeg zewn. (CCW)</text>
+  <text x="212" y="74" fill="#ef4444" font-size="10" font-weight="bold">brzeg wewn. (CW)</text>
+  <text x="72" y="171" fill="currentColor" font-size="11">Orientacja dodatnia ∂D⁺: obszar D zawsze po LEWEJ stronie</text>
+</svg>
 
 > [!info] Zastosowanie do obliczania pola powierzchni obszaru płaskiego $D$
 > Wybierając funkcje $P, Q$ tak, aby $\dfrac{\partial Q}{\partial x} - \dfrac{\partial P}{\partial y} = 1$, otrzymujemy trzy równoważne wzory na pole $|D| = \iint_D 1 \, dx \, dy$ z użyciem samej całki po dodatnio zorientowanym brzegu $\partial D^+$:

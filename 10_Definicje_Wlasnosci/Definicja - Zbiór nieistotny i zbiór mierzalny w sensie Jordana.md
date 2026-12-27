@@ -35,3 +35,7 @@ powiązane:
 >   - pokrycie **co najwyżej przeliczalne** $\implies$ **zbiór nieistotny** (miary zero Lebesgue'a, używany w Twierdzeniu Lebesgue'a o całkowalności),
 >   - pokrycie **skończone** $\implies$ **zbiór miary zero Jordana** (np. zbiór $\mathbb{Q} \cap [0, 1]$ jest nieistotny, ale **nie** jest mierzalny w sensie Jordana, bo jego brzeg to cały odcinek $[0, 1]$ o długości $1 > 0$).
 > - **Ograniczoność zbioru $A$:** zbiór nieograniczony (np. cała płaszczyzna $\mathbb{R}^2$) nie może być zamknięty w żadnej kostce $C$, więc nie jest mierzalny w sensie Jordana.
+
+> [!example]- Dowód nieistotności zbioru przeliczalnego $A = \{a_1, a_2, \dots\} \subset \mathbb{R}^N$ oraz brak mierzalności $\mathbb{Q} \cap [0, 1]$
+> - **Nieistotność zbioru przeliczalnego:** ustalmy $\varepsilon > 0$. Każdy punkt $a_k$ pokrywamy kostką $C_k$ o środku w $a_k$ i objętości $\lvert C_k \rvert = \dfrac{\varepsilon}{2^{k+1}}$. Wówczas $A \subseteq \bigcup_{k=1}^{\infty} C_k$ oraz $\sum_{k=1}^{\infty} \lvert C_k \rvert = \dfrac{\varepsilon}{2} < \varepsilon \implies A$ jest **nieistotny**.
+> - **Brak mierzalności w sensie Jordana zbioru $B = \mathbb{Q} \cap [0, 1]$:** dla każdego podziału odcinka $[0, 1]$ na każdym podprzedziale funkcja $\chi_B$ przyjmuje zarówno $0$, jak i $1$, więc całka dolna wynosi $0$, a górna $1$ ($0 \neq 1 \implies B$ nie jest mierzalny w sensie Jordana).

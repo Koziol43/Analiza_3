@@ -6,6 +6,9 @@ tags:
   - calka_powierzchniowa
   - pole_powierzchni
   - analiza_wektorowa
+aliases:
+  - "Całka powierzchniowa I rodzaju"
+  - "Pole płata powierzchniowego"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Definicja - Płat powierzchniowy, powierzchnia i orientacja]]"

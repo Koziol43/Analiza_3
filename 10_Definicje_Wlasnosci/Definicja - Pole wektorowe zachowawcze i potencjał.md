@@ -6,6 +6,10 @@ tags:
   - pole_zachowawcze
   - potencjal
   - analiza_wektorowa
+aliases:
+  - "Potencjał pola"
+  - "Pole potencjalne"
+  - "Niezależność od drogi"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Definicja - Gradient funkcji]]"

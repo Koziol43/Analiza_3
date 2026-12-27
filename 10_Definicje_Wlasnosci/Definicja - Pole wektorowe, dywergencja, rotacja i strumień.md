@@ -8,6 +8,11 @@ tags:
   - rotacja
   - strumien_pola
   - analiza_wektorowa
+aliases:
+  - "Dywergencja"
+  - "Rotacja"
+  - "Strumień pola"
+  - "div i rot"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Definicja - Gradient funkcji]]"

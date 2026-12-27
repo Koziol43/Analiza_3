@@ -42,3 +42,9 @@ powiązane:
 
 > [!tip]- Intuicja
 > Dzieląc obszar lub bryłę na nieskończenie małe kosteczki o wymiarach $dx\,dy$ lub $dx\,dy\,dz$, całka z funkcji stałej $1$ po prostu **zlicza** ich łączną miarę (pole lub objętość), a pierwiastek $\sqrt{1 + f_x^2 + f_y^2}$ uwzględnia pochylenie powierzchni w obu kierunkach.
+
+> [!example]- Lista 3, zad. 8 – Pole powierzchni stożka $z^2 = x^2 + y^2$ dla $1 \leqslant z \leqslant 5$
+> 1. Dla $z \in [1, 5]$ bierzemy górną powłokę $f(x, y) = \sqrt{x^2 + y^2}$ nad pierścieniem $D = \{1 \leqslant x^2 + y^2 \leqslant 25\}$.
+> 2. Pochodne cząstkowe: $f_x = \dfrac{x}{\sqrt{x^2 + y^2}}$, $f_y = \dfrac{y}{\sqrt{x^2 + y^2}}$, więc $\sqrt{1 + f_x^2 + f_y^2} = \sqrt{1 + 1} = \sqrt{2}$.
+> 3. Pole powierzchni jako iloczyn $\sqrt{2}$ i miary Jordana pierścienia $D$ ($\lvert D \rvert = \pi(5^2 - 1^2) = 24\pi$):
+>    $$|S| = \iint_D \sqrt{2}\,dx\,dy = \sqrt{2}\cdot 24\pi = \mathbf{24\sqrt{2}\pi}$$

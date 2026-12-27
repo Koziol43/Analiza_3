@@ -27,6 +27,35 @@ powiązane:
 >
 > **Orientacja powierzchni:** powierzchnia $S$ jest **orientowalna (dwustronna)**, jeśli istnieje na niej **ciągłe** pole jednostkowych wektorów normalnych $\vec{n}: S \to \mathbb{R}^3$ ($\|\vec{n}(p)\| = 1$, $\vec{n}(p) \perp T_p S$). Wybór jednego z dwóch możliwych ciągłych pól ($\vec{n}$ albo $-\vec{n}$) nazywamy **orientacją powierzchni** (mówimy wtedy o powierzchni zorientowanej).
 
+<svg viewBox="0 0 360 175" style="max-width: 100%; height: auto; display: block; margin: 0.5rem auto;">
+  <defs>
+    <marker id="arr-pl-g" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0,0 L0,7 L7,3.5 z" fill="#22c55e"/>
+    </marker>
+    <marker id="arr-pl-r" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0,0 L0,7 L7,3.5 z" fill="#ef4444"/>
+    </marker>
+    <marker id="arr-pl-c" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L6,3 z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <rect x="24" y="68" width="76" height="66" fill="#4ea8de" fill-opacity="0.18" stroke="#4ea8de" stroke-width="2"/>
+  <text x="54" y="106" fill="#4ea8de" font-size="14" font-weight="bold">D</text>
+  <text x="38" y="150" fill="currentColor" font-size="11">(u, v) ∈ ℝ²</text>
+  <path d="M 110 92 Q 142 72 174 92" fill="none" stroke="currentColor" stroke-width="1.6" marker-end="url(#arr-pl-c)"/>
+  <text x="135" y="76" fill="currentColor" font-size="12" font-weight="bold">Φ</text>
+
+  <path d="M 185 118 Q 245 72 330 98 Q 315 148 255 154 Q 195 156 185 118 Z" fill="#4ea8de" fill-opacity="0.22" stroke="#4ea8de" stroke-width="2.2"/>
+  <circle cx="255" cy="112" r="4" fill="currentColor"/>
+  <line x1="255" y1="112" x2="305" y2="105" stroke="#22c55e" stroke-width="2.2" marker-end="url(#arr-pl-g)"/>
+  <line x1="255" y1="112" x2="275" y2="144" stroke="#22c55e" stroke-width="2.2" marker-end="url(#arr-pl-g)"/>
+  <line x1="255" y1="112" x2="245" y2="34" stroke="#ef4444" stroke-width="2.6" marker-end="url(#arr-pl-r)"/>
+  <text x="308" y="108" fill="#22c55e" font-size="11" font-weight="bold">Φ_u</text>
+  <text x="278" y="148" fill="#22c55e" font-size="11" font-weight="bold">Φ_v</text>
+  <text x="252" y="34" fill="#ef4444" font-size="11" font-weight="bold">N = Φ_u × Φ_v</text>
+  <text x="195" y="138" fill="#4ea8de" font-size="13" font-weight="bold">Σ</text>
+</svg>
+
 > [!info] Wektor normalny w najczęściej używanych postaciach płata
 >
 > | Postać płata $\Sigma$ | Wektor normalny $\vec{N}$ | Jednostkowy wektor normalny $\vec{n}$ |

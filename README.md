@@ -53,9 +53,9 @@ Następnie otwórz sklonowany folder `Analiza_3` w Obsidianie. Aby pobrać nowsz
 | Folder | Zawartość | Do czego służy |
 | :--- | :--- | :--- |
 | **`00_MOC`** | Spis treści (MOC) i lista 30 zagadnień | Punkt startowy nawigacji i checklista nauki do egzaminu |
-| **`10_Definicje_Wlasnosci`** | Definicje i twierdzenia (41 notatek) | Formalna teoria, własności, szkice dowodów i pułapki egzaminacyjne |
+| **`10_Definicje_Wlasnosci`** | Definicje, twierdzenia i ściągawki (42 notatki) | Formalna teoria, własności, ilustracje SVG, kontrprzykłady i pułapki egzaminacyjne |
 | **`20_Schematy_Rozwiazywania`** | Algorytmy i diagramy (21 notatek) | Krokowe instrukcje rozwiązywania zadań z diagramami Mermaid |
-| **`30_Zadania`** | Rozwiązane zadania i listy 1–3 + analiza wektorowa | Treści zadań, wzorcowe rozwiązania i zwijany klucz odpowiedzi |
+| **`30_Zadania`** | Wzorcowe zadania i listy 1–3 + analiza wektorowa (14 notatek) | Pełne rozwiązania krok po kroku oraz listy zadań ze zwijanym kluczem odpowiedzi |
 | **`99_Szablony`** | 5 gotowych szablonów notatek | Wzory do dopisywania własnych definicji, twierdzeń i zadań |
 
 ---
@@ -63,8 +63,8 @@ Następnie otwórz sklonowany folder `Analiza_3` w Obsidianie. Aby pobrać nowsz
 ## 4. Jak efektywnie korzystać ze skarbca
 
 1. **Zacznij od spisu treści (`00_MOC`):**
-   - Otwórz notatkę **`Analiza Matematyczna 3 - Baza Wiedzy (MOC)`** — zawiera pełny, ponumerowany (1–70) spis wszystkich notatek w logicznej kolejności wykładów.
-   - Do powtórek przed egzaminem otwórz **`Zagadnienia na egzamin - Analiza Matematyczna 3 (2027)`** — przy każdym z 30 zagadnień możesz zaznaczać checkboxy (`[x]`), śledząc postęp nauki.
+   - Otwórz notatkę **`Analiza Matematyczna 3 - Baza Wiedzy (MOC)`** — zawiera pełny, ponumerowany (1–77) spis wszystkich notatek w logicznej kolejności wykładów.
+   - Do powtórek przed egzaminem otwórz **`Zagadnienia na egzamin - Analiza Matematyczna 3 (2027)`** (checklista 30 zagadnień z checkboxami) oraz **`Zestawienie - Kontrprzykłady i ściągawka egzaminacyjna`**.
 2. **Korzystaj ze zwijanych bloków (calloutów):**
    - Sekcje **Wskazówki**, **Przykłady** oraz **Klucz odpowiedzi** są domyślnie zwinięte — najpierw spróbuj rozwiązać zadanie samodzielnie, a potem kliknij nagłówek bloku, aby odsłonić rozwiązanie.
 3. **Przełączaj widok czytania i edycji (`Ctrl + E`):**

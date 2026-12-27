@@ -12,8 +12,8 @@ powiązane:
 # Analiza Matematyczna 3 - Baza Wiedzy (MOC)
 
 > [!abstract] Zakres skarbca
-> Kompletna baza wiedzy do przedmiotu **Analiza Matematyczna 3** (numeracja ciągła 1–70).
-> Czytelna checklista wszystkich **30 zagadnień egzaminacyjnych (2027)** z podziałem na działy znajduje się w osobnej notatce: [[Zagadnienia na egzamin - Analiza Matematyczna 3 (2027)]].
+> Kompletna baza wiedzy do przedmiotu **Analiza Matematyczna 3** (numeracja ciągła 1–77).
+> Czytelna checklista wszystkich **30 zagadnień egzaminacyjnych (2027)** znajduje się w osobnej notatce: [[Zagadnienia na egzamin - Analiza Matematyczna 3 (2027)]], a skondensowana ściągawka z kontrprzykładami w [[Zestawienie - Kontrprzykłady i ściągawka egzaminacyjna]].
 
 ---
 
@@ -112,32 +112,39 @@ powiązane:
 52. [[Schemat - Obliczanie całek podwójnych po obszarach normalnych]] (wybór kolejności całkowania $OX$ vs $OY$, podział obszaru regularnego).
 53. [[Schemat - Zamiana zmiennych na współrzędne biegunowe, walcowe i sferyczne]] (wyznaczanie granic, jakobiany $r$ oraz $r^2\cos\theta$ / $r^2\sin\theta$).
 54. [[Schemat - Wyznaczanie pól, objętości i pól powierzchni całkowaniem]] (całka z $1$, przecięcia powierzchni, bryły i powierzchnie).
+55. [[Zadanie - Zmiana kolejności całkowania i obszar regularny]] (odwrócenie granic dla $e^{x^2}$ oraz trójkąt z Listy 3, zad. 2.4).
+56. [[Zadanie - Objętość bryły we współrzędnych walcowych i sferycznych]] (bryła Vivianiego — Lista 3, zad. 7c krok po kroku).
 
 ---
 
 ## 6. Analiza wektorowa: całki krzywoliniowe i powierzchniowe (zagadnienia 22–30)
 
 **Definicje i twierdzenia:**
-55. [[Definicja - Całka krzywoliniowa pierwszego rodzaju]] (definicja, zamiana na całkę oznaczoną, długość łuku i masa drutu).
-56. [[Definicja - Pole wektorowe, dywergencja, rotacja i strumień]] (pole wektorowe $F$, $\operatorname{div} F$, $\operatorname{rot} F$, strumień pola, tożsamości operatorowe).
-57. [[Definicja - Całka krzywoliniowa drugiego rodzaju]] (definicja, praca pola sił, parametryzacje zgodne i przeciwne).
-58. [[Definicja - Pole wektorowe zachowawcze i potencjał]] (potencjał $U$, niezależność od drogi, warunek konieczny i wystarczający).
-59. [[Twierdzenie - Greena]] (całka po brzegu obszaru 2D, dodatnia orientacja, obliczanie pola obszaru).
-60. [[Definicja - Płat powierzchniowy, powierzchnia i orientacja]] (płat regularny $\Phi(u, v)$, wektor normalny, orientacja powierzchni, powierzchnie nieorientowalne).
-61. [[Definicja - Całka powierzchniowa niezorientowana]] (I rodzaju, zamiana na całkę podwójną, pole płata powierzchniowego).
-62. [[Definicja - Całka powierzchniowa zorientowana]] (II rodzaju, strumień pola przez płat zorientowany, zamiana na całkę podwójną).
-63. [[Twierdzenie - Gaussa-Ostrogradskiego]] (twierdzenie o dywergencji, strumień przez powierzchnię zamkniętą).
-64. [[Twierdzenie - Stokesa]] (cyrkulacja po brzegu płata i strumień rotacji, związek z tw. Greena).
+57. [[Definicja - Całka krzywoliniowa pierwszego rodzaju]] (definicja, zamiana na całkę oznaczoną, długość łuku i masa drutu).
+58. [[Definicja - Pole wektorowe, dywergencja, rotacja i strumień]] (pole wektorowe $F$, $\operatorname{div} F$, $\operatorname{rot} F$, strumień pola, tożsamości operatorowe).
+59. [[Definicja - Całka krzywoliniowa drugiego rodzaju]] (definicja, praca pola sił, parametryzacje zgodne i przeciwne).
+60. [[Definicja - Pole wektorowe zachowawcze i potencjał]] (potencjał $U$, niezależność od drogi, warunek konieczny i wystarczający).
+61. [[Twierdzenie - Greena]] (całka po brzegu obszaru 2D, dodatnia orientacja, obliczanie pola obszaru).
+62. [[Definicja - Płat powierzchniowy, powierzchnia i orientacja]] (płat regularny $\Phi(u, v)$, wektor normalny, orientacja powierzchni, powierzchnie nieorientowalne).
+63. [[Definicja - Całka powierzchniowa niezorientowana]] (I rodzaju, zamiana na całkę podwójną, pole płata powierzchniowego).
+64. [[Definicja - Całka powierzchniowa zorientowana]] (II rodzaju, strumień pola przez płat zorientowany, zamiana na całkę podwójną).
+65. [[Twierdzenie - Gaussa-Ostrogradskiego]] (twierdzenie o dywergencji, strumień przez powierzchnię zamkniętą).
+66. [[Twierdzenie - Stokesa]] (cyrkulacja po brzegu płata i strumień rotacji, związek z tw. Greena).
 
-**Schematy rozwiązywania:**
-65. [[Schemat - Obliczanie całek krzywoliniowych pierwszego i drugiego rodzaju]] (parametryzacja, dobór orientacji, redukcja do całki 1D).
-66. [[Schemat - Badanie zachowawczości pola i wyznaczanie potencjału]] (sprawdzenie $\operatorname{rot} F = \vec{0}$, obszar jednospójny, całkowanie krok po kroku).
-67. [[Schemat - Obliczanie całek powierzchniowych]] (płat jawny $z = g(x, y)$ vs parametryczny $\Phi(u, v)$, orientacja wektora normalnego).
-68. [[Schemat - Wybór twierdzenia w analizie wektorowej (Green, Stokes, Gauss-Ostrogradski)]] (drzewo decyzyjne na egzamin i kolokwium).
+**Schematy i zadania wzorcowe:**
+67. [[Schemat - Obliczanie całek krzywoliniowych pierwszego i drugiego rodzaju]] (parametryzacja, dobór orientacji, redukcja do całki 1D).
+68. [[Schemat - Badanie zachowawczości pola i wyznaczanie potencjału]] (sprawdzenie $\operatorname{rot} F = \vec{0}$, obszar jednospójny, całkowanie krok po kroku).
+69. [[Schemat - Obliczanie całek powierzchniowych]] (płat jawny $z = g(x, y)$ vs parametryczny $\Phi(u, v)$, orientacja wektora normalnego).
+70. [[Schemat - Wybór twierdzenia w analizie wektorowej (Green, Stokes, Gauss-Ostrogradski)]] (drzewo decyzyjne na egzamin i kolokwium).
+71. [[Zadanie - Całka krzywoliniowa i potencjał pola zachowawczego]] (wyznaczanie potencjału w $\mathbb{R}^3$ i niezależność od drogi).
+72. [[Zadanie - Twierdzenie Greena z osobliwością (obszar z dziurą)]] (wycinanie koła wokół $(0, 0)$ dla pola z dziurą).
+73. [[Zadanie - Twierdzenie Stokesa na przecięciu walca i płaszczyzny]] (zamiana elipsy w 3D na płaski dysk z regułą prawej dłoni).
+74. [[Zadanie - Twierdzenie Gaussa-Ostrogradskiego z domykaniem czaszy]] (technika domykania otwartej paraboloidy płaskim wieczkiem).
 
 ---
 
-## 7. Materiały i listy zadań
+## 7. Materiały, listy zadań i powtórka egzaminacyjna
 
-69. [[Listy zadań]] (Lista 1, Lista 2 oraz Lista 3 wraz ze zwijanym kluczem odpowiedzi).
-70. [[Zadania - Analiza wektorowa (całki krzywoliniowe i powierzchniowe)]] (zestaw zadań egzaminacyjnych do zagadnień 22–30 z rozwiązaniami i kluczem).
+75. [[Zestawienie - Kontrprzykłady i ściągawka egzaminacyjna]] (klasyczne kontrprzykłady egzaminacyjne, jakobiany, elementy $ds / dS$, 4 wielkie wzory).
+76. [[Listy zadań]] (Lista 1, Lista 2 oraz Lista 3 wraz ze zwijanym kluczem odpowiedzi).
+77. [[Zadania - Analiza wektorowa (całki krzywoliniowe i powierzchniowe)]] (zestaw zadań egzaminacyjnych do zagadnień 22–30 z rozwiązaniami i kluczem).

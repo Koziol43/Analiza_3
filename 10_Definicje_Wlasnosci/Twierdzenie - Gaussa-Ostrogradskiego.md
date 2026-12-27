@@ -7,6 +7,9 @@ tags:
   - dywergencja
   - strumien_pola
   - analiza_wektorowa
+aliases:
+  - "Twierdzenie o dywergencji"
+  - "Gauss-Ostrogradski"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Definicja - Pole wektorowe, dywergencja, rotacja i strumień]]"
@@ -23,6 +26,32 @@ powiązane:
 > $$\iint_{\partial V} \langle F, \vec{n} \rangle \, dS = \iiint_{V} \operatorname{div} F \, dx \, dy \, dz$$
 > W zapisie współrzędnym:
 > $$\iint_{\partial V} P \, dy \wedge dz + Q \, dz \wedge dx + R \, dx \wedge dy = \iiint_{V} \left( \frac{\partial P}{\partial x} + \frac{\partial Q}{\partial y} + \frac{\partial R}{\partial z} \right) dx \, dy \, dz$$
+
+<svg viewBox="0 0 360 175" style="max-width: 100%; height: auto; display: block; margin: 0.5rem auto;">
+  <defs>
+    <marker id="arr-go-r" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0,0 L0,7 L7,3.5 z" fill="#ef4444"/>
+    </marker>
+    <marker id="arr-go-b" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L6,3 z" fill="#4ea8de"/>
+    </marker>
+  </defs>
+  <ellipse cx="180" cy="88" rx="82" ry="54" fill="#4ea8de" fill-opacity="0.18" stroke="#4ea8de" stroke-width="2.4"/>
+  <ellipse cx="180" cy="88" rx="82" ry="18" fill="none" stroke="#4ea8de" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="180" y1="34" x2="180" y2="10" stroke="#ef4444" stroke-width="2.4" marker-end="url(#arr-go-r)"/>
+  <line x1="262" y1="88" x2="296" y2="88" stroke="#ef4444" stroke-width="2.4" marker-end="url(#arr-go-r)"/>
+  <line x1="98" y1="88" x2="64" y2="88" stroke="#ef4444" stroke-width="2.4" marker-end="url(#arr-go-r)"/>
+  <line x1="180" y1="142" x2="180" y2="165" stroke="#ef4444" stroke-width="2.4" marker-end="url(#arr-go-r)"/>
+  <line x1="180" y1="88" x2="210" y2="68" stroke="#4ea8de" stroke-width="1.8" marker-end="url(#arr-go-b)"/>
+  <line x1="180" y1="88" x2="152" y2="68" stroke="#4ea8de" stroke-width="1.8" marker-end="url(#arr-go-b)"/>
+  <line x1="180" y1="88" x2="210" y2="108" stroke="#4ea8de" stroke-width="1.8" marker-end="url(#arr-go-b)"/>
+  <line x1="180" y1="88" x2="152" y2="108" stroke="#4ea8de" stroke-width="1.8" marker-end="url(#arr-go-b)"/>
+  <circle cx="180" cy="88" r="3.5" fill="#4ea8de"/>
+  <text x="190" y="24" fill="#ef4444" font-size="11" font-weight="bold">n (zewn.)</text>
+  <text x="301" y="92" fill="#ef4444" font-size="11" font-weight="bold">n</text>
+  <text x="122" y="54" fill="#4ea8de" font-size="13" font-weight="bold">V (div F)</text>
+  <text x="234" y="45" fill="#4ea8de" font-size="12" font-weight="bold">∂V</text>
+</svg>
 
 > [!info] Najważniejsze wnioski i zastosowania
 > - **Interpretacja fizyczna:** całkowity strumień płynu wypływający na zewnątrz przez zamkniętą powierzchnię $\partial V$ równa się sumie (całce) wydajności wszystkich źródeł i upustów ($\operatorname{div} F$) wewnątrz objętości $V$.

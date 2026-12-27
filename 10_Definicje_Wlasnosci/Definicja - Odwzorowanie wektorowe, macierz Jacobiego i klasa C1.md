@@ -6,6 +6,10 @@ tags:
   - macierz_jacobiego
   - klasa_C1
   - rachunek_rozniczkowy
+aliases:
+  - "Jakobian"
+  - "Macierz Jacobiego"
+  - "Klasa C1"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Definicja - Różniczkowalność funkcji w punkcie]]"
@@ -13,7 +17,7 @@ powiązane:
   - "[[Twierdzenie - O funkcji uwikłanej]]"
   - "[[Twierdzenie - O lokalnym odwracaniu odwzorowań]]"
 ---
-# Definicja - Odwzorowanie wektorowe, macierz Jacobiego i klasa $C^1$
+# Definicja - Odwzorowanie wektorowe, macierz Jacobiego i klasa C1
 
 > [!abstract] Pochodna odwzorowania $f: U \to \mathbb{R}^M$, macierz Jacobiego i klasa $C^1$
 > Niech $U \subseteq \mathbb{R}^N$ będzie zbiorem otwartym, $x_0 \in U$, a $f = (f_1, \dots, f_M): U \to \mathbb{R}^M$ odwzorowaniem wektorowym.

@@ -13,7 +13,7 @@ powiązane:
   - "[[Definicja - Zbieżność ciągów w przestrzeni euklidesowej]]"
   - "[[Definicja - Zbiory otwarte, domknięte i zwarte]]"
 ---
-# Definicja - Przestrzeń euklidesowa $\mathbb{R}^N$
+# Definicja - Przestrzeń euklidesowa RN
 
 > [!abstract] $\mathbb{R}^N$ jako przestrzeń wektorowa z iloczynem skalarnym i normą euklidesową
 > Niech $N \in \mathbb{N}_+$. Zbiór uporządkowanych $N$-tek liczb rzeczywistych:

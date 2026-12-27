@@ -6,6 +6,10 @@ tags:
   - macierz_hessa
   - pochodne_czastkowe
   - ekstrema
+aliases:
+  - "Hesjan"
+  - "Druga pochodna"
+  - "Funkcja dwukrotnie różniczkowalna"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Definicja - Pochodna cząstkowa]]"

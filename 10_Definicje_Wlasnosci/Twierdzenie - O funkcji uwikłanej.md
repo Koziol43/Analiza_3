@@ -5,6 +5,8 @@ tags:
   - twierdzenie
   - funkcja_uwiklana
   - rachunek_rozniczkowy
+aliases:
+  - "Funkcja uwikłana"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Definicja - Odwzorowanie wektorowe, macierz Jacobiego i klasa C1]]"

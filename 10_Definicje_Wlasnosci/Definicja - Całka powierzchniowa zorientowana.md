@@ -6,6 +6,9 @@ tags:
   - calka_powierzchniowa
   - strumien_pola
   - analiza_wektorowa
+aliases:
+  - "Całka powierzchniowa II rodzaju"
+  - "Strumień przez powierzchnię"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Definicja - Płat powierzchniowy, powierzchnia i orientacja]]"

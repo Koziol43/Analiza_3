@@ -6,6 +6,9 @@ tags:
   - ekstrema
   - ekstrema_warunkowe
   - mnozniki_lagrangea
+aliases:
+  - "Mnożniki Lagrange'a"
+  - "Ekstrema związane"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Definicja - Ekstremum lokalne]]"
@@ -67,3 +70,9 @@ powiązane:
 
 > [!tip]- Intuicja geometryczna (równoległość gradientów)
 > Szukając najwyższej poziomicy $f = c$, która jeszcze dotyka krzywej ograniczeń $g = 0$, trafiamy na punkt **styczności** obu krzywych. W punkcie styczności obie krzywe mają wspólną prostą styczną, a więc ich wektory normalne ($\nabla f(x_0)$ oraz $\nabla g(x_0)$) muszą być **równoległe**: $\nabla f(x_0) = -\lambda \nabla g(x_0)$.
+
+> [!example]- Ekstrema warunkowe $f(x, y) = x + y$ na okręgu $x^2 + y^2 = 2$
+> 1. **Warunek rangi:** $g(x, y) = x^2 + y^2 - 2$, $\nabla g = (2x, 2y) = \vec{0} \iff (0, 0) \notin H \implies \operatorname{rk}(J_g) = 1$ na całym okręgu $H$.
+> 2. **Funkcja Lagrange'a:** $L(x, y, \lambda) = x + y + \lambda(x^2 + y^2 - 2)$.
+>    $$\begin{cases} 1 + 2\lambda x = 0 \implies x = -\frac{1}{2\lambda} \\ 1 + 2\lambda y = 0 \implies y = -\frac{1}{2\lambda} \\ x^2 + y^2 = 2 \end{cases} \implies \frac{1}{4\lambda^2} + \frac{1}{4\lambda^2} = 2 \implies \lambda = \pm\frac{1}{2}$$
+> 3. **Kandydaci i rozstrzygnięcie:** dla $\lambda = -\frac{1}{2}$ mamy $P_1(1, 1)$ ($f = 2$, maksimum warunkowe), a dla $\lambda = \frac{1}{2}$ mamy $P_2(-1, -1)$ ($f = -2$, minimum warunkowe — okrąg $H$ jest zwarty, więc z Tw. Weierstrassa to ekstrema globalne na $H$).

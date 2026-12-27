@@ -11,7 +11,7 @@ powiązane:
   - "[[Definicja - Norma wektora i jej własności]]"
   - "[[Definicja - Zbiory otwarte, domknięte i zwarte]]"
 ---
-# Algorytm: Badanie zbieżności ciągów w przestrzeni $\mathbb{R}^N$
+# Algorytm: Badanie zbieżności ciągów w przestrzeni euklidesowej
 
 > [!abstract] Zbieżność po współrzędnych w $\mathbb{R}^N$
 > Ciąg punktów $P_n = (x_n^{(1)}, \dots, x_n^{(N)}) \in \mathbb{R}^N$ jest zbieżny do granicy $P = (g_1, \dots, g_N) \in \mathbb{R}^N$ (tzn. $\lim_{n \to \infty} \|P_n - P\| = 0$) **wtedy i tylko wtedy**, gdy każda jego współrzędna zbiega do skończonej granicy:

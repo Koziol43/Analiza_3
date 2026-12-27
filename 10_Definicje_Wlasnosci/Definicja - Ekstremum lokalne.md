@@ -6,6 +6,9 @@ tags:
   - ekstrema
   - ekstrema_lokalne
   - rachunek_rozniczkowy
+aliases:
+  - "Kryterium Sylvestera"
+  - "Warunek Fermata"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Definicja - Macierz Hessa]]"

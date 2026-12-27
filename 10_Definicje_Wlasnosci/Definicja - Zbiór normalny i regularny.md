@@ -71,3 +71,9 @@ powiązane:
 > [!warning] Pułapki kolokwialne
 > - **Stałe granice zawsze w całce zewnętrznej:** w opisie normalnym względem $OX$ liczby $a, b$ dotyczą zmiennej $x$, a funkcje $\varphi(x), \psi(x)$ zmiennej $y$ — nigdy nie wstawiaj zmiennych do granic zewnętrznej całki!
 > - **Pierścień kołowy $1 \leqslant x^2 + y^2 \leqslant 4$:** nie jest zbiorem normalnym jako całość (pionowa prosta przecina go w dwóch rozłącznych odcinkach), ale jest **obszarem regularnym** (można go podzielić prostymi na 4 obszary normalne lub policzyć we współrzędnych biegunowych).
+
+> [!example]- Lista 3, zad. 2.3 – Wybór osi normalności (jeden obszar wzgl. $OY$ zamiast dwóch wzgl. $OX$)
+> Obszar $D$ ograniczony krzywymi $y = \sqrt{x}$, $y = 2 - x$ oraz osią $OX$ ($y = 0$):
+> - **Względem $OX$** wymaga rozbicia na dwa obszary ($x \in [0, 1]$ pod $y = \sqrt{x}$ oraz $x \in [1, 2]$ pod $y = 2 - x$).
+> - **Względem $OY$** jest jednym obszarem normalnym: $0 \leqslant y \leqslant 1$ oraz $y^2 \leqslant x \leqslant 2 - y$:
+>   $$\iint_D 15x\,dx\,dy = \int_0^1 \left(\int_{y^2}^{2-y} 15x\,dx\right) dy = \frac{15}{2}\int_0^1 \big((2 - y)^2 - y^4\big)\,dy = \frac{15}{2}\left(\frac{7}{3} - \frac{1}{5}\right) = \mathbf{16}$$

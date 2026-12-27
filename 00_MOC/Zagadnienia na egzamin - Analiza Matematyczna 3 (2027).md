@@ -7,6 +7,7 @@ tags:
   - spis_tresci
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
+  - "[[Zestawienie - Kontrprzykłady i ściągawka egzaminacyjna]]"
   - "[[Listy zadań]]"
   - "[[Zadania - Analiza wektorowa (całki krzywoliniowe i powierzchniowe)]]"
 ---
@@ -92,10 +93,10 @@ powiązane:
   - **Teoria:** [[Definicja - Zbiór nieistotny i zbiór mierzalny w sensie Jordana]] · [[Twierdzenie - Fubiniego i Lebesgue'a o całkowalności]]
 - [ ] **19. Zbiory mierzalne, funkcje całkowalne na zbiorach mierzalnych, całka na zbiorach normalnych i regularnych**
   - **Teoria:** [[Definicja - Zbiór nieistotny i zbiór mierzalny w sensie Jordana]] · [[Definicja - Zbiór normalny i regularny]]
-  - **Praktyka:** [[Schemat - Obliczanie całek podwójnych po obszarach normalnych]]
+  - **Praktyka:** [[Schemat - Obliczanie całek podwójnych po obszarach normalnych]] · [[Zadanie - Zmiana kolejności całkowania i obszar regularny]]
 - [ ] **20. Twierdzenie o zamianie zmiennych — współrzędne biegunowe, sferyczne i walcowe**
   - **Teoria:** [[Twierdzenie - O zamianie zmiennych w całce wielokrotnej]]
-  - **Praktyka:** [[Schemat - Zamiana zmiennych na współrzędne biegunowe, walcowe i sferyczne]]
+  - **Praktyka:** [[Schemat - Zamiana zmiennych na współrzędne biegunowe, walcowe i sferyczne]] · [[Zadanie - Objętość bryły we współrzędnych walcowych i sferycznych]]
 - [ ] **21. Zastosowanie całek funkcji wielu zmiennych — miara Jordana zbioru, obliczanie pól oraz objętości**
   - **Teoria:** [[Definicja - Miara Jordana i zastosowania geometryczne całek]]
   - **Praktyka:** [[Schemat - Wyznaczanie pól, objętości i pól powierzchni całkowaniem]]
@@ -114,10 +115,10 @@ powiązane:
   - **Praktyka:** [[Schemat - Obliczanie całek krzywoliniowych pierwszego i drugiego rodzaju]]
 - [ ] **25. Zachowawcze pole wektorowe — definicja i własności całki krzywoliniowej pola zachowawczego**
   - **Teoria:** [[Definicja - Pole wektorowe zachowawcze i potencjał]]
-  - **Praktyka:** [[Schemat - Badanie zachowawczości pola i wyznaczanie potencjału]]
+  - **Praktyka:** [[Schemat - Badanie zachowawczości pola i wyznaczanie potencjału]] · [[Zadanie - Całka krzywoliniowa i potencjał pola zachowawczego]]
 - [ ] **26. Twierdzenie Greena i jego zastosowanie do obliczania pola powierzchni obszaru**
   - **Teoria:** [[Twierdzenie - Greena]]
-  - **Praktyka:** [[Schemat - Wybór twierdzenia w analizie wektorowej (Green, Stokes, Gauss-Ostrogradski)]]
+  - **Praktyka:** [[Schemat - Wybór twierdzenia w analizie wektorowej (Green, Stokes, Gauss-Ostrogradski)]] · [[Zadanie - Twierdzenie Greena z osobliwością (obszar z dziurą)]]
 
 ---
 
@@ -133,10 +134,11 @@ powiązane:
   - **Praktyka:** [[Schemat - Obliczanie całek powierzchniowych]]
 - [ ] **30. Twierdzenie Gaussa-Ostrogradskiego i twierdzenie Stokesa**
   - **Teoria:** [[Twierdzenie - Gaussa-Ostrogradskiego]] · [[Twierdzenie - Stokesa]]
-  - **Praktyka:** [[Schemat - Wybór twierdzenia w analizie wektorowej (Green, Stokes, Gauss-Ostrogradski)]]
+  - **Praktyka:** [[Schemat - Wybór twierdzenia w analizie wektorowej (Green, Stokes, Gauss-Ostrogradski)]] · [[Zadanie - Twierdzenie Stokesa na przecięciu walca i płaszczyzny]] · [[Zadanie - Twierdzenie Gaussa-Ostrogradskiego z domykaniem czaszy]]
 
 ---
 
-> [!tip]- Zestawy zadań do ćwiczeń przed egzaminem
+> [!tip]- Zestawy zadań i powtórka przed egzaminem
+> - **Kontrprzykłady i ściągawka wzorów:** [[Zestawienie - Kontrprzykłady i ściągawka egzaminacyjna]]
 > - **Zagadnienia 1–21:** [[Listy zadań]] (Lista 1, Lista 2, Lista 3 z kluczem odpowiedzi)
 > - **Zagadnienia 22–30:** [[Zadania - Analiza wektorowa (całki krzywoliniowe i powierzchniowe)]] (zestaw zadań egzaminacyjnych z kluczem odpowiedzi)

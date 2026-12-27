@@ -11,7 +11,7 @@ powiązane:
   - "[[Definicja - Zbiór nieistotny i zbiór mierzalny w sensie Jordana]]"
   - "[[Twierdzenie - Fubiniego i Lebesgue'a o całkowalności]]"
 ---
-# Definicja - Kostka $N$-wymiarowa i jej objętość
+# Definicja - Kostka N-wymiarowa i jej objętość
 
 > [!abstract] Kostka domknięta w $\mathbb{R}^N$, jej objętość oraz całka na kostce
 > 1. **Kostką $N$-wymiarową (domkniętą)** nazywamy iloczyn kartezjański $N$ domkniętych przedziałów ograniczonych:
@@ -30,3 +30,7 @@ powiązane:
 > [!warning] Pułapki kolokwialne
 > - **Ograniczoność funkcji jest konieczna:** w definicji całki Riemanna na kostce funkcja $f$ **musi być ograniczona** na $C$ (całki niewłaściwe wymagają osobnego przejścia granicznego).
 > - **Całkę na kostce liczymy iteracyjnie:** w praktyce nie budujemy sum Darboux — przechodzimy na całki iterowane z [[Twierdzenie - Fubiniego i Lebesgue'a o całkowalności|Twierdzenia Fubiniego]].
+
+> [!example]- Lista 3, zad. 1.1 – Całka Riemanna na prostokącie $R = [1, 2] \times [4, 6]$
+> Objętość (pole) kostki $R$ wynosi $\lvert R \rvert = (2 - 1)(6 - 4) = 2$. Ponieważ funkcja $f(x, y) = \dfrac{x}{y^2}$ jest ciągła na zwartej kostce $R$, jest całkowalna w sensie Riemanna, a z Twierdzenia Fubiniego:
+> $$\iint_R \frac{x}{y^2}\,dx\,dy = \left(\int_1^2 x\,dx\right)\left(\int_4^6 \frac{1}{y^2}\,dy\right) = \left[\frac{x^2}{2}\right]_1^2 \cdot \left[-\frac{1}{y}\right]_4^6 = \frac{3}{2} \cdot \left(\frac{1}{4} - \frac{1}{6}\right) = \frac{3}{2}\cdot\frac{1}{12} = \mathbf{\frac{1}{8}}$$

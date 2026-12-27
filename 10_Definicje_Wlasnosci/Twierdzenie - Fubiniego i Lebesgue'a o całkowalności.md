@@ -6,6 +6,10 @@ tags:
   - twierdzenie_fubiniego
   - twierdzenie_lebesguea
   - calka_riemanna
+aliases:
+  - "Twierdzenie Fubiniego"
+  - "Całki iterowane"
+  - "Twierdzenie Lebesgue'a"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Definicja - Kostka N-wymiarowa i jej objętość]]"

@@ -6,6 +6,9 @@ tags:
   - ekstrema_globalne
   - twierdzenie_weierstrassa
   - optymalizacja
+aliases:
+  - "Twierdzenie Weierstrassa"
+  - "Ekstrema globalne"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Definicja - Zbiory otwarte, domknięte i zwarte]]"
@@ -37,3 +40,9 @@ powiązane:
 
 > [!tip]- Trik egzaminacyjny z Twierdzenia Weierstrassa (zad. 11, 13d, 14)
 > Jeśli zbiór $D$ jest **zwarty** (np. elipsoida w zad. 13d lub domknięty trójkąt w zad. 11 i 14), a z równań różniczkowych dostajesz skończoną listę kandydatów (np. $2$ punkty na elipsoidzie w zad. 13d albo $1$ punkt wewnątrz trójkąta przy zerowaniu się funkcji na całym brzegu w zad. 11 i 14), **twierdzenie Weierstrassa gwarantuje**, że ekstremum globalne istnieje — więc nie musisz już badać żadnych drugich pochodnych ani macierzy obrzeżonej!
+
+> [!example]- Lista 2, zad. 9b – Kresy funkcji $f(x, y) = (4x - x^2)\cos y$ na prostokącie $[1, 3] \times \left[-\frac{\pi}{4}, \frac{\pi}{4}\right]$
+> Zbiór $D$ jest zwarty, a $f$ ciągła, więc z Twierdzenia Weierstrassa osiąga na $D$ minimum i maksimum globalne:
+> - **Wnętrze $\operatorname{int} D$:** $f_x = (4 - 2x)\cos y = 0 \implies x = 2$; $f_y = -(4x - x^2)\sin y = 0 \implies y = 0$. Punkt $P_0(2, 0) \in \operatorname{int} D$ daje $f(2, 0) = \mathbf{4}$.
+> - **Brzeg i wierzchołki:** ponieważ $4x - x^2 = 4 - (x - 2)^2 \in [3, 4]$ (minimum równe $3$ na $x \in \{1, 3\}$) oraz $\cos y \in \left[\frac{\sqrt{2}}{2}, 1\right]$ (minimum równe $\frac{\sqrt{2}}{2}$ na $y = \pm\frac{\pi}{4}$), najmniejszą wartość przyjmują cztery wierzchołki: $f\left(1, \pm\frac{\pi}{4}\right) = f\left(3, \pm\frac{\pi}{4}\right) = \mathbf{\dfrac{3\sqrt{2}}{2}}$.
+> - **Wynik:** $f_{\max} = 4$ w $(2, 0)$ oraz $f_{\min} = \dfrac{3\sqrt{2}}{2}$ w czterech wierzchołkach prostokąta.

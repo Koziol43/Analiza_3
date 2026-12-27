@@ -6,6 +6,9 @@ tags:
   - wzor_taylora
   - pochodne_wyzszych_rzedow
   - rachunek_rozniczkowy
+aliases:
+  - "Wzór Taylora"
+  - "Pochodne wyższych rzędów"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Definicja - Macierz Hessa]]"
@@ -13,7 +16,7 @@ powiązane:
   - "[[Definicja - Różniczkowalność funkcji w punkcie]]"
   - "[[Definicja - Ekstremum lokalne]]"
 ---
-# Twierdzenie - Pochodna $n$-tego rzędu i wzór Taylora
+# Twierdzenie - Pochodna n-tego rzędu i wzór Taylora
 
 > [!abstract] Pochodna $n$-tego rzędu, zapis wielowskaźnikowy i Wzór Taylora w $\mathbb{R}^N$
 > Niech $U \subseteq \mathbb{R}^N$ będzie zbiorem otwartym, $f: U \to \mathbb{R}$.

@@ -7,6 +7,9 @@ tags:
   - rotacja
   - cyrkulacja
   - analiza_wektorowa
+aliases:
+  - "Stokes"
+  - "Cyrkulacja i rotacja"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Definicja - Pole wektorowe, dywergencja, rotacja i strumień]]"
@@ -25,6 +28,26 @@ powiązane:
 > $$\oint_{\partial \Sigma} \langle F, d\gamma \rangle = \iint_{\Sigma} \langle \operatorname{rot} F, \, \vec{n} \rangle \, dS$$
 > W zapisie współrzędnym:
 > $$\oint_{\partial \Sigma} P \, dx + Q \, dy + R \, dz = \iint_{\Sigma} \left(\frac{\partial R}{\partial y} - \frac{\partial Q}{\partial z}\right) dy \wedge dz + \left(\frac{\partial P}{\partial z} - \frac{\partial R}{\partial x}\right) dz \wedge dx + \left(\frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y}\right) dx \wedge dy$$
+
+<svg viewBox="0 0 360 175" style="max-width: 100%; height: auto; display: block; margin: 0.5rem auto;">
+  <defs>
+    <marker id="arr-st-r" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0,0 L0,7 L7,3.5 z" fill="#ef4444"/>
+    </marker>
+    <marker id="arr-st-g" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0,0 L0,7 L7,3.5 z" fill="#22c55e"/>
+    </marker>
+  </defs>
+  <path d="M 80 116 C 95 28, 265 28, 280 116" fill="#4ea8de" fill-opacity="0.22" stroke="#4ea8de" stroke-width="2.2"/>
+  <ellipse cx="180" cy="116" rx="100" ry="26" fill="#4ea8de" fill-opacity="0.1" stroke="#22c55e" stroke-width="2.6"/>
+  <path d="M 164 142 L 200 142" fill="none" stroke="#22c55e" stroke-width="2.8" marker-end="url(#arr-st-g)"/>
+  <line x1="180" y1="50" x2="180" y2="14" stroke="#ef4444" stroke-width="2.6" marker-end="url(#arr-st-r)"/>
+  <circle cx="180" cy="50" r="3.5" fill="#ef4444"/>
+  <text x="190" y="26" fill="#ef4444" font-size="12" font-weight="bold">n (kciuk)</text>
+  <text x="120" y="84" fill="#4ea8de" font-size="13" font-weight="bold">Σ (rot F)</text>
+  <text x="208" y="156" fill="#22c55e" font-size="11" font-weight="bold">∂Σ (palce prawej dłoni)</text>
+  <text x="66" y="172" fill="currentColor" font-size="11">Cyrkulacja po brzegu ∂Σ = strumień rot F przez płat Σ</text>
+</svg>
 
 > [!info] Kluczowe własności i związki z innymi twierdzeniami
 > - **Uogólnienie twierdzenia Greena:** gdy płat $\Sigma = D$ leży płasko na płaszczyźnie $OXY$ z orientacją w górę $\vec{n} = (0, 0, 1)$ oraz $F = (P, Q, 0)$, to $\langle \operatorname{rot} F, \vec{n} \rangle = \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y}$, a twierdzenie Stokesa redukuje się dokładnie do [[Twierdzenie - Greena|twierdzenia Greena]].

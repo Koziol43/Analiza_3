@@ -6,6 +6,9 @@ tags:
   - pochodne_czastkowe
   - twierdzenie_schwarza
   - rachunek_rozniczkowy
+aliases:
+  - "Twierdzenie Schwarza"
+  - "Pochodne mieszane"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Definicja - Pochodna cząstkowa]]"

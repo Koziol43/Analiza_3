@@ -9,6 +9,15 @@ tags:
   - klucz_odpowiedzi
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
+  - "[[Zagadnienia na egzamin - Analiza Matematyczna 3 (2027)]]"
+  - "[[Definicja - Norma wektora i jej własności]]"
+  - "[[Definicja - Iloczyn skalarny]]"
+  - "[[Schemat - Określanie cech topologicznych zbiorów]]"
+  - "[[Schemat - Badanie istnienia granicy funkcji wielu zmiennych]]"
+  - "[[Schemat - Znajdowanie ekstremów lokalnych funkcji]]"
+  - "[[Schemat - Wyznaczanie ekstremów warunkowych]]"
+  - "[[Schemat - Obliczanie całek podwójnych po obszarach normalnych]]"
+  - "[[Schemat - Zamiana zmiennych na współrzędne biegunowe, walcowe i sferyczne]]"
 ---
 # Analiza Matematyczna 3 – Listy zadań
 
@@ -202,7 +211,7 @@ powiązane:
 ## Klucz odpowiedzi
 
 > [!success]- Lista 1 – Zadania 1–5 (Norma, dziedziny, poziomice, parametryzacja)
-> - **Zad. 1:** dowód z definicji normy (zob. `[[Definicja - Norma wektora i jej własności]]`).
+> - **Zad. 1:** dowód z definicji normy (zob. [[Definicja - Norma wektora i jej własności]]).
 > - **Zad. 2 (Dziedziny):**
 >   - **a)** $D_f = \{(x, y) \in \mathbb{R}^2 : y \geqslant x^2\}$ (nad parabolą wraz z brzegiem),
 >   - **b)** $D_f = \{(x, y) \in \mathbb{R}^2 : 0 < x^2 + y^2 < 1\}$ (wnętrze koła bez okręgu i bez $(0, 0)$),
@@ -227,7 +236,7 @@ powiązane:
 >   - **c)** $r(t) = (t, \; 1 - t^2), \quad t \in [-1, 1]$.
 
 > [!success]- Lista 1 – Zadania 6–11 (Iloczyn skalarny, ciągi, zbiory, granice i ciągłość)
-> - **Zad. 6:** dowody z własności sumy i tw. cosinusów (zob. `[[Definicja - Iloczyn skalarny]]`).
+> - **Zad. 6:** dowody z własności sumy i tw. cosinusów (zob. [[Definicja - Iloczyn skalarny]]).
 > - **Zad. 7 (Zbieżność ciągów):**
 >   - **a)** zbieżny do $(0, 1)$,
 >   - **b)** zbieżny do $(1, 0)$,

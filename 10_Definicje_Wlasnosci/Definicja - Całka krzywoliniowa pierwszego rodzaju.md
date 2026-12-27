@@ -6,6 +6,9 @@ tags:
   - calka_krzywoliniowa
   - dlugosc_luku
   - analiza_wektorowa
+aliases:
+  - "Długość łuku"
+  - "Całka krzywoliniowa niezorientowana"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Schemat - Parametryzacja krzywych]]"
@@ -27,6 +30,28 @@ powiązane:
 > - w $\mathbb{R}^2$ dla $\gamma(t) = (x(t), y(t))$: $\quad ds = \sqrt{\big(x'(t)\big)^2 + \big(y'(t)\big)^2} \, dt$,
 > - w $\mathbb{R}^3$ dla $\gamma(t) = (x(t), y(t), z(t))$: $\quad ds = \sqrt{\big(x'(t)\big)^2 + \big(y'(t)\big)^2 + \big(z'(t)\big)^2} \, dt$,
 > - dla wykresu funkcji $y = g(x)$, $x \in [a, b]$: $\quad ds = \sqrt{1 + \big(g'(x)\big)^2} \, dx$.
+
+<svg viewBox="0 0 360 175" style="max-width: 100%; height: auto; display: block; margin: 0.5rem auto;">
+  <defs>
+    <marker id="arr-k1" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L6,3 z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <line x1="65" y1="138" x2="65" y2="18" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-k1)"/>
+  <line x1="65" y1="138" x2="315" y2="138" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-k1)"/>
+  <line x1="65" y1="138" x2="22" y2="165" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-k1)"/>
+  <path d="M 92 146 Q 165 112 248 148 L 248 64 Q 165 24 92 78 Z" fill="#4ea8de" fill-opacity="0.22" stroke="#4ea8de" stroke-width="1.8"/>
+  <path d="M 92 146 Q 165 112 248 148" fill="none" stroke="#f97316" stroke-width="2.8"/>
+  <rect x="164" y="45" width="16" height="82" fill="#22c55e" fill-opacity="0.32" stroke="#22c55e" stroke-width="1.5"/>
+  <line x1="164" y1="127" x2="180" y2="127" stroke="#ef4444" stroke-width="3"/>
+  <text x="71" y="23" fill="currentColor" font-size="11">z</text>
+  <text x="310" y="131" fill="currentColor" font-size="11">y</text>
+  <text x="15" y="166" fill="currentColor" font-size="11">x</text>
+  <text x="255" y="153" fill="#f97316" font-size="12" font-weight="bold">krzywa L</text>
+  <text x="254" y="64" fill="#4ea8de" font-size="11">z = f(x, y)</text>
+  <text x="165" y="143" fill="#ef4444" font-size="11" font-weight="bold">ds</text>
+  <text x="186" y="88" fill="#22c55e" font-size="11">f(γ(t))·ds</text>
+</svg>
 
 > [!info] Własności i zastosowania (długość łuku, masa drutu)
 > - **Niezależność od parametryzacji i orientacji:** wartość całki $\int_L f \, ds$ **nie zależy** od wyboru parametryzacji regularnej ani od kierunku przebiegania krzywej $L$ (stąd nazwa: całka *niezorientowana*).

@@ -6,6 +6,9 @@ tags:
   - regula_lancucha
   - pochodna_zlozenia
   - rachunek_rozniczkowy
+aliases:
+  - "Reguła łańcucha"
+  - "Pochodna złożenia"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Definicja - Różniczkowalność funkcji w punkcie]]"

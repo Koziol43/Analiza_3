@@ -6,6 +6,9 @@ tags:
   - topologia
   - zbiory
   - przestrzen_Rn
+aliases:
+  - "Twierdzenie Heinego-Borela"
+  - "Topologia RN"
 powiązane:
   - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
   - "[[Definicja - Norma wektora i jej własności]]"
@@ -61,3 +64,8 @@ powiązane:
 > - **NIE jest otwarty:** $\exists x_0 \in D \; \forall r > 0 \; \exists y \in B(x_0, r) : y \notin D$ *(wskaż punkt na brzegu należącym do $D$ i punkt tuż poza nim w odległości $< r$)*.
 > - **NIE jest domknięty:** $\exists (x_n) \subseteq D : \lim_{n \to \infty} x_n = x_0 \;\land\; x_0 \notin D$ *(wskaż ciąg z $D$ uciekający na brakujący brzeg)*.
 > - **NIE jest ograniczony:** $\exists (x_n) \subseteq D : \lim_{n \to \infty} \Vert{}x_n\Vert{} = +\infty$.
+
+> [!example]- Porównanie trzech klasycznych zbiorów w $\mathbb{R}^2$
+> - **Otwarty, niezwarty:** $D_1 = \{(x, y) : x^2 + y^2 < 4\}$ (kula otwarta — ciąg $\left(2 - \frac{1}{n}, 0\right) \in D_1$ zbiega do $(2, 0) \notin D_1$, więc nie jest domknięty).
+> - **Domknięty i zwarty:** $D_2 = \{(x, y) : 1 \leqslant x^2 + y^2 \leqslant 4\}$ (przeciwobraz $[1, 4]$ przez funkcję ciągłą, ograniczony normą $\leqslant 2$ $\implies$ zwarty z Tw. Heinego-Borela).
+> - **Domknięty, ale niezwarty:** $D_3 = \{(x, y) : \lvert x \rvert \leqslant 1, \; \lvert y \rvert \geqslant 2\}$ (domknięty, lecz ciąg $(0, n) \in D_3$ ma normę $n \to +\infty$, więc nieograniczony).

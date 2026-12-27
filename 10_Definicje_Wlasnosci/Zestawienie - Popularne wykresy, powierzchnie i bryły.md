@@ -55,3 +55,8 @@ powiązane:
 > [!warning]- Najczęstsze pomyłki przy rozpoznawaniu i rysowaniu
 > - **Znak przy pierwiastku:** równanie $z = -\sqrt{x^2 + y^2}$ opisuje wyłącznie **dolną** powłokę stożka ($z \leqslant 0$), a nie cały podwójny stożek $z^2 = x^2 + y^2$.
 > - **Zwijanie do kwadratu:** w nierówności $2x \leqslant x^2 + y^2 \leqslant 4x$ przenieś $2x$ i $4x$ na stronę z $x^2$ i uzupełnij do pełnych kwadratów — dostaniesz dwa okręgi styczne w $(0, 0)$ o środkach $(1, 0)$ i $(2, 0)$.
+
+> [!example]- Szybkie rozpoznanie przecięcia dwóch powierzchni w $\mathbb{R}^3$ (Lista 3, zad. 7b)
+> Bryła ograniczona powierzchniami $z = 1 - x^2 - y^2$ (odwrócona paraboloida obrotowa z wierzchołkiem $(0, 0, 1)$) oraz płaszczyzną $z = 1 - y$:
+> - Przyrównujemy wysokości: $1 - x^2 - y^2 = 1 - y \iff x^2 + y^2 - y = 0 \iff x^2 + \left(y - \frac{1}{2}\right)^2 = \frac{1}{4}$.
+> - Rzutem przecięcia na płaszczyznę $OXY$ jest koło o środku $\left(0, \frac{1}{2}\right)$ i promieniu $R = \frac{1}{2}$, a paraboloida leży nad płaszczyzną w jego wnętrzu.
