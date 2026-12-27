@@ -1,0 +1,58 @@
+---
+typ: twierdzenie
+tags:
+  - analiza3
+  - twierdzenie
+  - twierdzenie_stokesa
+  - rotacja
+  - cyrkulacja
+  - analiza_wektorowa
+powiązane:
+  - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
+  - "[[Definicja - Pole wektorowe, dywergencja, rotacja i strumień]]"
+  - "[[Definicja - Całka krzywoliniowa drugiego rodzaju]]"
+  - "[[Definicja - Całka powierzchniowa zorientowana]]"
+  - "[[Twierdzenie - Greena]]"
+  - "[[Twierdzenie - Gaussa-Ostrogradskiego]]"
+  - "[[Schemat - Wybór twierdzenia w analizie wektorowej (Green, Stokes, Gauss-Ostrogradski)]]"
+---
+# Twierdzenie - Stokesa
+
+> [!abstract] Twierdzenie Stokesa (związek cyrkulacji po brzegu płata ze strumieniem rotacji)
+> Niech $\Sigma \subseteq \mathbb{R}^3$ będzie zorientowanym, kawałkami gładkim płatem powierzchniowym z polem jednostkowych wektorów normalnych $\vec{n}$, ograniczonym kawałkami gładką, zamkniętą krzywą brzegową $\partial \Sigma$ zorientowaną **zgodnie (dodatnio)** z orientacją płata $\Sigma$ (reguła prawej dłoni: gdy kciuk wskazuje kierunek $\vec{n}$, zgięte palce wskazują kierunek obiegu $\partial \Sigma$).
+>
+> Jeżeli pole wektorowe $F = (P, Q, R): U \to \mathbb{R}^3$ jest klasy $C^1(U)$ na pewnym otwartym otoczeniu $U \supseteq \Sigma$, to zachodzi równość:
+> $$\oint_{\partial \Sigma} \langle F, d\gamma \rangle = \iint_{\Sigma} \langle \operatorname{rot} F, \, \vec{n} \rangle \, dS$$
+> W zapisie współrzędnym:
+> $$\oint_{\partial \Sigma} P \, dx + Q \, dy + R \, dz = \iint_{\Sigma} \left(\frac{\partial R}{\partial y} - \frac{\partial Q}{\partial z}\right) dy \wedge dz + \left(\frac{\partial P}{\partial z} - \frac{\partial R}{\partial x}\right) dz \wedge dx + \left(\frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y}\right) dx \wedge dy$$
+
+> [!info] Kluczowe własności i związki z innymi twierdzeniami
+> - **Uogólnienie twierdzenia Greena:** gdy płat $\Sigma = D$ leży płasko na płaszczyźnie $OXY$ z orientacją w górę $\vec{n} = (0, 0, 1)$ oraz $F = (P, Q, 0)$, to $\langle \operatorname{rot} F, \vec{n} \rangle = \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y}$, a twierdzenie Stokesa redukuje się dokładnie do [[Twierdzenie - Greena|twierdzenia Greena]].
+> - **Niezależność strumienia rotacji od wyboru płata o tym samym brzegu:** dla dowolnych dwóch zorientowanych płatów $\Sigma_1$ i $\Sigma_2$ mających ten sam zorientowany brzeg $\partial \Sigma_1 = \partial \Sigma_2 = L$:
+>   $$\iint_{\Sigma_1} \langle \operatorname{rot} F, \vec{n}_1 \rangle \, dS = \iint_{\Sigma_2} \langle \operatorname{rot} F, \vec{n}_2 \rangle \, dS = \oint_L \langle F, d\gamma \rangle$$
+>   *(Można więc zamienić trudną czaszę, np. paraboloidę, na płaski dysk leżący w płaszczyźnie jej brzegu!)*
+> - **Powierzchnia zamknięta ($\partial \Sigma = \emptyset$):** strumień rotacji $\iint_\Sigma \langle \operatorname{rot} F, \vec{n} \rangle \, dS = 0$ (zgodne z $\operatorname{div}(\operatorname{rot} F) = 0$ w twierdzeniu Gaussa-Ostrogradskiego).
+
+> [!warning] Pułapki egzaminacyjne
+> - **Zgodność orientacji $\partial \Sigma$ i $\vec{n}$:** zawsze sprawdź regułą prawej dłoni! Jeśli brzeg $L$ jest zorientowany przeciwnie do orientacji indukowanej przez $\vec{n}$, wynik ma przeciwny znak.
+> - **Dwie strony zastosowania Stokesa:**
+>   1. **Krzywa 3D $\to$ Płat (najczęstsze):** gdy krzywa $L$ leży na przecięciu płaszczyzny z walcem/sferą, zamiast parametryzować elipsę w 3D, rozepnij na $L$ płaski fragment tej płaszczyzny (ma stały wektor normalny $\vec{n}$!).
+>   2. **Skomplikowany płat $\to$ Brzeg (lub prostszy płat):** gdy całka powierzchniowa ma postać $\iint_\Sigma \langle \operatorname{rot} F, \vec{n} \rangle \, dS$, przejdź od razu do pojedynczej całki krzywoliniowej po brzegu $\partial \Sigma$.
+
+> [!tip]- Unifikacja wszystkich trzech wielkich twierdzeń analizy wektorowej
+> Wszystkie trzy twierdzenia są szczególnymi przypadkami jednego ogólnego wzoru Stokesa dla form różniczkowych $\int_{\partial M} \omega = \int_M d\omega$:
+>
+> | Twierdzenie | Obszar $M$ $\to$ Brzeg $\partial M$ | Operator różniczkowy |
+> | :--- | :--- | :--- |
+> | **Greena** (2D) | Obszar płaski $D$ $\to$ krzywa $\partial D$ | $\dfrac{\partial Q}{\partial x} - \dfrac{\partial P}{\partial y}$ |
+> | **Stokesa** (3D) | Płat otwarty $\Sigma$ $\to$ krzywa $\partial \Sigma$ | $\operatorname{rot} F$ |
+> | **Gaussa-Ostrogradskiego** (3D) | Bryła $V$ $\to$ powierzchnia zamknięta $\partial V$ | $\operatorname{div} F$ |
+
+> [!example]- Obliczenie cyrkulacji $\oint_L y \, dx + z \, dy + x \, dz$ po przecięciu walca $x^2 + y^2 = 1$ i płaszczyzny $x + y + z = 1$
+> Niech $L$ będzie zorientowana przeciwnie do wskazówek zegara patrząc z góry (z dodatniej półosi $OZ$).
+> 1. Rozpinamy na $L$ płaski płat $\Sigma$: fragment płaszczyzny $z = 1 - x - y$ nad kołem $D = \{x^2 + y^2 \leqslant 1\}$.
+> 2. Zgodny wektor normalny (w górę): $\vec{N} = (-g_x, -g_y, 1) = (1, 1, 1)$.
+> 3. Rotacja pola $F = (y, z, x)$:
+>    $$\operatorname{rot} F = \left( \frac{\partial x}{\partial y} - \frac{\partial z}{\partial z}, \; \frac{\partial y}{\partial z} - \frac{\partial x}{\partial x}, \; \frac{\partial z}{\partial x} - \frac{\partial y}{\partial y} \right) = (-1, -1, -1)$$
+> 4. Z twierdzenia Stokesa:
+>    $$\oint_L \langle F, d\gamma \rangle = \iint_D \langle (-1, -1, -1), (1, 1, 1) \rangle \, dx \, dy = \iint_D (-3) \, dx \, dy = -3 \cdot |D| = \mathbf{-3\pi}$$

@@ -1,0 +1,37 @@
+---
+typ: definicja
+tags:
+  - analiza3
+  - definicja
+  - calka_riemanna
+  - miara_jordana
+  - zbior_nieistotny
+powiązane:
+  - "[[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]"
+  - "[[Definicja - Kostka N-wymiarowa i jej objętość]]"
+  - "[[Twierdzenie - Fubiniego i Lebesgue'a o całkowalności]]"
+---
+# Definicja - Zbiór nieistotny i zbiór mierzalny w sensie Jordana
+
+> [!abstract] Zbiór nieistotny, zbiór mierzalny w sensie Jordana i całka na zbiorze
+> 1. **Zbiór nieistotny (miary zero w sensie Lebesgue'a):** podzbiór $A \subseteq \mathbb{R}^N$ jest nieistotny, jeżeli dla każdego $\varepsilon > 0$ istnieje **co najwyżej przeliczalne** pokrycie zbioru $A$ kostkami $N$-wymiarowymi $\{C_i\}_{i=1}^{\infty}$ takie, że:
+>    $$A \subseteq \bigcup_{i=1}^{\infty} C_i \quad \land \quad \sum_{i=1}^{\infty} \lvert C_i \rvert < \varepsilon$$
+> 2. **Zbiór miary zero (objętości zero) w sensie Jordana:** istnieje **skończone** pokrycie kostkami $C_1, \dots, C_k$ takie, że $A \subseteq \bigcup_{i=1}^k C_i$ oraz $\sum_{i=1}^k \lvert C_i \rvert < \varepsilon$.
+> 3. **Zbiór mierzalny w sensie Jordana:** zbiór **ograniczony** $A \subset \mathbb{R}^N$ jest mierzalny w sensie Jordana, jeżeli jego **funkcja charakterystyczna**:
+>    $$\chi_A(x) = \begin{cases} 1 & \text{gdy } x \in A \\ 0 & \text{gdy } x \notin A \end{cases}$$
+>    jest całkowalna na dowolnej kostce $C \supseteq A$ *(równoważnie: brzeg $\partial A$ ma miarę Jordana zero)*. Wówczas objętość zbioru $A$ wynosi $\lvert A \rvert = \int_C \chi_A(x)\,dx$.
+> 4. **Całka funkcji na zbiorze mierzalnym $A \subseteq C$:** dla $f: A \to \mathbb{R}$ rozszerzamy ją zerem poza $A$:
+>    $$f_A(x) = \begin{cases} f(x) & \text{gdy } x \in A \\ 0 & \text{gdy } x \notin A \end{cases} \quad (x \in C)$$
+>    Jeśli $f_A$ jest całkowalna na $C$, to $f$ jest całkowalna na $A$ oraz:
+>    $$\int_A f(x)\,dx = \int_C f_A(x)\,dx$$
+>    *(Wartość całki **nie zależy** od wyboru kostki $C \supseteq A$).*
+
+> [!info] Kluczowe przykłady z wykładu
+> - **Zbiory nieistotne w $\mathbb{R}^N$:** każdy zbiór skończony lub przeliczalny (np. $\mathbb{Q} \cap [0, 1]$), pojedynczy punkt, odcinek w $\mathbb{R}^2$, wykres funkcji ciągłej $y = \varphi(x)$ na $[a, b]$ w $\mathbb{R}^2$ (ma nawet miarę Jordana zero!).
+> - **Modyfikacja funkcji na zbiorze miary zero:** zmiana wartości funkcji na brzegu $\partial A$ (np. zamiana nierówności $<$ na $\leqslant$ przy kole lub półkolu) **nie zmienia** wartości całki $\int_A f(x)\,dx$.
+
+> [!warning] Pułapki kolokwialne (ważne rozróżnienie na egzamin)
+> - **Przeliczalne vs skończone pokrycie:**
+>   - pokrycie **co najwyżej przeliczalne** $\implies$ **zbiór nieistotny** (miary zero Lebesgue'a, używany w Twierdzeniu Lebesgue'a o całkowalności),
+>   - pokrycie **skończone** $\implies$ **zbiór miary zero Jordana** (np. zbiór $\mathbb{Q} \cap [0, 1]$ jest nieistotny, ale **nie** jest mierzalny w sensie Jordana, bo jego brzeg to cały odcinek $[0, 1]$ o długości $1 > 0$).
+> - **Ograniczoność zbioru $A$:** zbiór nieograniczony (np. cała płaszczyzna $\mathbb{R}^2$) nie może być zamknięty w żadnej kostce $C$, więc nie jest mierzalny w sensie Jordana.
