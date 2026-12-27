@@ -62,6 +62,9 @@ powiązane:
 >   1. **Krzywa 3D $\to$ Płat (najczęstsze):** gdy krzywa $L$ leży na przecięciu płaszczyzny z walcem/sferą, zamiast parametryzować elipsę w 3D, rozepnij na $L$ płaski fragment tej płaszczyzny (ma stały wektor normalny $\vec{n}$!).
 >   2. **Skomplikowany płat $\to$ Brzeg (lub prostszy płat):** gdy całka powierzchniowa ma postać $\iint_\Sigma \langle \operatorname{rot} F, \vec{n} \rangle \, dS$, przejdź od razu do pojedynczej całki krzywoliniowej po brzegu $\partial \Sigma$.
 
+> [!tip]- Po ludzku (intuicja)
+> Twierdzenie Stokesa to dokładnie **twierdzenie Greena wygięte w przestrzeni 3D**: wyobraź sobie siatkę na motyle $\Sigma$ rozpiętą na metalowej obręczy $\partial \Sigma$. Suma wszystkich drobnych zawirowań pola ($\operatorname{rot} F$) przechodzących przez materiał siatki jest zawsze równa cyrkulacji pola wzdłuż samej obręczy — i w ogóle nie zależy od tego, jak głęboka ani wygięta jest sama siatka!
+
 > [!tip]- Unifikacja wszystkich trzech wielkich twierdzeń analizy wektorowej
 > Wszystkie trzy twierdzenia są szczególnymi przypadkami jednego ogólnego wzoru Stokesa dla form różniczkowych $\int_{\partial M} \omega = \int_M d\omega$:
 >

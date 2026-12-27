@@ -48,6 +48,9 @@ powiązane:
 > $$F(x, y) = \left( \frac{-y}{x^2 + y^2}, \; \frac{x}{x^2 + y^2} \right)$$
 > Bezpośredni rachunek daje $\dfrac{\partial P}{\partial y} = \dfrac{y^2 - x^2}{(x^2 + y^2)^2} = \dfrac{\partial Q}{\partial x}$ w całym $U$, lecz całka po okręgu jednostkowym $x^2 + y^2 = 1$ wynosi $\oint_L \langle F, d\gamma \rangle = 2\pi \neq 0$! Pole **nie ma** globalnego potencjału na $\mathbb{R}^2 \setminus \{(0, 0)\}$ (obszar nie jest jednospójny), choć ma potencjał lokalny $\varphi(x, y) = \operatorname{arctg}\frac{y}{x}$ np. na półpłaszczyźnie $x > 0$.
 
+> [!tip]- Po ludzku (intuicja)
+> Pole zachowawcze działa jak pole grawitacyjne w górach: praca potrzebna na wejście ze schroniska $A$ na szczyt $B$ zależy **wyłącznie od różnicy wysokości** (potencjału $\varphi(B) - \varphi(A)$), a w ogóle nie zależy od tego, czy wybierzesz krótką, stromą ścieżkę, czy długie serpentyny. W szczególności po zrobieniu dowolnej pętli i powrocie do punktu startu całkowita praca wynosi zawsze $0$.
+
 > [!tip]- Dowód wzoru $\int_L \langle \nabla \varphi, d\gamma \rangle = \varphi(B) - \varphi(A)$
 > Niech $\gamma: [a, b] \to U$ będzie parametryzacją gładkiej krzywej od $A = \gamma(a)$ do $B = \gamma(b)$. Z [[Twierdzenie - Reguła łańcucha (pochodna złożenia)|reguły łańcucha]] zachodzi $\dfrac{d}{dt}\big(\varphi(\gamma(t))\big) = \langle \nabla \varphi(\gamma(t)), \gamma'(t) \rangle$. Zatem:
 > $$\int_L \langle F, d\gamma \rangle = \int_a^b \langle \nabla \varphi(\gamma(t)), \gamma'(t) \rangle \, dt = \int_a^b \frac{d}{dt}\big(\varphi(\gamma(t))\big) \, dt = \varphi(\gamma(b)) - \varphi(\gamma(a)) = \varphi(B) - \varphi(A)$$

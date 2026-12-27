@@ -39,6 +39,9 @@ powiązane:
 > - **Punkt podstawienia w zewnętrznej pochodnej:** macierz $J_g$ obliczamy w punkcie **$y_0 = f(x_0)$**, a nie w punkcie $x_0$.
 > - **Różniczkowalność zamiast samych pochodnych cząstkowych:** reguła łańcucha wymaga, aby obie funkcje były **różniczkowalne** (w praktyce klasy $C^1$), samo istnienie pochodnych cząstkowych nie wystarcza.
 
+> [!tip]- Po ludzku (intuicja)
+> Jeśli jedna funkcja zależy od drugiej (np. temperatura w przestrzeni mierzona wzdłuż lecącego drona $f(r(t))$), to tempo zmiany całości jest sumą wpływów płynących wszystkimi pośrednimi zmiennymi. W zapisie macierzowym działa to identycznie jak w Analizie 1: zamiast mnożyć liczby $g'(y)\cdot f'(x)$, mnożysz macierze Jacobiego $J_g(f(x)) \cdot J_f(x)$.
+
 > [!tip]- Idea dowodu
 > Rozpisujemy przyrost wewnętrzny $k = f(x_0 + h) - f(x_0) = f'(x_0)(h) + r_f(h)$ oraz przyrost zewnętrzny $g(y_0 + k) - g(y_0) = g'(y_0)(k) + r_g(k)$. Po podstawieniu $k$ do wzoru na $g$ otrzymujemy część liniową $g'(y_0)\big(f'(x_0)(h)\big)$ oraz resztę $R(h) = g'(y_0)(r_f(h)) + r_g(k)$, dla której iloraz $\frac{\Vert{}R(h)\Vert{}}{\Vert{}h\Vert{}} \to 0$ przy $h \to 0$.
 

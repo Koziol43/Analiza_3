@@ -45,6 +45,9 @@ powiązane:
 > - **Kolejność wymiarów $M \times N$:** **wiersze** odpowiadają funkcjom składowym ($f_1, \dots, f_M$), a **kolumny** zmiennym ($x_1, \dots, x_N$). Transpozycja macierzy psuje mnożenie macierzy w regule łańcucha.
 > - **Macierz Jacobiego $\neq$ jakobian:** $J_f(x_0)$ to **macierz** wymiaru $M \times N$, natomiast **jakobian** to liczba $\det J_f(x_0)$, zdefiniowana wyłącznie dla $M = N$.
 
+> [!tip]- Po ludzku (intuicja)
+> Dla funkcji z $\mathbb{R}^N$ w $\mathbb{R}^M$ macierz Jacobiego $J_f(x_0)$ to najlepsze lokalne „przybliżenie liniowe” całego odwzorowania — po powiększeniu okolicy punktu $x_0$ pod mikroskopem nawet krzywoliniowa transformacja wygląda jak mnożenie przez stałą macierz $J_f(x_0)$. Jej wyznacznik (jakobian) mówi, ile razy ta transformacja rozciąga lub ściska małe pola i objętości.
+
 > [!tip]- Idea dowodu jednoznaczności $f'(x_0)$
 > Podstawiając do definicji przyrost wzdłuż ustalonego wektora $h = t v$ ($t \to 0$) i korzystając z liniowości $L(tv) = t L(v)$, otrzymujemy $L(v) = \lim_{t \to 0} \dfrac{f(x_0 + tv) - f(x_0)}{t}$ dla każdego $v \in \mathbb{R}^N$. Ponieważ wartości $L$ na wszystkich wektorach (w szczególności na bazie kanonicznej $e_1, \dots, e_N$) są jednoznacznie wyznaczone przez $f$, przekształcenie $L = f'(x_0)$ jest jedyne.
 

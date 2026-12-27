@@ -58,6 +58,9 @@ powiązane:
 > - **Wymiar gradientu:** dla funkcji dwóch zmiennych $f(x, y)$ gradient $\nabla f(x_0, y_0)$ jest wektorem w **$\mathbb{R}^2$** (leży na płaszczyźnie $OXY$), a nie wektorem 3D na wykresie.
 > - **Kiedy wolno użyć $\langle \nabla f(x_0), h \rangle$:** wyłącznie wtedy, gdy funkcja jest **różniczkowalna** w $x_0$ (np. klasy $C^1$ w otoczeniu $x_0$) — samo istnienie gradientu nie wystarcza.
 
+> [!tip]- Po ludzku (intuicja)
+> Wyobraź sobie, że stoisz na zboczu góry opisanej wysokością $z = f(x, y)$: gradient $\nabla f(x_0, y_0)$ to strzałka narysowana na mapie (na płaszczyźnie $OXY$), która wskazuje kierunek **najbardziej stromego podejścia pod górę**, a jej długość mówi, jak bardzo jest stromo. Zawsze ustawia się dokładnie pod kątem prostym do linii poziomicy (ścieżki idącej na stałej wysokości).
+
 > [!tip]- Idea dowodu kierunku najszybszego wzrostu i prostopadłości do poziomicy
 > - **Najszybszy wzrost:** z nierówności Cauchy'ego-Schwarza dla $\|h\| = 1$ mamy $\frac{\partial f}{\partial h}(x_0) = \langle \nabla f(x_0), h \rangle = \|\nabla f(x_0)\| \cos\alpha$, co osiąga maksimum dla $\cos\alpha = 1$ (kierunek zgodny z $\nabla f(x_0)$).
 > - **Prostopadłość do poziomicy:** dla dowolnej krzywej $r(t)$ leżącej na poziomicy ($f(r(t)) = c$, $r(0) = x_0$) różniczkujemy złożenie z reguły łańcucha: $0 = (f \circ r)'(0) = \langle \nabla f(x_0), r'(0) \rangle \implies \nabla f(x_0) \perp r'(0)$.

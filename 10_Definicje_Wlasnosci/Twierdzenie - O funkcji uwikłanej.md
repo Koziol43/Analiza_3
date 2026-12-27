@@ -62,6 +62,9 @@ powiązane:
 > - **Znak minus we wzorze na $g'(a)$:** zawsze $g'(a) = -\dfrac{F_x(a, b)}{F_y(a, b)}$ — zgubienie minusa odwraca znak pochodnej.
 > - **Tylko lokalność:** na całym okręgu $x^2 + y^2 - 1 = 0$ nie istnieje jedna globalna funkcja $y = g(x)$ (dla jednego $x \in (-1, 1)$ są dwie wartości $y = \pm\sqrt{1 - x^2}$); twierdzenie działa wyłącznie w małym prostokącie $I \times J$.
 
+> [!tip]- Po ludzku (intuicja)
+> Często mamy równanie krzywej lub powierzchni $F(x, y) = 0$ (np. okrąg $x^2 + y^2 - 1 = 0$), z którego globalnie nie da się wyliczyć jednego wzoru $y = g(x)$, ale w małym otoczeniu niemal każdego punktu kawałek tej krzywej zachowuje się jak zwykły wykres funkcji. Warunek $\frac{\partial F}{\partial y} \neq 0$ (ogólniej $\det D_y F \neq 0$) pilnuje po prostu, żeby styczna w tym punkcie nie była pionowa — wtedy da się jednoznacznie rozwikłać $y$ względem $x$.
+
 > [!tip]- Skąd bierze się wzór na $g'(x)$? (Szybkie wyprowadzenie zamiast wkuwania)
 > Skoro $F\big(x, g(x)\big) \equiv 0$ na przedziale $I$, różniczkujemy tożsamość stronami względem $x$ z [[Twierdzenie - Reguła łańcucha (pochodna złożenia)|reguły łańcucha]]:
 > $$\frac{\partial F}{\partial x}\big(x, g(x)\big) \cdot 1 + \frac{\partial F}{\partial y}\big(x, g(x)\big) \cdot g'(x) = 0$$

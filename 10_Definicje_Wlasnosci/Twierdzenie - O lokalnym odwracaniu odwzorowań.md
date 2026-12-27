@@ -59,6 +59,9 @@ powiązane:
 > - **Lokalność $\neq$ globalna różnowartościowość:** nawet jeśli $\det J_f(x) \neq 0$ w **każdym** punkcie dziedziny, odwzorowanie nie musi być globalnie różnowartościowe! Klasyczny kontrprzykład: $f(x, y) = (e^x \cos y, e^x \sin y)$ spełnia $\det J_f(x, y) = e^{2x} \neq 0$ wszędzie, ale $f(x, y + 2\pi) = f(x, y)$.
 > - **Punkt obliczania macierzy odwrotnej:** aby znaleźć $J_g(y_0)$, najpierw ustal punkt $x_0$ taki, że $f(x_0) = y_0$, policz $J_f(x_0)$, i dopiero tę macierz odwróć.
 
+> [!tip]- Po ludzku (intuicja)
+> W Analizie 1 funkcja gładka o niezerowej pochodnej $f'(x_0) \neq 0$ jest lokalnie monotoniczna, więc da się ją odwrócić. W wielu wymiarach tę samą rolę pełni niezerowy jakobian $\det J_f(x_0) \neq 0$: gwarantuje, że transformacja nie „spłaszcza” przestrzeni w pobliżu $x_0$, więc lokalnie można ją jednoznacznie cofnąć (odwrócić), a pochodną odwrotności jest po prostu macierz odwrotna $[J_f(x_0)]^{-1}$.
+
 > [!tip]- Związek z Twierdzeniem o funkcji uwikłanej
 > Twierdzenie o lokalnym odwracaniu wynika bezpośrednio z [[Twierdzenie - O funkcji uwikłanej|twierdzenia o funkcji uwikłanej]] zastosowanego do odwzorowania $F(y, x) = f(x) - y = 0$ w punkcie $(y_0, x_0)$: warunek odwracalności $D_x F(y_0, x_0) = f'(x_0)$ daje istnienie lokalnej funkcji $x = g(y)$ klasy $C^1$ takiej, że $f(g(y)) = y$.
 

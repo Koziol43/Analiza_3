@@ -91,6 +91,9 @@ powiązane:
 > - **Założenie o ograniczoności funkcji:** samo założenie ciągłości $f$ na niezwartym zbiorze mierzalnym $A$ (np. $f(x) = \frac{1}{x}$ na $(0, 1)$) nie daje całkowalności — funkcja musi być **ciągła i ograniczona** na $A$.
 > - **Wewnętrzna zmienna znika po całkowaniu:** całka wewnętrzna $\int_{\varphi(x)}^{\psi(x)} f(x, y)\,dy$ traktuje $x$ jak **stały parametr** i daje wynik zależny wyłącznie od $x$ — po podstawieniu granic nie może zostać żadne $y$.
 
+> [!tip]- Po ludzku (intuicja)
+> **Twierdzenie Lebesgue'a** mówi, że całka Riemanna „wybacza” nieciągłości funkcji, o ile pojawiają się one tylko na cienkim zbiorze miary zero (np. wzdłuż kilku krzywych). **Twierdzenie Fubiniego** to z kolei zasada krojenia chleba na kromki: zamiast liczyć objętość całej bryły naraz, możesz pokroić ją na cienkie plastry wzdłuż osi $x$, policzyć pole każdego plastra (całka wewnętrzna po $y$), a potem zsumować wszystkie plastry (całka zewnętrzna po $x$).
+
 > [!example]- Przykład z wykładu – Całka iterowana na kostce $C = [0, \pi] \times \left[0, \frac{\pi}{2}\right]$
 > Obliczyć $\iint_C (x^2 y - \sin x \cos y)\,dx\,dy$ dla $C = [0, \pi] \times \left[0, \frac{\pi}{2}\right]$:
 > $$\begin{aligned}

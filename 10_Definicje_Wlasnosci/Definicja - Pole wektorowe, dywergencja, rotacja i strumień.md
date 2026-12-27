@@ -53,6 +53,9 @@ powiązane:
 > - **Znak środkowej składowej rotacji:** w rozwinięciu wyznacznika $3 \times 3$ względem pierwszego wiersza przy $\vec{j}$ stoi minus, więc druga współrzędna to $\dfrac{\partial P}{\partial z} - \dfrac{\partial R}{\partial x}$ (a nie odwrotnie!).
 > - **Wymiar dla rotacji:** klasyczna wektorowa rotacja $\operatorname{rot} F$ jest zdefiniowana w $\mathbb{R}^3$. Dla pola płaskiego $F = (P(x, y), Q(x, y))$ utożsamiamy je z $(P, Q, 0)$ i bierzemy trzecią składową $\dfrac{\partial Q}{\partial x} - \dfrac{\partial P}{\partial y}$ (tzw. rotacja skalarna z twierdzenia Greena).
 
+> [!tip]- Po ludzku (intuicja)
+> Wyobraź sobie pole wektorowe $F$ jako prąd płynącej wody w rzece: **dywergencja** ($\operatorname{div} F$) mówi, czy w danym punkcie jest źródełko dolewające wodę ($+$), czy odpływ ($-$); **rotacja** ($\operatorname{rot} F$) pokazuje, jak szybko i wokół jakiej osi kręciłoby się małe kółko młyńskie wrzucone w ten punkt; a **strumień** mierzy, ile litrów wody przepływa na sekundę przez ustawioną w nurcie siatkę.
+
 > [!tip]- Jak szybko zapamiętać znaki w rotacji (cykl $x \to y \to z \to x$)?
 > Składowe wektora $\operatorname{rot} F$ układają się cyklicznie:
 > - **1. składowa ($x$):** używa pozostałych dwóch zmiennych $(y, z)$ $\implies R_y - Q_z$,

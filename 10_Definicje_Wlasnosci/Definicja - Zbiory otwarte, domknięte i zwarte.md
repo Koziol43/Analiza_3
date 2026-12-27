@@ -60,6 +60,9 @@ powiązane:
 > - „Nieotwarty” **nie oznacza** „domknięty”. Zbiór może nie być ani otwarty, ani domknięty (np. $[0, 1)$), a zbiory $\emptyset$ oraz $\mathbb{R}^N$ są **jednocześnie** otwarte i domknięte.
 > - Twierdzenie Heinego-Borela (zwartość $\iff$ domkniętość + ograniczoność) działa w przestrzeniach skończenie wymiarowych $\mathbb{R}^N$ — na Analizie 3 możesz z niego korzystać wprost.
 
+> [!tip]- Po ludzku (intuicja)
+> Zbiór **otwarty** to pokój bez ścian — stojąc w dowolnym jego punkcie, zawsze możesz zrobić mały krok w każdą stronę i nadal zostać w środku. Zbiór **domknięty** zawiera swój cały „płot” (brzeg), więc nie da się z niego uciec ciągiem zbieżnym, a zbiór **zwarty** w $\mathbb{R}^N$ to po prostu zbiór domknięty i „mieszczący się w pudełku” (ograniczony) — na takich zbiorach funkcje ciągłe zawsze osiągają swoje minimum i maksimum.
+
 > [!tip]- Zaprzeczenia do dowodów na „NIE” (ściągawka kwantyfikatorowa)
 > - **NIE jest otwarty:** $\exists x_0 \in D \; \forall r > 0 \; \exists y \in B(x_0, r) : y \notin D$ *(wskaż punkt na brzegu należącym do $D$ i punkt tuż poza nim w odległości $< r$)*.
 > - **NIE jest domknięty:** $\exists (x_n) \subseteq D : \lim_{n \to \infty} x_n = x_0 \;\land\; x_0 \notin D$ *(wskaż ciąg z $D$ uciekający na brakujący brzeg)*.

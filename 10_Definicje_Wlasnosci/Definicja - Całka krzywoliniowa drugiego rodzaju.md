@@ -73,6 +73,9 @@ powiązane:
 > - **Krzywa zamknięta $\oint_L$:** domyślnie orientacja dodatnia krzywej zamkniętej płaskiej oznacza ruch **przeciwny do ruchu wskazówek zegara** (obszar po lewej stronie).
 > - **Brak modułu przy pochodnej:** w całce II rodzaju wchodzi wektor $\gamma'(t)$ (wraz ze znakami pochodnych $x'(t), y'(t), z'(t)$), a **nie** jego długość $\|\gamma'(t)\|$.
 
+> [!tip]- Po ludzku (intuicja)
+> Całka krzywoliniowa II rodzaju mierzy **pracę**, jaką wykonuje pole sił $F$ (np. wiatr lub grawitacja), gdy przesuwasz obiekt wzdłuż skierowanej trasy $L$ z punktu $A$ do $B$. Jeśli pole pomaga Ci iść naprzód, praca jest dodatnia; jeśli zawrócisz i pójdziesz pod wiatr tą samą trasą w przeciwną stronę ($-L$), dokładnie ta sama praca zmienia znak na przeciwny.
+
 > [!tip]- Dowód zmiany znaku dla parametryzacji przeciwnej
 > Jeśli $\tilde{\gamma}(\tau) = \gamma(\varphi(\tau))$ oraz $\varphi'(\tau) < 0$, to $\varphi(\alpha) = b$ oraz $\varphi(\beta) = a$. Podstawiając $t = \varphi(\tau)$ ($dt = \varphi'(\tau) \, d\tau$):
 > $$\int_\alpha^\beta \langle F(\tilde{\gamma}(\tau)), \tilde{\gamma}'(\tau) \rangle \, d\tau = \int_\alpha^\beta \langle F(\gamma(\varphi(\tau))), \gamma'(\varphi(\tau)) \rangle \varphi'(\tau) \, d\tau = \int_b^a \langle F(\gamma(t)), \gamma'(t) \rangle \, dt = -\int_a^b \langle F(\gamma(t)), \gamma'(t) \rangle \, dt$$

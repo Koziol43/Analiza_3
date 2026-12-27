@@ -56,6 +56,9 @@ powiązane:
 > - **Orientacja brzegu:** jeżeli w zadaniu brzeg $\partial D$ jest zorientowany **ujemnie** (zgodnie ze wskazówkami zegara), przed całką podwójną pojawia się znak **minus**: $\oint_{\partial D^-} = -\iint_D (Q_x - P_y) \, dx \, dy$.
 > - **Osobliwości wewnątrz obszaru $D$:** funkcje $P, Q$ muszą być klasy $C^1$ w **całym** $D$ (również w jego wnętrzu!). Jeśli mianownik zeruje się w $(0, 0) \in D$ (jak w $F = \frac{(-y, x)}{x^2 + y^2}$), nie wolno bezmyślnie zastosować Greena do wnętrza — trzeba najpierw wyciąć małe kółko $B(0, \varepsilon)$ (powstaje obszar z dziurą o dwóch brzegach).
 
+> [!tip]- Po ludzku (intuicja)
+> Twierdzenie Greena zamienia „spacer dookoła płotu” (całkę krzywoliniową po zamkniętym brzegu $\partial D$) na zsumowanie wszystkich małych wirów ($\frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y}$) wewnątrz całego podwórka $D$. Wewnętrzne krawędzie sąsiadujących kafelków znoszą się parami (bo biegną w przeciwnych kierunkach), więc na koniec zostaje dokładnie to, co dzieje się na zewnętrznym brzegu!
+
 > [!tip]- Szkic dowodu twierdzenia Greena (dla obszaru normalnego względem obu osi)
 > Rozbijamy tezę na dwie niezależne równości: $\oint_{\partial D^+} P \, dx = -\iint_D \frac{\partial P}{\partial y} \, dx \, dy$ oraz $\oint_{\partial D^+} Q \, dy = \iint_D \frac{\partial Q}{\partial x} \, dx \, dy$.
 > Dla obszaru normalnego względem $OX$: $D = \{(x, y) : a \leqslant x \leqslant b, \; \varphi_1(x) \leqslant y \leqslant \varphi_2(x)\}$:

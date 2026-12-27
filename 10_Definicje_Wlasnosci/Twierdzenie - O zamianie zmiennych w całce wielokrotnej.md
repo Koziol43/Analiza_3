@@ -81,6 +81,9 @@ powiązane:
 > - **Spójność z wybraną konwencją sferyczną:** nie mieszaj wzorów z obu wariantów współrzędnych sferycznych (w wariancie z $\theta \in (-\frac{\pi}{2}, \frac{\pi}{2})$ mamy $z = r\sin\theta$ i jakobian $r^2\cos\theta$; w wariancie z $\theta \in (0, \pi)$ mamy $z = r\cos\theta$ i jakobian $r^2\sin\theta$).
 > - **Brzegi zbioru $U$:** na brzegach prostokąta/prostopadłościanu parametryzacji (np. $r = 0$, $\alpha = 0$ lub $\theta = \pm\frac{\pi}{2}$) odwzorowanie nie jest różnowartościowe lub jakobian się zeruje — dlatego twierdzenie stosujemy na **otwartym** zbiorze $U$, a zbiory brzegowe miary zero pomijamy w całce.
 
+> [!tip]- Po ludzku (intuicja)
+> Gdy przechodzisz z prostokątnej siatki $(x, y)$ na krzywoliniową (np. biegunową $(r, \alpha)$ albo sferyczną), małe kwadraciki siatki rozciągają się lub kurczą w zależności od miejsca (np. na biegunowych im dalej od środka, tym szerszy łuk $r\,d\alpha$). Czynnik $\lvert \det J_g \rvert$ (jakobian: $r$, $r^2\cos\theta$) dokładnie koryguje tę zmianę skali pola lub objętości, żeby wartość całki się nie zmieniła.
+
 > [!tip]- Wyznacznik dla podstawowej konwencji sferycznej (Wykład 3)
 > Dla $G(r, \alpha, \theta) = (r\cos\alpha\cos\theta, \; r\sin\alpha\cos\theta, \; r\sin\theta)$ rozwinięcie względem trzeciego wiersza daje:
 > $$\det J_G(r, \alpha, \theta) = \sin\theta\big(r^2\sin^2\alpha\cos\theta\sin\theta + r^2\cos^2\alpha\cos\theta\sin\theta\big) + r\cos\theta\big(r\cos^2\alpha\cos^2\theta + r\sin^2\alpha\cos^2\theta\big) = r^2\cos\theta$$

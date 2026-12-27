@@ -66,6 +66,9 @@ powiązane:
 > - **Powierzchnia musi być ZAMKNIĘTA:** nie wolno stosować twierdzenia Gaussa-Ostrogradskiego bezpośrednio do otwartej czaszy bez odjęcia strumienia przez „wieczko” domykające.
 > - **Osobliwości pola wewnątrz bryły $V$:** jeśli $F$ nie jest klasy $C^1$ w pewnym punkcie $p_0 \in \operatorname{int} V$ (np. pole Coulomba $F(x) = \frac{x}{\|x\|^3}$ w $(0, 0, 0)$), nie wolno stosować twierdzenia do całej bryły $V$ — trzeba wyciąć z $V$ małą kulę $B(p_0, \varepsilon)$ i zastosować twierdzenie do obszaru $V \setminus B(p_0, \varepsilon)$ (jego brzeg to $\partial V$ na zewnątrz i $\partial B(p_0, \varepsilon)$ do wnętrza kuli!).
 
+> [!tip]- Po ludzku (intuicja)
+> To matematyczne prawo zachowania przepływu w 3D: łączna ilość płynu wypływająca na zewnątrz przez szczelne ściany zbiornika $\partial V$ (strumień przez brzeg) musi być dokładnie równa sumie wydajności wszystkich kranów i odpływów ($\operatorname{div} F$) schowanych w jego wnętrzu $V$. Dzięki temu trudną całkę po zakrzywionych ścianach zamieniamy na zwykłą całkę potrójną po bryle.
+
 > [!tip]- Szkic dowodu (dla bryły normalnej względem wszystkich trzech osi)
 > Rozbijamy tezę na trzy niezależne składowe; dla trzeciej składowej $R$ i bryły normalnej względem $OXY$:
 > $V = \{(x, y, z) : (x, y) \in D, \; g_1(x, y) \leqslant z \leqslant g_2(x, y)\}$:

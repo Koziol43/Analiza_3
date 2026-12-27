@@ -66,6 +66,9 @@ powiązane:
 > - **Nie zgub czynnika $\|\gamma'(t)\|$:** w przeciwieństwie do całki II rodzaju (gdzie wchodzi sam wektor $\gamma'(t)$ przez iloczyn skalarny), tutaj mnożymy funkcję przez **długość wektora stycznego** $\|\gamma'(t)\|$.
 > - **Parametryzacja wielokrotna:** upewnij się, że krzywa jest przebiegana dokładnie **raz** (np. okrąg dla $t \in [0, 2\pi]$, nie $[0, 4\pi]$).
 
+> [!tip]- Po ludzku (intuicja)
+> Wyobraź sobie wygięty drut o kształcie krzywej $L$, którego gęstość w każdym punkcie wynosi $f(x, y, z)$ — całka krzywoliniowa I rodzaju tnie drut na kawałeczki długości $ds$, mnoży każdy kawałek przez gęstość i wszystko sumuje, dając całkowitą masę drutu (a dla $f \equiv 1$ jego długość). Ponieważ masa i długość drutu nie zależą od tego, z którego końca zaczniesz go mierzyć, kierunek przebiegania krzywej nie ma tu żadnego znaczenia.
+
 > [!tip]- Dlaczego całka I rodzaju nie zależy od parametryzacji?
 > Niech $\tilde{\gamma}(\tau) = \gamma(\varphi(\tau))$ dla dyfeomorfizmu $\varphi: [\alpha, \beta] \to [a, b]$. Wówczas $\|\tilde{\gamma}'(\tau)\| = \|\gamma'(\varphi(\tau))\| \cdot |\varphi'(\tau)|$.
 > - Jeśli $\varphi'(\tau) > 0$ (parametryzacja zgodna), podstawienie $t = \varphi(\tau)$ zachowuje granice całkowania.

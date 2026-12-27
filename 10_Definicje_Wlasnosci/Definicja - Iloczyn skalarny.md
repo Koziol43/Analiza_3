@@ -53,6 +53,9 @@ powiązane:
 > - Pod znakiem sumy $\sum_{k=1}^N$ mnożymy konkretne **współrzędne** ($x_k y_k$), a nie cały wektor $y$ — pilnuj indeksów przy dowodzie rozdzielności.
 > - Wzór na $\cos \alpha$ wymaga założenia, że oba wektory są **niezerowe** ($\Vert{}x\Vert{} > 0, \; \Vert{}y\Vert{} > 0$).
 
+> [!tip]- Po ludzku (intuicja)
+> Iloczyn skalarny $\langle x, y \rangle$ mierzy, jak bardzo dwa wektory „współpracują” ze sobą kierunkowo: jest dodatni, gdy tworzą kąt ostry, równy $0$, gdy są prostopadłe, i ujemny, gdy wskazują w przeciwne strony. W fizyce to gotowy przepis na pracę siły działającej pod kątem, a w Analizie 3 — podstawa definicji gradientu i pochodnej kierunkowej.
+
 > [!tip]- Idea dowodu wzoru na kąt i tożsamości polaryzacyjnej
 > - **Kąt $\alpha$:** przyrównaj dwa wzory na $\Vert{}x - y\Vert{}^2$: z twierdzenia cosinusów ($\Vert{}x\Vert{}^2 + \Vert{}y\Vert{}^2 - 2\Vert{}x\Vert{}\Vert{}y\Vert{}\cos\alpha$) oraz z rozwinięcia $\langle x - y, x - y \rangle$.
 > - **Tożsamość polaryzacyjna:** rozpisz $\Vert{}x + y\Vert{}^2 = \Vert{}x\Vert{}^2 + 2\langle x, y \rangle + \Vert{}y\Vert{}^2$ oraz $\Vert{}x - y\Vert{}^2 = \Vert{}x\Vert{}^2 - 2\langle x, y \rangle + \Vert{}y\Vert{}^2$, a następnie odejmij stronami.

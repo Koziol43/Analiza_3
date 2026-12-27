@@ -71,6 +71,9 @@ powiązane:
 > - **Stałe granice zawsze w całce zewnętrznej:** w opisie normalnym względem $OX$ liczby $a, b$ dotyczą zmiennej $x$, a funkcje $\varphi(x), \psi(x)$ zmiennej $y$ — nigdy nie wstawiaj zmiennych do granic zewnętrznej całki!
 > - **Pierścień kołowy $1 \leqslant x^2 + y^2 \leqslant 4$:** nie jest zbiorem normalnym jako całość (pionowa prosta przecina go w dwóch rozłącznych odcinkach), ale jest **obszarem regularnym** (można go podzielić prostymi na 4 obszary normalne lub policzyć we współrzędnych biegunowych).
 
+> [!tip]- Po ludzku (intuicja)
+> Obszar **normalny** względem osi $OX$ to figura, przez którą każda pionowa kreska przechodzi dokładnie raz: wchodzi jedną „podłogą” $y = \varphi(x)$ i wychodzi jednym „sufitem” $y = \psi(x)$ bez żadnych wcięć po drodze. Jeśli figura ma bardziej skomplikowany kształt (np. pierścień albo serce), tniemy ją prostymi na kilka prostych kawałków normalnych — tak właśnie powstaje zbiór **regularny**.
+
 > [!example]- Lista 3, zad. 2.3 – Wybór osi normalności (jeden obszar wzgl. $OY$ zamiast dwóch wzgl. $OX$)
 > Obszar $D$ ograniczony krzywymi $y = \sqrt{x}$, $y = 2 - x$ oraz osią $OX$ ($y = 0$):
 > - **Względem $OX$** wymaga rozbicia na dwa obszary ($x \in [0, 1]$ pod $y = \sqrt{x}$ oraz $x \in [1, 2]$ pod $y = 2 - x$).

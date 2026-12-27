@@ -30,6 +30,9 @@ powiązane:
 > [!warning] Pułapki kolokwialne
 > - Przy wyciąganiu skalara $a$ sprzed normy zawsze zostawiaj **wartość bezwzględną**: $\sqrt{a^2} = \vert{}a\vert{}$, a nie $a$. Zapis $\Vert{}ax\Vert{} = a\Vert{}x\Vert{}$ jest błędny dla $a < 0$.
 
+> [!tip]- Po ludzku (intuicja)
+> Norma $\|x\|$ to nic innego jak zwykła geometryczna długość strzałki (wektora) z twierdzenia Pitagorasa. Trzy aksjomaty normy mówią zdroworozsądkowo: długość jest zawsze nieujemna i zeruje się tylko dla punktu, rozciągnięcie wektora $a$ razy wydłuża go $|a|$ razy, a droga na wprost jest zawsze nie dłuższa niż z przesiadką (nierówność trójkąta).
+
 > [!tip]- Idea dowodu własności z Listy 1
 > - W podpunkcie **a)** wykorzystaj fakt, że suma kwadratów liczb rzeczywistych jest równa $0$ wyłącznie wtedy, gdy każda współrzędna osobno wynosi $0$.
 > - W podpunkcie **b)** wyłącz $a^2$ przed sumę pod pierwiastkiem i rozbij pierwiastek iloczynu dwóch liczb nieujemnych.

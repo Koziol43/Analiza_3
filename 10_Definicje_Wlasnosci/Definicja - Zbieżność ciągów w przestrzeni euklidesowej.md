@@ -40,6 +40,9 @@ powiązane:
 > - **Brak pojęcia „granicy równej $+\infty$” w $\mathbb{R}^N$:** jeżeli chociaż jedna współrzędna dąży do $\pm\infty$ lub nie ma granicy, cały ciąg w $\mathbb{R}^N$ jest po prostu **rozbieżny**.
 > - **Zbieżność normy nie wystarcza:** z faktu $\|x^{(n)}\| \to \|g\|$ nie wynika $x^{(n)} \to g$ (np. $x^{(n)} = ((-1)^n, 0)$ ma stałą normę $1$, lecz jest rozbieżny). Warunek zbieżności dotyczy normy **różnicy** $\|x^{(n)} - g\| \to 0$.
 
+> [!tip]- Po ludzku (intuicja)
+> Ciąg punktów $P_n$ w przestrzeni zbiega do celu $g$ wtedy, gdy jego odległość od $g$ maleje do zera — czyli w każdej, nawet mikroskopijnej kulce wokół $g$ lądują w końcu wszystkie kolejne wyrazy. Charakteryzacja po współrzędnych mówi, że trafisz w cel $g$ wtedy i tylko wtedy, gdy osobno trafisz w jego szerokość, wysokość i głębokość (wszystkie współrzędne naraz).
+
 > [!tip]- Dowód charakteryzacji zbieżności po współrzędnych (klasyk egzaminacyjny)
 > **($\implies$)** Załóżmy, że $\|x^{(n)} - g\| \to 0$. Dla każdego ustalonego $k \in \{1, \dots, N\}$ zachodzi oszacowanie:
 > $$0 \leqslant \lvert x_k^{(n)} - g_k \rvert \leqslant \sqrt{\sum_{i=1}^{N} (x_i^{(n)} - g_i)^2} = \|x^{(n)} - g\| \xrightarrow{n \to \infty} 0$$

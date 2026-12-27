@@ -38,6 +38,9 @@ powiązane:
 > - **Odrzucaj punkty spoza $\operatorname{int} D$:** jeśli z układu $\nabla f = \vec{0}$ wyjdzie punkt leżący poza badanym obszarem $D$, nie wpisuj go na listę kandydatów!
 > - **Dziedzina otwarta lub nieograniczona:** twierdzenie Weierstrassa nie działa wprost na zbiorach otwartych (np. zad. 11 i 14) ani nieograniczonych (zad. 12) — tam trzeba domknąć zbiór i zbadać zachowanie funkcji na brzegu lub w nieskończoności.
 
+> [!tip]- Po ludzku (intuicja)
+> Twierdzenie Weierstrassa to gwarancja istnienia szczytu i doliny: jeśli chodzisz po zamkniętym, skończonym kawałku terenu (zbiór zwarty) bez przepaści i skoków wysokości (funkcja ciągła), to na pewno istnieje punkt najwyższy i najniższy — może on leżeć albo na pagórku w środku (gdzie gradient znika), albo dokładnie na ogrodzeniu (brzegu) terenu.
+
 > [!tip]- Trik egzaminacyjny z Twierdzenia Weierstrassa (zad. 11, 13d, 14)
 > Jeśli zbiór $D$ jest **zwarty** (np. elipsoida w zad. 13d lub domknięty trójkąt w zad. 11 i 14), a z równań różniczkowych dostajesz skończoną listę kandydatów (np. $2$ punkty na elipsoidzie w zad. 13d albo $1$ punkt wewnątrz trójkąta przy zerowaniu się funkcji na całym brzegu w zad. 11 i 14), **twierdzenie Weierstrassa gwarantuje**, że ekstremum globalne istnieje — więc nie musisz już badać żadnych drugich pochodnych ani macierzy obrzeżonej!
 

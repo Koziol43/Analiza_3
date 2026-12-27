@@ -39,6 +39,9 @@ powiązane:
 > $$\frac{\partial^2 f}{\partial y \partial x}(0, 0) = -1 \neq 1 = \frac{\partial^2 f}{\partial x \partial y}(0, 0)$$
 > Powód: pochodne mieszane istnieją wszędzie, ale nie są ciągłe w $(0, 0)$.
 
+> [!tip]- Po ludzku (intuicja)
+> Dla „porządnych” (gładkich) powierzchni nie ma znaczenia, czy najpierw sprawdzisz nachylenie w kierunku $x$ i zobaczysz, jak zmienia się ono przy przesunięciu wzdłuż $y$, czy zrobisz to w odwrotnej kolejności — wynik jest taki sam ($f_{xy} = f_{yx}$). Warunek ciągłości drugich pochodnych chroni przed patologicznymi „skręconymi” wykresami (jak funkcja Peano), na których kolejność jednak ma znaczenie.
+
 > [!tip]- Szkic dowodu twierdzenia Schwarza (dla $f: U \subseteq \mathbb{R}^2 \to \mathbb{R}$ w punkcie $(x_0, y_0)$)
 > Dla małych przyrostów $h, k \neq 0$ rozważamy drugą różnicę symetryczną:
 > $$\Delta(h, k) = f(x_0 + h, y_0 + k) - f(x_0 + h, y_0) - f(x_0, y_0 + k) + f(x_0, y_0)$$

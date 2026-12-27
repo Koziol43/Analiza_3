@@ -47,6 +47,9 @@ powiązane:
 > - **Powierzchnie wieloczęściowe (np. walec z podstawami):** przy liczeniu bezpośrednio (bez Gaussa-Ostrogradskiego) osobno orientuj każdy płat (górna podstawa $\vec{n} = (0, 0, 1)$, dolna podstawa $\vec{n} = (0, 0, -1)$, powierzchnia boczna $\vec{n} = (\cos\alpha, \sin\alpha, 0)$).
 > - **Rzut powierzchni na $OXY$ przy równoległości do $OZ$:** jeżeli płat jest pionowy (np. bok walca), $n_z = 0$ — wtedy składowa $R \, dx \wedge dy$ daje $0$, a całkę liczy się przez parametryzację płata (lub rzuty na $OYZ$ i $OXZ$).
 
+> [!tip]- Po ludzku (intuicja)
+> Wyobraź sobie siatkę (powierzchnię $\Sigma$) zanurzoną w płynącej cieczy o polu prędkości $F$: całka zorientowana zlicza **netto ilość cieczy przepływającej przez siatkę** w wybraną stronę (wskazywaną przez wektor normalny $\vec{n}$). Przepływ styczny do siatki nic nie wnosi ($\langle F, \vec{n} \rangle = 0$), a przepływ w odwrotną stronę odejmuje się ze znakiem minus.
+
 > [!tip]- Kiedy liczyć z definicji, a kiedy użyć twierdzenia Gaussa-Ostrogradskiego?
 > - Jeśli powierzchnia $\Sigma$ jest **otwarta** (np. sama czasza paraboloidy bez wieczka) — licz bezpośrednio z wzoru redukcyjnego **albo** domknij powierzchnię prostym płaskim „wieczkiem” $\Sigma_0$, użyj [[Twierdzenie - Gaussa-Ostrogradskiego|twierdzenia Gaussa-Ostrogradskiego]] do bryły zamkniętej i odejmij strumień przez wieczko $\Sigma_0$.
 > - Jeśli powierzchnia $\Sigma$ jest **zamknięta** (brzeg bryły $V$) — niemal zawsze najszybsze jest twierdzenie Gaussa-Ostrogradskiego!

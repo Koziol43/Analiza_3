@@ -46,6 +46,9 @@ powiązane:
 > - **Założenie o odcinku $[x_0, x_0 + h] \subseteq U$:** w wersji z resztą Lagrange'a cały odcinek łączący $x_0$ i $x_0 + h$ musi leżeć w dziedzinie $U$ (np. $U$ wypukły lub kula $B(x_0, r) \subseteq U$).
 > - **Czynnik $\frac{1}{k!}$ vs $\frac{1}{\alpha!}$:** w zapisie z różniczką $d^k f$ stoi $\frac{1}{k!}$ i wewnątrz pojawiają się współczynniki wielomianowe $\frac{k!}{\alpha!}$ (np. $2 f_{xy} h_1 h_2$), natomiast w zapisie wielowskaźnikowym $\sum_{|\alpha| \leqslant n} \frac{1}{\alpha!} D^\alpha f(x_0) h^\alpha$ czynnik $k!$ już się skrócił (więc przed $f_{xy} h_1 h_2$ stoi $\frac{1}{1!\cdot 1!} = 1$, a przed $f_{xx} h_1^2$ stoi $\frac{1}{2!} = \frac{1}{2}$).
 
+> [!tip]- Po ludzku (intuicja)
+> Wzór Taylora pozwala zastąpić skomplikowaną funkcję wielu zmiennych w okolicach punktu $x_0$ znacznie prostszym wielomianem: najpierw stałą (wysokość), potem płaszczyzną styczną (gradient), potem paraboloidą dopasowaną do krzywizny (macierz Hessa) i kolejnymi poprawkami wyższych rzędów. To właśnie z drugiego wyrazu Taylora wynika cały test na ekstrema lokalne.
+
 > [!tip]- Szkic dowodu wzoru Taylora (redukcja do funkcji 1 zmiennej)
 > Definiujemy funkcję pomocniczą jednej zmiennej $\varphi: [0, 1] \to \mathbb{R}$ wzorem $\varphi(t) = f(x_0 + th)$.
 > Ponieważ $f \in C^{n+1}(U)$ i odcinek $[x_0, x_0 + h] \subseteq U$, mamy $\varphi \in C^{n+1}([0, 1])$.
