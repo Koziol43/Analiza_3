@@ -1,6 +1,17 @@
-# Analiza Matematyczna 3 — Baza Wiedzy (Obsidian)
+# Analiza Matematyczna 3 — Baza Wiedzy (Obsidian + PDF)
 
-Kompletny skarbiec notatek do programu **Obsidian** dla przedmiotu **Analiza Matematyczna 3**, pokrywający wszystkie **30 zagadnień egzaminacyjnych (2027)**, algorytmy rozwiązywania zadań, przykłady krok po kroku oraz listy zadań z kluczem odpowiedzi.
+Kompletny skarbiec notatek do programu **Obsidian** (oraz gotowe wersje **PDF** do czytania i druku) dla przedmiotu **Analiza Matematyczna 3**, pokrywający wszystkie **30 zagadnień egzaminacyjnych (2027)**, algorytmy rozwiązywania zadań, przykłady krok po kroku oraz listy zadań z kluczem odpowiedzi.
+
+---
+
+## 0. Wersja PDF (bez instalowania Obsidiana)
+
+Jeśli chcesz po prostu czytać notatki na komputerze, tablecie, telefonie albo je wydrukować — przygotowano dwa pliki PDF w **jasnym stylu podręcznikowym** (z klikalnym spisem treści, wyrenderowanymi wzorami LaTeX, ilustracjami i diagramami):
+
+| Plik PDF | Zakres | Dla kogo |
+| :--- | :--- | :--- |
+| **[`Analiza_3.pdf`](https://github.com/Koziol43/Analiza_3/raw/main/Analiza_3.pdf)** *(144 strony)* | **Wszystko** — spis treści (1–77), checklista 30 zagadnień, cała teoria, 21 diagramów algorytmicznych, zadania wzorcowe, listy zadań z kluczem oraz ściągawka | Do pełnej nauki przez cały semestr i rozwiązywania zadań |
+| **[`Analiza_3_Zagadnienia_Egzaminacyjne.pdf`](https://github.com/Koziol43/Analiza_3/raw/main/Analiza_3_Zagadnienia_Egzaminacyjne.pdf)** *(67 stron)* | **Tylko zagadnienia egzaminacyjne (2027)** — 1-stronicowa checklista do druku, wszystkie 30 oficjalnych zagadnień z pełną teorią (definicje, twierdzenia, intuicja, przykłady) oraz ściągawka i kontrprzykłady | Do szybkiej powtórki teorii bezpośrednio przed egzaminem |
 
 ---
 
