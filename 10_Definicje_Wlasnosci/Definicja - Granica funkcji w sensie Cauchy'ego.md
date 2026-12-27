@@ -62,7 +62,7 @@ powiązane:
 > - Dziedziną funkcji jest $D = \{(x, y) \in \mathbb{R}^2 : x \neq 0 \;\land\; y \neq 0\}$, a $(0, 0)$ jest jej punktem skupienia.
 > - Korzystamy z ograniczeń $|\sin u| \leqslant 1$ oraz $|x| \leqslant \|(x, y)\|$, $|y| \leqslant \|(x, y)\|$:
 >   $$0 \leqslant \left|(x + y)\sin\frac{1}{x}\sin\frac{1}{y} - 0\right| \leqslant |x + y| \cdot 1 \cdot 1 \leqslant |x| + |y| \leqslant 2\|(x, y) - (0, 0)\|$$
-> - Dla dowolnego $\varepsilon > 0$ wystarczy przyjąć $\delta = \dfrac{\varepsilon}{2} > 0$: wówczas z $0 < \|(x, y) - (0, 0)\| < \delta$ wynika $|f(x, y) - 0| \leqslant 2\delta = \varepsilon$.
+> - Dla dowolnego $\varepsilon > 0$ wystarczy przyjąć $\delta = \dfrac{\varepsilon}{2} > 0$: wówczas z $0 < \|(x, y) - (0, 0)\| < \delta$ wynika $|f(x, y) - 0| \leqslant 2\|(x, y) - (0, 0)\| < 2\delta = \varepsilon$.
 > - **Odpowiedź:** $\lim_{(x, y) \to (0, 0)} f(x, y) = 0$.
 
 ---
