@@ -23,7 +23,7 @@ powiązane:
 | $\log_a A$ ($a > 0, a \neq 1$) | $A > 0$ | Linia przerywana |
 | $\arcsin A, \; \arccos A$ | $-1 \leqslant A \leqslant 1$ | Linie ciągłe |
 
-> [!tip]- Intuicja
+> [!tip]- Po ludzku (intuicja)
 > Dziedzina $D_f \subseteq \mathbb{R}^2$ to „cień” (rzut) całego wykresu powierzchni $z = f(x, y)$ na płaszczyznę $OXY$ — zbiór tych punktów podłogi, nad lub pod którymi w ogóle istnieje wykres.
 
 > [!example]- Lista 1, zad. 2 – Wyznaczanie dziedziny krok po kroku (2a–2d)

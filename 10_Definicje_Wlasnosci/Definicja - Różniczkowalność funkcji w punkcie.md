@@ -49,7 +49,7 @@ flowchart TD
 > - **Granica musi wynosić dokładnie $0$:** w odpowiedzi nie pisz *„granica istnieje, więc funkcja jest różniczkowalna”* — napisz wyraźnie *„granica jest równa **$0$**, więc funkcja jest różniczkowalna w punkcie $x_0$”*.
 > - **Pisz o funkcjach, nie o ciągach:** przy uzasadnianiu granicy dla $h \to 0$ używaj sformułowania *„iloczyn funkcji dążącej do $0$ i funkcji ograniczonej”*.
 
-> [!tip]- Intuicja geometryczna (płaszczyzna styczna)
+> [!tip]- Po ludzku (intuicja)
 > Dla $f: \mathbb{R}^2 \to \mathbb{R}$ różniczkowalność w $(x_0, y_0)$ oznacza, że wykres ma w tym punkcie dobrze określoną, „gładką” **płaszczyznę styczną**:
 > $$z = f(x_0, y_0) + \frac{\partial f}{\partial x}(x_0, y_0)(x - x_0) + \frac{\partial f}{\partial y}(x_0, y_0)(y - y_0)$$
 > która przybliża powierzchnię tak dokładnie, że błąd przybliżenia maleje szybciej niż odległość $\|h\|$ od punktu styczności.

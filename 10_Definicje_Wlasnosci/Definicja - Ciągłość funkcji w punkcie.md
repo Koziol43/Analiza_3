@@ -69,7 +69,7 @@ powiązane:
 >   - równoważnie: przeciwobraz $f^{-1}(F)$ każdego zbioru **domkniętego** $F \subseteq \mathbb{R}^M$ jest zbiorem **domkniętym** (w $D$).
 >   *(Praktyczne zastosowanie: zbiór $\{x : g(x) < c\} = g^{-1}((-\infty, c))$ jest otwarty, a $\{x : g(x) \leqslant c\} = g^{-1}((-\infty, c])$ i $\{x : g(x) = c\} = g^{-1}(\{c\})$ są domknięte dla ciągłej $g$.)*
 
-> [!tip]- Intuicja
+> [!tip]- Po ludzku (intuicja)
 > W punkcie $P_0$ powierzchnia wykresu nie ma ani „dziury” (granica istnieje i jest równa $f(P_0)$), ani „uskoku” (wszystkie drogi prowadzą na tę samą wysokość $f(P_0)$) — mała zmiana punktu na wejściu daje małą zmianę wartości na wyjściu.
 
 > [!example]- Lista 1, zad. 10c i 11 – Przykłady badania ciągłości i doboru parametru

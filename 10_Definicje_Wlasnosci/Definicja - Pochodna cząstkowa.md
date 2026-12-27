@@ -34,7 +34,7 @@ powiązane:
 > - **Reguła liczenia ze wzorów:** licząc $\dfrac{\partial f}{\partial x_i}$, traktujesz wszystkie pozostałe zmienne jak **stałe parametry** i stosujesz zwykłe wzory z Analizy 1.
 > - **Funkcja „piętrowa” $x^{y^z}$:** zapisz ją jako $e^{y^z \ln x}$, aby bezbłędnie zastosować regułę łańcucha dla każdej zmiennej.
 
-> [!tip]- Intuicja
+> [!tip]- Po ludzku (intuicja)
 > Pochodna cząstkowa $\frac{\partial f}{\partial x}(x_0, y_0)$ to zwykłe nachylenie stycznej do krzywej powstałej z przecięcia wykresu powierzchni pionową płaszczyzną $y = y_0$ (równoległą do osi $OX$).
 
 > [!example]- Lista 2, zad. 2a i 2c – Pochodne cząstkowe z definicji

@@ -1,266 +1,32 @@
 {
-  "nodes": [
-    {
-      "id": "1000000000000001",
-      "type": "group",
-      "x": 0,
-      "y": 320,
-      "width": 540,
-      "height": 500,
-      "label": "I. Przestrzeń RN i topologia (1–3)",
-      "color": "5"
-    },
-    {
-      "id": "1000000000000002",
-      "type": "group",
-      "x": 710,
-      "y": 320,
-      "width": 540,
-      "height": 500,
-      "label": "II. Granice i ciągłość funkcji (4–5)",
-      "color": "4"
-    },
-    {
-      "id": "1000000000000003",
-      "type": "group",
-      "x": 1420,
-      "y": 320,
-      "width": 540,
-      "height": 500,
-      "label": "III. Rachunek różniczkowy i ekstrema (6–16)",
-      "color": "3"
-    },
-    {
-      "id": "1000000000000004",
-      "type": "group",
-      "x": 0,
-      "y": 960,
-      "width": 540,
-      "height": 500,
-      "label": "IV. Całka Riemanna wielu zmiennych (17–21)",
-      "color": "2"
-    },
-    {
-      "id": "1000000000000005",
-      "type": "group",
-      "x": 710,
-      "y": 960,
-      "width": 540,
-      "height": 500,
-      "label": "V. Całki krzywoliniowe, pola i Green (22–26)",
-      "color": "6"
-    },
-    {
-      "id": "1000000000000006",
-      "type": "group",
-      "x": 1420,
-      "y": 960,
-      "width": 540,
-      "height": 500,
-      "label": "VI. Płaty, powierzchniowe, Gauss i Stokes (27–30)",
-      "color": "1"
-    },
-    {
-      "id": "2000000000000000",
-      "type": "text",
-      "x": 520,
-      "y": 0,
-      "width": 920,
-      "height": 220,
-      "color": "3",
-      "text": "# Analiza Matematyczna 3 - Mapa Kursu (30 zagadnień)\n\n- **Spis treści (1–77):** [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]\n- **Checklista na egzamin:** [[Zagadnienia na egzamin - Analiza Matematyczna 3 (2027)]]\n- **Kontrprzykłady i ściągawka:** [[Zestawienie - Kontrprzykłady i ściągawka egzaminacyjna]]"
-    },
-    {
-      "id": "2000000000000001",
-      "type": "text",
-      "x": 30,
-      "y": 355,
-      "width": 480,
-      "height": 210,
-      "color": "5",
-      "text": "### Fundamenty przestrzeni RN\n\n- [[Definicja - Przestrzeń euklidesowa RN]]\n- [[Definicja - Norma wektora i jej własności]]\n- [[Definicja - Iloczyn skalarny]]\n- [[Definicja - Zbieżność ciągów w przestrzeni euklidesowej]]"
-    },
-    {
-      "id": "2000000000000002",
-      "type": "text",
-      "x": 30,
-      "y": 585,
-      "width": 480,
-      "height": 205,
-      "color": "5",
-      "text": "### Topologia i praktyka\n\n- [[Definicja - Zbiory otwarte, domknięte i zwarte]]\n- [[Schemat - Określanie cech topologicznych zbiorów]]\n- [[Schemat - Parametryzacja krzywych]]"
-    },
-    {
-      "id": "2000000000000003",
-      "type": "text",
-      "x": 740,
-      "y": 355,
-      "width": 480,
-      "height": 210,
-      "color": "4",
-      "text": "### Wykresy, poziomice i granice\n\n- [[Definicja - Dziedzina funkcji wielu zmiennych]]\n- [[Zestawienie - Popularne wykresy, powierzchnie i bryły]]\n- [[Definicja - Granica funkcji w sensie Cauchy'ego]]\n- [[Definicja - Granica funkcji w sensie Heinego]]"
-    },
-    {
-      "id": "2000000000000004",
-      "type": "text",
-      "x": 740,
-      "y": 585,
-      "width": 480,
-      "height": 205,
-      "color": "4",
-      "text": "### Ciągłość i algorytmy\n\n- [[Definicja - Ciągłość funkcji w punkcie]]\n- [[Schemat - Badanie istnienia granicy funkcji wielu zmiennych]]\n- [[Schemat - Badanie ciągłości funkcji]]"
-    },
-    {
-      "id": "2000000000000005",
-      "type": "text",
-      "x": 1450,
-      "y": 355,
-      "width": 480,
-      "height": 210,
-      "color": "3",
-      "text": "### Pochodne, Jacobi, Hess i Taylor\n\n- [[Definicja - Różniczkowalność funkcji w punkcie]] · [[Definicja - Gradient funkcji]]\n- [[Definicja - Odwzorowanie wektorowe, macierz Jacobiego i klasa C1]]\n- [[Twierdzenie - Schwarza o pochodnych mieszanych]] · [[Definicja - Macierz Hessa]]\n- [[Twierdzenie - Pochodna n-tego rzędu i wzór Taylora]]"
-    },
-    {
-      "id": "2000000000000006",
-      "type": "text",
-      "x": 1450,
-      "y": 585,
-      "width": 480,
-      "height": 205,
-      "color": "3",
-      "text": "### Twierdzenia i ekstrema\n\n- [[Twierdzenie - Reguła łańcucha (pochodna złożenia)]] · [[Twierdzenie - O funkcji uwikłanej]]\n- [[Definicja - Ekstremum lokalne]] · [[Definicja - Ekstremum warunkowe]]\n- [[Schemat - Znajdowanie ekstremów lokalnych funkcji]] · [[Schemat - Wyznaczanie ekstremów warunkowych]]"
-    },
-    {
-      "id": "2000000000000007",
-      "type": "text",
-      "x": 30,
-      "y": 995,
-      "width": 480,
-      "height": 210,
-      "color": "2",
-      "text": "### Konstrukcja całki i Fubini\n\n- [[Definicja - Kostka N-wymiarowa i jej objętość]]\n- [[Definicja - Zbiór nieistotny i zbiór mierzalny w sensie Jordana]]\n- [[Definicja - Zbiór normalny i regularny]]\n- [[Twierdzenie - Fubiniego i Lebesgue'a o całkowalności]]"
-    },
-    {
-      "id": "2000000000000008",
-      "type": "text",
-      "x": 30,
-      "y": 1225,
-      "width": 480,
-      "height": 205,
-      "color": "2",
-      "text": "### Zamiana zmiennych i zastosowania\n\n- [[Twierdzenie - O zamianie zmiennych w całce wielokrotnej]]\n- [[Definicja - Miara Jordana i zastosowania geometryczne całek]]\n- [[Schemat - Zamiana zmiennych na współrzędne biegunowe, walcowe i sferyczne]]"
-    },
-    {
-      "id": "2000000000000009",
-      "type": "text",
-      "x": 740,
-      "y": 995,
-      "width": 480,
-      "height": 210,
-      "color": "6",
-      "text": "### Całki krzywoliniowe i pola wektorowe\n\n- [[Definicja - Całka krzywoliniowa pierwszego rodzaju]]\n- [[Definicja - Pole wektorowe, dywergencja, rotacja i strumień]]\n- [[Definicja - Całka krzywoliniowa drugiego rodzaju]]\n- [[Definicja - Pole wektorowe zachowawcze i potencjał]]"
-    },
-    {
-      "id": "2000000000000010",
-      "type": "text",
-      "x": 740,
-      "y": 1225,
-      "width": 480,
-      "height": 205,
-      "color": "6",
-      "text": "### Twierdzenie Greena i zadania\n\n- [[Twierdzenie - Greena]]\n- [[Schemat - Badanie zachowawczości pola i wyznaczanie potencjału]]\n- [[Zadanie - Twierdzenie Greena z osobliwością (obszar z dziurą)]]"
-    },
-    {
-      "id": "2000000000000011",
-      "type": "text",
-      "x": 1450,
-      "y": 995,
-      "width": 480,
-      "height": 210,
-      "color": "1",
-      "text": "### Płaty i całki powierzchniowe\n\n- [[Definicja - Płat powierzchniowy, powierzchnia i orientacja]]\n- [[Definicja - Całka powierzchniowa niezorientowana]]\n- [[Definicja - Całka powierzchniowa zorientowana]]\n- [[Schemat - Obliczanie całek powierzchniowych]]"
-    },
-    {
-      "id": "2000000000000012",
-      "type": "text",
-      "x": 1450,
-      "y": 1225,
-      "width": 480,
-      "height": 205,
-      "color": "1",
-      "text": "### Wielkie twierdzenia i praktyka\n\n- [[Twierdzenie - Gaussa-Ostrogradskiego]] · [[Twierdzenie - Stokesa]]\n- [[Schemat - Wybór twierdzenia w analizie wektorowej (Green, Stokes, Gauss-Ostrogradski)]]\n- [[Zadania - Analiza wektorowa (całki krzywoliniowe i powierzchniowe)]]"
-    }
-  ],
-  "edges": [
-    {
-      "id": "3000000000000001",
-      "fromNode": "1000000000000001",
-      "fromSide": "right",
-      "toNode": "1000000000000002",
-      "toSide": "left",
-      "toEnd": "arrow",
-      "color": "5",
-      "label": "metryka → granice"
-    },
-    {
-      "id": "3000000000000002",
-      "fromNode": "1000000000000002",
-      "fromSide": "right",
-      "toNode": "1000000000000003",
-      "toSide": "left",
-      "toEnd": "arrow",
-      "color": "4",
-      "label": "ciągłość → pochodne"
-    },
-    {
-      "id": "3000000000000003",
-      "fromNode": "1000000000000003",
-      "fromSide": "bottom",
-      "toNode": "1000000000000005",
-      "toSide": "top",
-      "toEnd": "arrow",
-      "color": "3",
-      "label": "gradient → potencjał"
-    },
-    {
-      "id": "3000000000000004",
-      "fromNode": "1000000000000001",
-      "fromSide": "bottom",
-      "toNode": "1000000000000004",
-      "toSide": "top",
-      "toEnd": "arrow",
-      "color": "2",
-      "label": "kostki i miara"
-    },
-    {
-      "id": "3000000000000005",
-      "fromNode": "1000000000000004",
-      "fromSide": "right",
-      "toNode": "1000000000000005",
-      "toSide": "left",
-      "toEnd": "arrow",
-      "color": "6",
-      "label": "całki 2D → Green"
-    },
-    {
-      "id": "3000000000000006",
-      "fromNode": "1000000000000005",
-      "fromSide": "right",
-      "toNode": "1000000000000006",
-      "toSide": "left",
-      "toEnd": "arrow",
-      "color": "1",
-      "label": "Green → Stokes i Gauss"
-    },
-    {
-      "id": "3000000000000007",
-      "fromNode": "2000000000000000",
-      "fromSide": "bottom",
-      "toNode": "1000000000000002",
-      "toSide": "top",
-      "toEnd": "arrow",
-      "color": "3",
-      "label": "start nauki"
-    }
-  ]
+	"nodes":[
+		{"id":"1000000000000001","type":"group","x":0,"y":320,"width":540,"height":500,"label":"I. Przestrzeń RN i topologia (1–3)","color":"5"},
+		{"id":"1000000000000002","type":"group","x":710,"y":320,"width":540,"height":500,"label":"II. Granice i ciągłość funkcji (4–5)","color":"4"},
+		{"id":"1000000000000003","type":"group","x":1420,"y":320,"width":540,"height":500,"label":"III. Rachunek różniczkowy i ekstrema (6–16)","color":"3"},
+		{"id":"1000000000000004","type":"group","x":0,"y":960,"width":540,"height":500,"label":"IV. Całka Riemanna wielu zmiennych (17–21)","color":"2"},
+		{"id":"1000000000000005","type":"group","x":710,"y":960,"width":540,"height":500,"label":"V. Całki krzywoliniowe, pola i Green (22–26)","color":"6"},
+		{"id":"1000000000000006","type":"group","x":1420,"y":960,"width":540,"height":500,"label":"VI. Płaty, powierzchniowe, Gauss i Stokes (27–30)","color":"1"},
+		{"id":"2000000000000000","type":"text","x":520,"y":0,"width":920,"height":220,"color":"3","text":"# Analiza Matematyczna 3 - Mapa Kursu (30 zagadnień)\n\n- **Spis treści (1–77):** [[Analiza Matematyczna 3 - Baza Wiedzy (MOC)]]\n- **Checklista na egzamin:** [[Zagadnienia na egzamin - Analiza Matematyczna 3 (2027)]]\n- **Kontrprzykłady i ściągawka:** [[Zestawienie - Kontrprzykłady i ściągawka egzaminacyjna]]"},
+		{"id":"2000000000000001","type":"text","x":30,"y":355,"width":480,"height":210,"color":"5","text":"### Fundamenty przestrzeni RN\n\n- [[Definicja - Przestrzeń euklidesowa RN]]\n- [[Definicja - Norma wektora i jej własności]]\n- [[Definicja - Iloczyn skalarny]]\n- [[Definicja - Zbieżność ciągów w przestrzeni euklidesowej]]"},
+		{"id":"2000000000000002","type":"text","x":30,"y":585,"width":480,"height":205,"color":"5","text":"### Topologia i praktyka\n\n- [[Definicja - Zbiory otwarte, domknięte i zwarte]]\n- [[Schemat - Określanie cech topologicznych zbiorów]]\n- [[Schemat - Parametryzacja krzywych]]"},
+		{"id":"2000000000000003","type":"text","x":740,"y":355,"width":480,"height":210,"color":"4","text":"### Wykresy, poziomice i granice\n\n- [[Definicja - Dziedzina funkcji wielu zmiennych]]\n- [[Zestawienie - Popularne wykresy, powierzchnie i bryły]]\n- [[Definicja - Granica funkcji w sensie Cauchy'ego]]\n- [[Definicja - Granica funkcji w sensie Heinego]]"},
+		{"id":"2000000000000004","type":"text","x":740,"y":585,"width":480,"height":205,"color":"4","text":"### Ciągłość i algorytmy\n\n- [[Definicja - Ciągłość funkcji w punkcie]]\n- [[Schemat - Badanie istnienia granicy funkcji wielu zmiennych]]\n- [[Schemat - Badanie ciągłości funkcji]]"},
+		{"id":"2000000000000005","type":"text","x":1450,"y":355,"width":480,"height":210,"color":"3","text":"### Pochodne, Jacobi, Hess i Taylor\n\n- [[Definicja - Różniczkowalność funkcji w punkcie]] · [[Definicja - Gradient funkcji]]\n- [[Definicja - Odwzorowanie wektorowe, macierz Jacobiego i klasa C1]]\n- [[Twierdzenie - Schwarza o pochodnych mieszanych]] · [[Definicja - Macierz Hessa]]\n- [[Twierdzenie - Pochodna n-tego rzędu i wzór Taylora]]"},
+		{"id":"2000000000000006","type":"text","x":1450,"y":585,"width":480,"height":205,"color":"3","text":"### Twierdzenia i ekstrema\n\n- [[Twierdzenie - Reguła łańcucha (pochodna złożenia)]] · [[Twierdzenie - O funkcji uwikłanej]]\n- [[Definicja - Ekstremum lokalne]] · [[Definicja - Ekstremum warunkowe]]\n- [[Schemat - Znajdowanie ekstremów lokalnych funkcji]] · [[Schemat - Wyznaczanie ekstremów warunkowych]]"},
+		{"id":"2000000000000007","type":"text","x":30,"y":995,"width":480,"height":210,"color":"2","text":"### Konstrukcja całki i Fubini\n\n- [[Definicja - Kostka N-wymiarowa i jej objętość]]\n- [[Definicja - Zbiór nieistotny i zbiór mierzalny w sensie Jordana]]\n- [[Definicja - Zbiór normalny i regularny]]\n- [[Twierdzenie - Fubiniego i Lebesgue'a o całkowalności]]"},
+		{"id":"2000000000000008","type":"text","x":30,"y":1225,"width":480,"height":205,"color":"2","text":"### Zamiana zmiennych i zastosowania\n\n- [[Twierdzenie - O zamianie zmiennych w całce wielokrotnej]]\n- [[Definicja - Miara Jordana i zastosowania geometryczne całek]]\n- [[Schemat - Zamiana zmiennych na współrzędne biegunowe, walcowe i sferyczne]]"},
+		{"id":"2000000000000009","type":"text","x":740,"y":995,"width":480,"height":210,"color":"6","text":"### Całki krzywoliniowe i pola wektorowe\n\n- [[Definicja - Całka krzywoliniowa pierwszego rodzaju]]\n- [[Definicja - Pole wektorowe, dywergencja, rotacja i strumień]]\n- [[Definicja - Całka krzywoliniowa drugiego rodzaju]]\n- [[Definicja - Pole wektorowe zachowawcze i potencjał]]"},
+		{"id":"2000000000000010","type":"text","x":740,"y":1225,"width":480,"height":205,"color":"6","text":"### Twierdzenie Greena i zadania\n\n- [[Twierdzenie - Greena]]\n- [[Schemat - Badanie zachowawczości pola i wyznaczanie potencjału]]\n- [[Zadanie - Twierdzenie Greena z osobliwością (obszar z dziurą)]]"},
+		{"id":"2000000000000011","type":"text","x":1450,"y":995,"width":480,"height":210,"color":"1","text":"### Płaty i całki powierzchniowe\n\n- [[Definicja - Płat powierzchniowy, powierzchnia i orientacja]]\n- [[Definicja - Całka powierzchniowa niezorientowana]]\n- [[Definicja - Całka powierzchniowa zorientowana]]\n- [[Schemat - Obliczanie całek powierzchniowych]]"},
+		{"id":"2000000000000012","type":"text","x":1450,"y":1225,"width":480,"height":205,"color":"1","text":"### Wielkie twierdzenia i praktyka\n\n- [[Twierdzenie - Gaussa-Ostrogradskiego]] · [[Twierdzenie - Stokesa]]\n- [[Schemat - Wybór twierdzenia w analizie wektorowej (Green, Stokes, Gauss-Ostrogradski)]]\n- [[Zadania - Analiza wektorowa (całki krzywoliniowe i powierzchniowe)]]"}
+	],
+	"edges":[
+		{"id":"3000000000000001","fromNode":"1000000000000001","fromSide":"right","toNode":"1000000000000002","toSide":"left","toEnd":"arrow","color":"5","label":"metryka → granice"},
+		{"id":"3000000000000002","fromNode":"1000000000000002","fromSide":"right","toNode":"1000000000000003","toSide":"left","toEnd":"arrow","color":"4","label":"ciągłość → pochodne"},
+		{"id":"3000000000000003","fromNode":"1000000000000003","fromSide":"bottom","toNode":"1000000000000005","toSide":"top","toEnd":"arrow","color":"3","label":"gradient → potencjał"},
+		{"id":"3000000000000004","fromNode":"1000000000000001","fromSide":"bottom","toNode":"1000000000000004","toSide":"top","toEnd":"arrow","color":"2","label":"kostki i miara"},
+		{"id":"3000000000000005","fromNode":"1000000000000004","fromSide":"right","toNode":"1000000000000005","toSide":"left","toEnd":"arrow","color":"6","label":"całki 2D → Green"},
+		{"id":"3000000000000006","fromNode":"1000000000000005","fromSide":"right","toNode":"1000000000000006","toSide":"left","toEnd":"arrow","color":"1","label":"Green → Stokes i Gauss"},
+		{"id":"3000000000000007","fromNode":"2000000000000000","fromSide":"bottom","toNode":"1000000000000002","toSide":"top","toEnd":"arrow","color":"3","label":"start nauki"}
+	]
 }

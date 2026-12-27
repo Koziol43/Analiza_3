@@ -42,7 +42,7 @@ powiązane:
   <text x="160" y="92" fill="#ef4444" font-size="10">dziura</text>
   <text x="202" y="26" fill="#22c55e" font-size="11" font-weight="bold">brzeg zewn. (CCW)</text>
   <text x="212" y="74" fill="#ef4444" font-size="10" font-weight="bold">brzeg wewn. (CW)</text>
-  <text x="72" y="171" fill="currentColor" font-size="11">Orientacja dodatnia ∂D⁺: obszar D zawsze po LEWEJ stronie</text>
+  <text x="180" y="171" text-anchor="middle" fill="currentColor" font-size="10.5">Orientacja dodatnia ∂D⁺: obszar D zawsze po LEWEJ stronie</text>
 </svg>
 
 > [!info] Zastosowanie do obliczania pola powierzchni obszaru płaskiego $D$

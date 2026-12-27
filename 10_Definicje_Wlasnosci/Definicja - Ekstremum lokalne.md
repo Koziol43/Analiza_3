@@ -61,7 +61,7 @@ powiązane:
 > - **Ujemna określoność w 3D:** kolejność znaków zaczyna się od **minusa**: $M_1 < 0$, $M_2 > 0$, $M_3 < 0$ (częsty błąd: wymaganie samych minusów).
 > - **Przypadek $\det H_f(x_0) = 0$:** nie oznacza braku ekstremum! Np. $f(x, y) = x^4 + y^4$ ma minimum w $(0, 0)$ mimo zerowej macierzy Hessa — trzeba zbadać znak różnicy $f(x, y) - f(x_0, y_0)$ w otoczeniu $x_0$.
 
-> [!tip]- Intuicja (rozwinięcie Taylora II rzędu)
+> [!tip]- Po ludzku (intuicja)
 > W punkcie stacjonarnym ($\nabla f(x_0) = \vec{0}$) znika część liniowa przyrostu funkcji, więc o zachowaniu wykresu decyduje wyraz kwadratowy:
 > $$f(x_0 + h) - f(x_0) \approx \frac{1}{2} h^T H_f(x_0) h$$
 > Jeśli forma kwadratowa $h^T H_f(x_0) h$ jest stale dodatnia dla każdego $h \neq 0$, powierzchnia wygina się w każdym kierunku w górę (minimum); jeśli stale ujemna — w dół (maksimum).

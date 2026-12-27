@@ -63,17 +63,17 @@ flowchart TD
 > [!abstract] Procedura 4 kroków
 > 1. **Przyrównaj wzór do stałej $c$:** zapisz $f(x, y) = c$ i wyznacz przedział wartości $c$, dla których równanie nie jest sprzeczne.
 > 2. **Sklasyfikuj krzywe:** sprowadź równanie do postaci kanonicznej (np. $x^2 + y^2 = R^2(c)$, $y = ax + b(c)$ lub $x^2 - y^2 = c$).
-> 3. **Narysuj oba układy współrzędnych:** osobno płaszczyznę $OXY$ z rodzina poziomic (podpisując wartości $c$) oraz osobno układ przestrzenny $OXYZ$.
+> 3. **Narysuj oba układy współrzędnych:** osobno płaszczyznę $OXY$ z rodziną poziomic (podpisując wartości $c$) oraz osobno układ przestrzenny $OXYZ$.
 > 4. **Użyj przekrojów pionowych ($x = 0$ oraz $y = 0$):** pozwalają one od razu narysować profil powierzchni w 3D bez układania dziesiątek elips.
 
-> [!info] Tabela przekładu z 2D na 3D
-
-| Poziomice w 2D ($OXY$) | Zmiana ze wzrostem $c$ | Powierzchnia w 3D ($OXYZ$) |
-| :--- | :--- | :--- |
-| Współśrodkowe okręgi | Promień rośnie jak $\sqrt{c}$ | **Paraboloida eliptyczna** („miska”) |
-| Współśrodkowe okręgi | Promień rośnie liniowo jak $\lvert c \rvert$ | **Stożek kołowy** (ostry wierzchołek) |
-| Rodzina prostych równoległych | Stały przesuw dla stałego $\Delta c$ | **Płaszczyzna** lub **walec** |
-| Dwie rodziny hiperbol + krzyż $y = \pm x$ | Odsuwają się od środka | **Paraboloida hiperboliczna** („siodło”) |
+> [!info]- Tabela przekładu z 2D na 3D
+>
+> | Poziomice w 2D ($OXY$) | Zmiana ze wzrostem $c$ | Powierzchnia w 3D ($OXYZ$) |
+> | :--- | :--- | :--- |
+> | Współśrodkowe okręgi | Promień rośnie jak $\sqrt{c}$ | **Paraboloida eliptyczna** („miska”) |
+> | Współśrodkowe okręgi | Promień rośnie liniowo jak $\lvert c \rvert$ | **Stożek kołowy** (ostry wierzchołek) |
+> | Rodzina prostych równoległych | Stały przesuw dla stałego $\Delta c$ | **Płaszczyzna** lub **walec** |
+> | Dwie rodziny hiperbol + krzyż $y = \pm x$ | Odsuwają się od środka | **Paraboloida hiperboliczna** („siodło”) |
 
 > [!tip]- Szybkie triki do szkicowania w 3D (płaszczyzna, dzwon, siodło)
 > - **Płaszczyzna ($z = x + y - 1$):** zamiast układać równoległe proste w 3D, wyznacz 3 punkty przecięcia z osiami: $(1, 0, 0)$, $(0, 1, 0)$ i $(0, 0, -1)$, a następnie połącz je w trójkąt.

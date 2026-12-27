@@ -54,7 +54,7 @@ powiązane:
 > - **Związek z gradientem:** w każdym punkcie różniczkowalności, gdzie $\nabla f(x_0, y_0) \neq \vec{0}$, wektor [[Definicja - Gradient funkcji|gradientu]] jest **prostopadły** do stycznej do poziomicy przechodzącej przez $(x_0, y_0)$.
 > - **Gęstość warstwie:** im bliżej siebie leżą poziomice (dla stałego kroku $\Delta c$), tym bardziej stromy jest wykres.
 
-> [!tip]- Intuicja
+> [!tip]- Po ludzku (intuicja)
 > Poziomica działa dokładnie tak samo jak warstwica na mapie topograficznej: łączy wszystkie punkty terenu leżące na tej samej wysokości nad poziomem morza.
 
 > [!example]- Lista 1, zad. 3 – Równania poziomic i zakresy parametru $c$ (3a–3g)

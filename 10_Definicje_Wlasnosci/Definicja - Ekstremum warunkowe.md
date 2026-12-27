@@ -68,7 +68,7 @@ powiązane:
 > - **Obowiązkowe sprawdzenie rangi $\operatorname{rk}(J_g(x)) = M$:** dla pojedynczego warunku ($M = 1$) sprawdź, czy na zbiorze $H$ nie istnieją punkty, w których $\nabla g(x) = \vec{0}$. Jeśli takie punkty istnieją, metoda Lagrange'a jest na nich „ślepa” i trzeba zbadać je osobno.
 > - **Nie badaj $H_{xx} L(x_0, \lambda)$ na całym $\mathbb{R}^N$:** druga różniczka $L''_{xx}$ nie musi być określona w całym $\mathbb{R}^N$ — ma być dodatnio lub ujemnie określona tylko dla wektorów $h$ spełniających $J_g(x_0) h = \vec{0}$!
 
-> [!tip]- Intuicja geometryczna (równoległość gradientów)
+> [!tip]- Po ludzku (intuicja)
 > Szukając najwyższej poziomicy $f = c$, która jeszcze dotyka krzywej ograniczeń $g = 0$, trafiamy na punkt **styczności** obu krzywych. W punkcie styczności obie krzywe mają wspólną prostą styczną, a więc ich wektory normalne ($\nabla f(x_0)$ oraz $\nabla g(x_0)$) muszą być **równoległe**: $\nabla f(x_0) = -\lambda \nabla g(x_0)$.
 
 > [!example]- Ekstrema warunkowe $f(x, y) = x + y$ na okręgu $x^2 + y^2 = 2$

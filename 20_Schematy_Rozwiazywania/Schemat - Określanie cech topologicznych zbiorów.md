@@ -57,14 +57,14 @@ flowchart TD
   <text x="248" y="175" fill="#ef4444" font-size="11">B((0,0), r) ⊄ D</text>
 </svg>
 
-> [!abstract] Cztery procedury z ćwiczeń (standard kolokwialny)
-
-| Cecha | Krok 1 (Start) | Krok 2 (Kluczowy dowód) |
-| :--- | :--- | :--- |
-| **Otwarty** | Weź dowolny punkt<br/>$x_0 \in D$ i policz odległości<br/>$d_1, \dots, d_k > 0$ od brzegów | Ustaw $r = \frac{1}{2}\min\{d_1, \dots, d_k\} > 0$<br/>i wykaż: $\forall \tilde{x} \in B(x_0, r) \implies \tilde{x} \in D$<br/>(punkt nie przekroczy brzegu) |
-| **Nieotwarty** | Wybierz konkretny punkt<br/>na brzegu należącym do $D$<br/>(np. $x_0 = (0, 0) \in D$) | Dla dowolnego $r > 0$ wskaż punkt<br/>$\tilde{x}$ (np. przesunięty o $\frac{r}{2}$ poza $D$)<br/>i sprawdź: $\|\tilde{x} - x_0\| < r$ oraz $\tilde{x} \notin D$ |
-| **Domknięty** | Weź dowolny **zbieżny** ciąg<br/>$(x_n) \subset D$ o granicy<br/>$x_0 = \lim_{n \to \infty} x_n$ | Przepisz nierówności na postać<br/>$a_n \geqslant a$ lub $a_n \leqslant a$ i przejdź<br/>do granicy: $\lim a_n \geqslant a \implies x_0 \in D$ |
-| **Niedomknięty** | Wskaż konkretny ciąg<br/>$(x_n)$ i sprawdź, że<br/>$\forall_n \; x_n \in D$ | Policz granicę $x_0 = \lim_{n \to \infty} x_n$<br/>i pokaż, że $x_0 \notin D$<br/>(łamie ostrą nierówność) |
+> [!info]- Cztery procedury z ćwiczeń (standard kolokwialny)
+>
+> | Cecha | Krok 1 (Start) | Krok 2 (Kluczowy dowód) |
+> | :--- | :--- | :--- |
+> | **Otwarty** | Weź dowolny punkt<br/>$x_0 \in D$ i policz odległości<br/>$d_1, \dots, d_k > 0$ od brzegów | Ustaw $r = \frac{1}{2}\min\{d_1, \dots, d_k\} > 0$<br/>i wykaż: $\forall \tilde{x} \in B(x_0, r) \implies \tilde{x} \in D$<br/>(punkt nie przekroczy brzegu) |
+> | **Nieotwarty** | Wybierz konkretny punkt<br/>na brzegu należącym do $D$<br/>(np. $x_0 = (0, 0) \in D$) | Dla dowolnego $r > 0$ wskaż punkt<br/>$\tilde{x}$ (np. przesunięty o $\frac{r}{2}$ poza $D$)<br/>i sprawdź: $\|\tilde{x} - x_0\| < r$ oraz $\tilde{x} \notin D$ |
+> | **Domknięty** | Weź dowolny **zbieżny** ciąg<br/>$(x_n) \subset D$ o granicy<br/>$x_0 = \lim_{n \to \infty} x_n$ | Przepisz nierówności na postać<br/>$a_n \geqslant a$ lub $a_n \leqslant a$ i przejdź<br/>do granicy: $\lim a_n \geqslant a \implies x_0 \in D$ |
+> | **Niedomknięty** | Wskaż konkretny ciąg<br/>$(x_n)$ i sprawdź, że<br/>$\forall_n \; x_n \in D$ | Policz granicę $x_0 = \lim_{n \to \infty} x_n$<br/>i pokaż, że $x_0 \notin D$<br/>(łamie ostrą nierówność) |
 
 > [!info] Ograniczoność i zwartość (Twierdzenie Heinego-Borela w $\mathbb{R}^N$)
 > - **Ograniczony:** wykaż istnienie stałej $R > 0$ takiej, że $\|x\| \leqslant R$ dla każdego $x \in D$ (lub ogranicz każdą współrzędną osobno).
@@ -105,7 +105,7 @@ flowchart TD
 >   - *Ograniczony:* $\|(x, y)\| \leqslant 2 \implies$ **zwarty**. *Nieotwarty:* dla $(2, 0) \in D$ i dowolnego $r > 0$ punkt $\left(2 + \frac{r}{2}, 0\right) \in B((2, 0), r)$, ale nie należy do $D$.
 > - **8g) Ośmiościan $D = \{(x, y, z) \in \mathbb{R}^3 : |x| + |y| + |z| = 2\}$:**
 >   - *Domknięty:* dla zbieżnego $(x_n, y_n, z_n) \subset D$ z ciągłości modułu $\lim(|x_n| + |y_n| + |z_n|) = |x_0| + |y_0| + |z_0| = 2 \implies (x_0, y_0, z_0) \in D$.
->   - *Ograniczony:* $|x|, |y|, |z| \leqslant 2 \implies \|(x, y, z)\| \leqslant 2 \implies$ **zwarty**.
+>   - *Ograniczony:* $\|(x, y, z)\| = \sqrt{x^2 + y^2 + z^2} \leqslant |x| + |y| + |z| = 2 \implies$ **zwarty**.
 > - **8h) Walec odcięty $D = \{(x, y, z) \in \mathbb{R}^3 : x^2 + y^2 < 4, \; z \geqslant -3\}$:**
 >   - *Nieotwarty:* $P_0 = (0, 0, -3) \in D$; dla każdego $r > 0$ punkt $Q = \left(0, 0, -3 - \frac{r}{2}\right)$ spełnia $\|Q - P_0\| = \frac{r}{2} < r$, ale $Q \notin D$.
 >   - *Niedomknięty:* ciąg $P_n = \left(2 - \frac{1}{n}, 0, 0\right) \subset D$ zbiega do $(2, 0, 0) \notin D$.

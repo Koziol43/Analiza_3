@@ -35,7 +35,7 @@ powiązane:
 > - **Związek z macierzą Jacobiego:** $H_f(x_0) = J_{\nabla f}(x_0)$ (hesjan funkcji skalarnej to macierz Jacobiego jej gradientu).
 > - **Zastosowanie główne:** badanie określoności formy $f''(x_0)(h, h)$ ([[Definicja - Ekstremum lokalne|Kryterium Sylvestera]]) pozwala rozstrzygnąć istnienie ekstremów lokalnych oraz warunkowych.
 
-> [!tip]- Intuicja
+> [!tip]- Po ludzku (intuicja)
 > Macierz Hessa jest wielowymiarowym odpowiednikiem drugiej pochodnej $f''(x)$ z Analizy 1: koduje krzywiznę powierzchni we wszystkich kierunkach naraz (czy wykres wygina się wszędzie w górę jak miska, wszędzie w dół jak kopuła, czy w przeciwnych kierunkach jak siodło).
 
 > [!example]- Lista 2, zad. 7 – Wyznaczenie macierzy Hessa $f(x, y) = \operatorname{arctg}\dfrac{x}{y}$ w punkcie $(1, 1)$

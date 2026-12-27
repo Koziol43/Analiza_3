@@ -48,7 +48,7 @@ powiązane:
 >   $$\frac{\partial f}{\partial h}(x_0) = f'(x_0)(h) = \langle \nabla f(x_0), \, h \rangle$$
 > - **Przypadek szczególny:** dla $i$-tego wersora bazy kanonicznej $h = e_i$ pochodna kierunkowa redukuje się do [[Definicja - Pochodna cząstkowa|pochodnej cząstkowej]] $\dfrac{\partial f}{\partial x_i}(x_0)$.
 
-> [!tip]- Intuicja
+> [!tip]- Po ludzku (intuicja)
 > Pochodna kierunkowa mierzy tempo zmiany (nachylenie stycznej) funkcji $f$ w momencie, gdy stoimy w punkcie $x_0$ i poruszamy się po prostej wyznaczonej przez wektor $h$.
 
 > [!example]- Lista 2, zad. 1 – Istnienie pochodnej kierunkowej z definicji (1a i 1b)

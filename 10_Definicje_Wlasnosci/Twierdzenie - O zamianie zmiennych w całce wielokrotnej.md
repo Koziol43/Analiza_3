@@ -68,16 +68,16 @@ powiązane:
   <text x="210" y="172" fill="currentColor" font-size="10" font-weight="bold">Sferyczne (r, α, θ)</text>
 </svg>
 
-> [!info] Układy współrzędnych z wykładu (jakobiany)
+> [!info]- Układy współrzędnych z wykładu i jakobiany (biegunowe, walcowe, sferyczne)
+>
+> | Układ współrzędnych | Wzory zamiany na $U$ | Jakobian $\lvert \det J_g \rvert$ |
+> | :--- | :--- | :--- |
+> | **Biegunowe (2D)**<br/>$r > 0, \; \alpha \in (0, 2\pi)$<br/>*(lub $\alpha \in (-\pi, \pi)$)* | $x = r\cos\alpha$<br/>$y = r\sin\alpha$ | $\lvert \det J_g(r, \alpha) \rvert = \mathbf{r}$<br/>($dx\,dy = r\,dr\,d\alpha$) |
+> | **Walcowe (3D)**<br/>$r > 0, \; \alpha \in (0, 2\pi), \; z \in \mathbb{R}$ | $x = r\cos\alpha, \;\; y = r\sin\alpha$<br/>$z = z$ | $\lvert \det J_g(r, \alpha, z) \rvert = \mathbf{r}$<br/>($dx\,dy\,dz = r\,dr\,d\alpha\,dz$) |
+> | **Sferyczne (3D – wykład 3)**<br/>$r > 0, \; \alpha \in (0, 2\pi), \; \theta \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ | $x = r\cos\alpha\cos\theta$<br/>$y = r\sin\alpha\cos\theta, \;\; z = r\sin\theta$ | $\lvert \det J_g(r, \alpha, \theta) \rvert = \mathbf{r^2\cos\theta}$<br/>*(dla $\theta \in (-\frac{\pi}{2}, \frac{\pi}{2})$ jest $> 0$)* |
+> | **Sferyczne (uwaga z wykładu)**<br/>$r > 0, \; \alpha \in (0, 2\pi), \; \theta \in (0, \pi)$ | $x = r\sin\theta\cos\alpha, \;\; y = r\sin\theta\sin\alpha$<br/>$z = r\cos\theta$ | $\lvert \det J_g(r, \alpha, \theta) \rvert = \mathbf{r^2\sin\theta}$<br/>*(dla $\theta \in (0, \pi)$ jest $> 0$)* |
 
-| Układ współrzędnych | Wzory zamiany na $U$ | Jakobian $\lvert \det J_g \rvert$ |
-| :--- | :--- | :--- |
-| **Biegunowe (2D)**<br/>$r > 0, \; \alpha \in (0, 2\pi)$<br/>*(lub $\alpha \in (-\pi, \pi)$)* | $x = r\cos\alpha$<br/>$y = r\sin\alpha$ | $\lvert \det J_g(r, \alpha) \rvert = \mathbf{r}$<br/>($dx\,dy = r\,dr\,d\alpha$) |
-| **Walcowe (3D)**<br/>$r > 0, \; \alpha \in (0, 2\pi), \; z \in \mathbb{R}$ | $x = r\cos\alpha, \;\; y = r\sin\alpha$<br/>$z = z$ | $\lvert \det J_g(r, \alpha, z) \rvert = \mathbf{r}$<br/>($dx\,dy\,dz = r\,dr\,d\alpha\,dz$) |
-| **Sferyczne (3D – wykład 3)**<br/>$r > 0, \; \alpha \in (0, 2\pi), \; \theta \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ | $x = r\cos\alpha\cos\theta$<br/>$y = r\sin\alpha\cos\theta, \;\; z = r\sin\theta$ | $\lvert \det J_g(r, \alpha, \theta) \rvert = \mathbf{r^2\cos\theta}$<br/>*(dla $\theta \in (-\frac{\pi}{2}, \frac{\pi}{2})$ jest $> 0$)* |
-| **Sferyczne (uwaga z wykładu)**<br/>$r > 0, \; \alpha \in (0, 2\pi), \; \theta \in (0, \pi)$ | $x = r\sin\theta\cos\alpha, \;\; y = r\sin\theta\sin\alpha$<br/>$z = r\cos\theta$ | $\lvert \det J_g(r, \alpha, \theta) \rvert = \mathbf{r^2\sin\theta}$<br/>*(dla $\theta \in (0, \pi)$ jest $> 0$)* |
-
-> [!warning] Pułapki kolokwialne
+> [!warning]- Pułapki kolokwialne
 > - **Spójność z wybraną konwencją sferyczną:** nie mieszaj wzorów z obu wariantów współrzędnych sferycznych (w wariancie z $\theta \in (-\frac{\pi}{2}, \frac{\pi}{2})$ mamy $z = r\sin\theta$ i jakobian $r^2\cos\theta$; w wariancie z $\theta \in (0, \pi)$ mamy $z = r\cos\theta$ i jakobian $r^2\sin\theta$).
 > - **Brzegi zbioru $U$:** na brzegach prostokąta/prostopadłościanu parametryzacji (np. $r = 0$, $\alpha = 0$ lub $\theta = \pm\frac{\pi}{2}$) odwzorowanie nie jest różnowartościowe lub jakobian się zeruje — dlatego twierdzenie stosujemy na **otwartym** zbiorze $U$, a zbiory brzegowe miary zero pomijamy w całce.
 

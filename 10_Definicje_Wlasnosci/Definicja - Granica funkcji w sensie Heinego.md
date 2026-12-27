@@ -22,7 +22,7 @@ powiązane:
 > - **Dowodzenie braku granicy (główne narzędzie):** wskaż dwa ciągi $(P_n), (Q_n) \subseteq D \setminus \{P_0\}$ zbieżne do $P_0$, dla których $\lim_{n \to \infty} f(P_n) \neq \lim_{n \to \infty} f(Q_n)$ (lub jeden ciąg, dla którego granica nie istnieje).
 > - **Granica w nieskończoności:** dla $\lim_{(x, y) \to (+\infty, +\infty)} f(x, y)$ dobierasz ciągi $P_n = (x_n, y_n)$ takie, że $x_n \to +\infty$ oraz $y_n \to +\infty$.
 
-> [!tip]- Intuicja
+> [!tip]- Po ludzku (intuicja)
 > Nieważne, jaką ścieżką (ciągiem kroków) zbliżasz się do punktu $P_0$ — wartości funkcji muszą dążyć zawsze do tej samej liczby $L$. Jeśli dwie różne drogi prowadzą na inne wysokości wykresu, granica nie istnieje.
 
 > [!example]- Lista 1, zad. 9b i 9f – Obalanie granicy z definicji Heinego

@@ -54,7 +54,7 @@ powiązane:
 > - Definicja Cauchy'ego jest **w pełni równoważna** [[Definicja - Granica funkcji w sensie Heinego|definicji Heinego]].
 > - Jest formalną podstawą twierdzenia o trzech funkcjach oraz bezpośrednich dowodów z nierówności typu $|f(P) - L| \leqslant C \cdot \|P - P_0\|^\alpha$ (wtedy dobieramy $\delta = (\varepsilon / C)^{1/\alpha}$).
 
-> [!tip]- Intuicja
+> [!tip]- Po ludzku (intuicja)
 > Przeciwnik narzuca dowolnie wąski margines błędu $\varepsilon > 0$ wokół liczby $L$, a Ty musisz dobrać tak mały promień $\delta > 0$ wokół $P_0$, aby dla każdego punktu z nakłutej kuli $B(P_0, \delta) \setminus \{P_0\}$ wartość funkcji zmieściła się w przedziale $(L - \varepsilon, L + \varepsilon)$.
 
 > [!example]- Lista 1, zad. 9c – Granica w $(0, 0)$ z oszacowaniem $\varepsilon$-$\delta$
