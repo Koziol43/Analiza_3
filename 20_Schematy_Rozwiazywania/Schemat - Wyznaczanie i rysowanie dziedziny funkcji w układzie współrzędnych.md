@@ -42,7 +42,6 @@ flowchart TD
   <text x="158" y="84" fill="currentColor" font-size="11">x</text>
   <text x="96" y="25" fill="currentColor" font-size="11">y</text>
   <text x="20" y="154" fill="#ef4444" font-size="11">0 &lt; x² + y² &lt; 1 (zad. 2b)</text>
-
   <line x1="200" y1="90" x2="345" y2="90" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-dz)"/>
   <line x1="272" y1="162" x2="272" y2="18" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-dz)"/>
   <polygon points="272,90 328,90 328,34" fill="#4ea8de" fill-opacity="0.22"/>

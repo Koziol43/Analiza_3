@@ -47,7 +47,6 @@ powiązane:
   <text x="76" y="27" fill="#4ea8de" font-size="11">y = ψ(x)</text>
   <text x="76" y="136" fill="#4ea8de" font-size="11">y = φ(x)</text>
   <text x="52" y="172" fill="#f97316" font-size="10">Normalny wzgl. OX</text>
-
   <line x1="195" y1="145" x2="348" y2="145" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-nm)"/>
   <line x1="212" y1="160" x2="212" y2="16" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-nm)"/>
   <path d="M 244 42 Q 222 85 248 122 L 318 122 Q 344 85 312 42 Z" fill="#22c55e" fill-opacity="0.2" stroke="#22c55e" stroke-width="2"/>

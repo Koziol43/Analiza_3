@@ -46,7 +46,6 @@ flowchart TD
   <text x="126" y="92" fill="#4ea8de" font-size="10">c&gt;0</text>
   <text x="94" y="54" fill="#f97316" font-size="10">c&lt;0</text>
   <text x="24" y="168" fill="currentColor" font-size="11">Poziomice x² − y² = c (2D)</text>
-
   <line x1="275" y1="155" x2="275" y2="18" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-pz)"/>
   <line x1="275" y1="95" x2="345" y2="95" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-pz)"/>
   <line x1="275" y1="95" x2="215" y2="132" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-pz)"/>

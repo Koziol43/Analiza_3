@@ -44,7 +44,6 @@ powiązane:
   <text x="38" y="150" fill="currentColor" font-size="11">(u, v) ∈ ℝ²</text>
   <path d="M 110 92 Q 142 72 174 92" fill="none" stroke="currentColor" stroke-width="1.6" marker-end="url(#arr-pl-c)"/>
   <text x="135" y="76" fill="currentColor" font-size="12" font-weight="bold">Φ</text>
-
   <path d="M 185 118 Q 245 72 330 98 Q 315 148 255 154 Q 195 156 185 118 Z" fill="#4ea8de" fill-opacity="0.22" stroke="#4ea8de" stroke-width="2.2"/>
   <circle cx="255" cy="112" r="4" fill="currentColor"/>
   <line x1="255" y1="112" x2="305" y2="105" stroke="#22c55e" stroke-width="2.2" marker-end="url(#arr-pl-g)"/>

@@ -49,7 +49,6 @@ powiązane:
   <text x="74" y="148" fill="#f97316" font-size="11">α</text>
   <text x="130" y="54" fill="#ef4444" font-size="11" font-weight="bold">P</text>
   <text x="36" y="172" fill="currentColor" font-size="10" font-weight="bold">Walcowe (r, α, z)</text>
-
   <line x1="252" y1="125" x2="252" y2="18" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-crd)"/>
   <line x1="252" y1="125" x2="338" y2="125" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-crd)"/>
   <line x1="252" y1="125" x2="206" y2="156" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-crd)"/>

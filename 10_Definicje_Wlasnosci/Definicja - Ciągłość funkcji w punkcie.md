@@ -40,10 +40,8 @@ powiązane:
   <text x="64" y="108" fill="#22c55e" font-size="11">P₀ ∈ D</text>
   <text x="123" y="74" fill="#4ea8de" font-size="11">P</text>
   <text x="54" y="44" fill="#4ea8de" font-size="11">B(P₀, δ)</text>
-
   <path d="M 178 82 Q 210 62 242 82" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#arr-ct)"/>
   <text x="206" y="65" fill="currentColor" font-size="12" font-style="italic">f</text>
-
   <line x1="275" y1="160" x2="275" y2="20" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-ct)"/>
   <line x1="275" y1="52" x2="275" y2="132" stroke="#22c55e" stroke-width="4" opacity="0.5"/>
   <line x1="267" y1="52" x2="283" y2="52" stroke="#22c55e" stroke-width="1.8"/>

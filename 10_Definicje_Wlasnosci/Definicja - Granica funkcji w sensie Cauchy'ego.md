@@ -35,10 +35,8 @@ powiązane:
   <text x="64" y="108" fill="#ef4444" font-size="11">P₀ ∉ kuli</text>
   <text x="121" y="72" fill="#22c55e" font-size="11">P</text>
   <text x="45" y="44" fill="#4ea8de" font-size="11">B(P₀, δ) \ {P₀}</text>
-
   <path d="M 178 82 Q 210 62 242 82" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#arr-c)"/>
   <text x="206" y="65" fill="currentColor" font-size="12" font-style="italic">f</text>
-
   <line x1="285" y1="160" x2="285" y2="20" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-c)"/>
   <line x1="285" y1="52" x2="285" y2="132" stroke="#22c55e" stroke-width="4" opacity="0.5"/>
   <line x1="277" y1="52" x2="293" y2="52" stroke="#22c55e" stroke-width="1.8"/>

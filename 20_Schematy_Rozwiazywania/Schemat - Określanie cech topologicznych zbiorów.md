@@ -47,7 +47,6 @@ flowchart TD
   <text x="69" y="88" fill="currentColor" font-size="10">d₃</text>
   <text x="131" y="96" fill="currentColor" font-size="10">d₄</text>
   <text x="90" y="168" fill="#4ea8de" font-size="11">B((x₀,y₀), r) ⊂ D</text>
-
   <polygon points="245,145 325,145 365,65 285,65" fill="#4ea8de" fill-opacity="0.14" stroke="#4ea8de" stroke-width="2"/>
   <circle cx="245" cy="145" r="28" fill="#ef4444" fill-opacity="0.14" stroke="#ef4444" stroke-width="1.8" stroke-dasharray="4,3"/>
   <circle cx="245" cy="145" r="3.5" fill="#ef4444"/>

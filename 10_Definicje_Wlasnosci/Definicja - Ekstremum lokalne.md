@@ -35,13 +35,11 @@ powiązane:
   <circle cx="62" cy="84" r="4" fill="#22c55e"/>
   <text x="26" y="122" fill="#22c55e" font-size="11" font-weight="bold">Minimum (miska)</text>
   <text x="22" y="138" fill="currentColor" font-size="10">M₁ &gt; 0, M₂ &gt; 0</text>
-
   <path d="M 136 96 Q 180 12 224 96" fill="none" stroke="#4ea8de" stroke-width="2.4"/>
   <ellipse cx="180" cy="96" rx="44" ry="12" fill="#4ea8de" fill-opacity="0.16" stroke="#4ea8de" stroke-width="1.6"/>
   <circle cx="180" cy="54" r="4" fill="#4ea8de"/>
   <text x="136" y="122" fill="#4ea8de" font-size="11" font-weight="bold">Maksimum (kopuła)</text>
   <text x="142" y="138" fill="currentColor" font-size="10">M₁ &lt; 0, M₂ &gt; 0</text>
-
   <path d="M 254 44 Q 298 106 342 44" fill="none" stroke="#ef4444" stroke-width="2.3"/>
   <path d="M 264 98 Q 298 42 332 98" fill="none" stroke="#f97316" stroke-width="2.3" stroke-dasharray="4,2"/>
   <circle cx="298" cy="73" r="4" fill="#ef4444"/>

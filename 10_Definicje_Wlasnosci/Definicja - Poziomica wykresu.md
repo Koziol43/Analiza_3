@@ -36,10 +36,8 @@ powiązane:
   <text x="23" y="177" fill="currentColor" font-size="11">x</text>
   <text x="135" y="55" fill="#4ea8de" font-size="11">z = c₂</text>
   <text x="120" y="108" fill="#f97316" font-size="11">z = c₁</text>
-
   <line x1="168" y1="95" x2="205" y2="95" stroke="currentColor" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#arr-p)"/>
   <text x="172" y="86" fill="currentColor" font-size="10">rzut</text>
-
   <line x1="215" y1="95" x2="345" y2="95" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-p)"/>
   <line x1="280" y1="165" x2="280" y2="25" stroke="currentColor" stroke-width="1.3" marker-end="url(#arr-p)"/>
   <circle cx="280" cy="95" r="46" fill="none" stroke="#4ea8de" stroke-width="2"/>

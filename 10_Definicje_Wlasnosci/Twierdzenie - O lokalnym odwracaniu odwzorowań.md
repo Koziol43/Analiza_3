@@ -40,12 +40,10 @@ powiązane:
   <circle cx="75" cy="82" r="4" fill="#4ea8de"/>
   <text x="42" y="32" fill="#4ea8de" font-size="12" font-weight="bold">U₀ ⊆ U</text>
   <text x="66" y="100" fill="#4ea8de" font-size="12">x₀</text>
-
   <path d="M 134 62 Q 175 36 216 62" fill="none" stroke="#4ea8de" stroke-width="2.2" marker-end="url(#arr-inv-b)"/>
   <path d="M 216 102 Q 175 128 134 102" fill="none" stroke="#22c55e" stroke-width="2.2" marker-end="url(#arr-inv-g)"/>
   <text x="152" y="42" fill="#4ea8de" font-size="11" font-weight="bold">f (det J_f ≠ 0)</text>
   <text x="148" y="134" fill="#22c55e" font-size="11" font-weight="bold">g = f⁻¹ ∈ C¹</text>
-
   <ellipse cx="275" cy="82" rx="54" ry="44" fill="#22c55e" fill-opacity="0.16" stroke="#22c55e" stroke-width="2" stroke-dasharray="4,3"/>
   <circle cx="275" cy="82" r="4" fill="#22c55e"/>
   <text x="236" y="32" fill="#22c55e" font-size="12" font-weight="bold">V₀ = f(U₀)</text>
