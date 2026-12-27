@@ -34,11 +34,6 @@ powiązane:
 | **Funkcja skalarna wzdłuż krzywej**<br/>$h(t) = g\big(r(t)\big)$, $r: I \to \mathbb{R}^M$ | $h'(t_0) = \left\langle \nabla g\big(r(t_0)\big), \, r'(t_0) \right\rangle$ | Pochodna wzdłuż ścieżki,<br/>dowód $\nabla g \perp$ poziomica |
 | **Krzywa po odwzorowaniu**<br/>$\gamma(t) = f\big(r(t)\big)$ | $\gamma'(t_0) = J_f\big(r(t_0)\big) \cdot r'(t_0)$ | Obraz wektora stycznego<br/>przy przekształceniu |
 
-> [!warning] Pułapki kolokwialne
-> - **Kolejność mnożenia macierzy:** zawsze $J_g$ po lewej, $J_f$ po prawej ($J_g \cdot J_f$) — mnożenie macierzy nie jest przemienne (a w przeciwną stronę wymiary często nawet nie pasują).
-> - **Punkt podstawienia w zewnętrznej pochodnej:** macierz $J_g$ obliczamy w punkcie **$y_0 = f(x_0)$**, a nie w punkcie $x_0$.
-> - **Różniczkowalność zamiast samych pochodnych cząstkowych:** reguła łańcucha wymaga, aby obie funkcje były **różniczkowalne** (w praktyce klasy $C^1$), samo istnienie pochodnych cząstkowych nie wystarcza.
-
 > [!tip]- Po ludzku (intuicja)
 > Jeśli jedna funkcja zależy od drugiej (np. temperatura w przestrzeni mierzona wzdłuż lecącego drona $f(r(t))$), to tempo zmiany całości jest sumą wpływów płynących wszystkimi pośrednimi zmiennymi. W zapisie macierzowym działa to identycznie jak w Analizie 1: zamiast mnożyć liczby $g'(y)\cdot f'(x)$, mnożysz macierze Jacobiego $J_g(f(x)) \cdot J_f(x)$.
 

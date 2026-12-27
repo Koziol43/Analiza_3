@@ -36,10 +36,6 @@ powiązane:
 > - **Twierdzenie Bolzano-Weierstrassa w $\mathbb{R}^N$:** z każdego ciągu ograniczonego w $\mathbb{R}^N$ można wybrać podciąg zbieżny.
 > - **Warunek Cauchy'ego:** ciąg w $\mathbb{R}^N$ jest zbieżny $\iff$ spełnia warunek Cauchy'ego ($\forall \varepsilon > 0 \; \exists n_0 \; \forall m, n \geqslant n_0 : \|x^{(n)} - x^{(m)}\| < \varepsilon$).
 
-> [!warning] Pułapki egzaminacyjne
-> - **Brak pojęcia „granicy równej $+\infty$” w $\mathbb{R}^N$:** jeżeli chociaż jedna współrzędna dąży do $\pm\infty$ lub nie ma granicy, cały ciąg w $\mathbb{R}^N$ jest po prostu **rozbieżny**.
-> - **Zbieżność normy nie wystarcza:** z faktu $\|x^{(n)}\| \to \|g\|$ nie wynika $x^{(n)} \to g$ (np. $x^{(n)} = ((-1)^n, 0)$ ma stałą normę $1$, lecz jest rozbieżny). Warunek zbieżności dotyczy normy **różnicy** $\|x^{(n)} - g\| \to 0$.
-
 > [!tip]- Po ludzku (intuicja)
 > Ciąg punktów $P_n$ w przestrzeni zbiega do celu $g$ wtedy, gdy jego odległość od $g$ maleje do zera — czyli w każdej, nawet mikroskopijnej kulce wokół $g$ lądują w końcu wszystkie kolejne wyrazy. Charakteryzacja po współrzędnych mówi, że trafisz w cel $g$ wtedy i tylko wtedy, gdy osobno trafisz w jego szerokość, wysokość i głębokość (wszystkie współrzędne naraz).
 

@@ -42,11 +42,6 @@ powiązane:
 > - **Interpretacja fizyczna:** jeśli $F(x, y, z)$ oznacza pole prędkości cieczy (lub strumień gęstości masy $\rho \vec{v}$), to całka powierzchniowa zorientowana mierzy **strumień objętościowy (lub masowy)** przepływający przez powierzchnię $\Sigma$ w jednostce czasu w stronę wskazywaną przez wektor normalny $\vec{n}$.
 > - **Skrócenie normy $\|\Phi_u \times \Phi_v\|$:** ponieważ $\vec{n} = \pm \dfrac{\Phi_u \times \Phi_v}{\|\Phi_u \times \Phi_v\|}$ oraz $dS = \|\Phi_u \times \Phi_v\| \, du \, dv$, długość wektora normalnego skraca się w liczniku i mianowniku — dlatego w całce zorientowanej **nie ma pierwiastka** $\sqrt{1 + g_x^2 + g_y^2}$!
 
-> [!warning] Pułapki egzaminacyjne
-> - **Sprawdzenie kierunku wektora $\Phi_u \times \Phi_v$:** ZAWSZE sprawdź zwrot wektora $\Phi_u \times \Phi_v$ w jednym prostym punkcie testowym płata (np. wierzchołek, biegun, punkt na osi $OX$), zanim napiszesz znak $+$ lub $-$ przed całką!
-> - **Powierzchnie wieloczęściowe (np. walec z podstawami):** przy liczeniu bezpośrednio (bez Gaussa-Ostrogradskiego) osobno orientuj każdy płat (górna podstawa $\vec{n} = (0, 0, 1)$, dolna podstawa $\vec{n} = (0, 0, -1)$, powierzchnia boczna $\vec{n} = (\cos\alpha, \sin\alpha, 0)$).
-> - **Rzut powierzchni na $OXY$ przy równoległości do $OZ$:** jeżeli płat jest pionowy (np. bok walca), $n_z = 0$ — wtedy składowa $R \, dx \wedge dy$ daje $0$, a całkę liczy się przez parametryzację płata (lub rzuty na $OYZ$ i $OXZ$).
-
 > [!tip]- Po ludzku (intuicja)
 > Wyobraź sobie siatkę (powierzchnię $\Sigma$) zanurzoną w płynącej cieczy o polu prędkości $F$: całka zorientowana zlicza **netto ilość cieczy przepływającej przez siatkę** w wybraną stronę (wskazywaną przez wektor normalny $\vec{n}$). Przepływ styczny do siatki nic nie wnosi ($\langle F, \vec{n} \rangle = 0$), a przepływ w odwrotną stronę odejmuje się ze znakiem minus.
 

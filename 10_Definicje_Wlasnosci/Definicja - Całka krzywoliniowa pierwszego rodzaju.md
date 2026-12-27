@@ -61,11 +61,6 @@ powiązane:
 >   $$|L| = \int_L 1 \, ds = \int_a^b \|\gamma'(t)\| \, dt$$
 > - **Interpretacja fizyczna:** jeśli $f(x, y, z) \geqslant 0$ oznacza gęstość liniową masy cienkiego drutu w kształcie krzywej $L$, to $M = \int_L f \, ds$ jest jego **masą całkowitą**, a dla funkcji $f(x, y) \geqslant 0$ na krzywej płaskiej całka $\int_L f \, ds$ jest **polem powierzchni walcowej** („kurtyny”) rozpiętej nad krzywą $L$ do wysokości $z = f(x, y)$.
 
-> [!warning] Pułapki egzaminacyjne
-> - **Zawsze pilnuj $a \leqslant b$ w granicach całki:** w całce I rodzaju element długości $ds = \|\gamma'(t)\| \, dt$ jest nieujemny, więc zawsze całkujesz od **mniejszej** do **większej** granicy parametru $t$ (odwrócenie granic zmieniłoby znak wyniku!).
-> - **Nie zgub czynnika $\|\gamma'(t)\|$:** w przeciwieństwie do całki II rodzaju (gdzie wchodzi sam wektor $\gamma'(t)$ przez iloczyn skalarny), tutaj mnożymy funkcję przez **długość wektora stycznego** $\|\gamma'(t)\|$.
-> - **Parametryzacja wielokrotna:** upewnij się, że krzywa jest przebiegana dokładnie **raz** (np. okrąg dla $t \in [0, 2\pi]$, nie $[0, 4\pi]$).
-
 > [!tip]- Po ludzku (intuicja)
 > Wyobraź sobie wygięty drut o kształcie krzywej $L$, którego gęstość w każdym punkcie wynosi $f(x, y, z)$ — całka krzywoliniowa I rodzaju tnie drut na kawałeczki długości $ds$, mnoży każdy kawałek przez gęstość i wszystko sumuje, dając całkowitą masę drutu (a dla $f \equiv 1$ jego długość). Ponieważ masa i długość drutu nie zależą od tego, z którego końca zaczniesz go mierzyć, kierunek przebiegania krzywej nie ma tu żadnego znaczenia.
 

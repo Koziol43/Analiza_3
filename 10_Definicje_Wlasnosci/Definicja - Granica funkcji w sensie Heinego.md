@@ -22,10 +22,6 @@ powiązane:
 > - **Dowodzenie braku granicy (główne narzędzie):** wskaż dwa ciągi $(P_n), (Q_n) \subseteq D \setminus \{P_0\}$ zbieżne do $P_0$, dla których $\lim_{n \to \infty} f(P_n) \neq \lim_{n \to \infty} f(Q_n)$ (lub jeden ciąg, dla którego granica nie istnieje).
 > - **Granica w nieskończoności:** dla $\lim_{(x, y) \to (+\infty, +\infty)} f(x, y)$ dobierasz ciągi $P_n = (x_n, y_n)$ takie, że $x_n \to +\infty$ oraz $y_n \to +\infty$.
 
-> [!warning] Pułapki kolokwialne
-> - **Każdy wyraz ciągu musi być różny od $P_0$** ($P_n \neq P_0$) — nigdy nie bierz ciągu stałego $P_n = (0, 0)$ przy badaniu granicy w $(0, 0)$.
-> - **Ciągi nie wystarczą do dowodu na TAK:** nawet jeśli dla wszystkich prostych $y = mx$ wychodzi ta sama granica, granica funkcji może nie istnieć (np. dla $\frac{x^2 y}{x^4 + y^2}$ w $(0,0)$ wzdłuż prostych $y = mx$ wychodzi $0$, a wzdłuż paraboli $y = x^2$ wychodzi $\frac{1}{2}$).
-
 > [!tip]- Intuicja
 > Nieważne, jaką ścieżką (ciągiem kroków) zbliżasz się do punktu $P_0$ — wartości funkcji muszą dążyć zawsze do tej samej liczby $L$. Jeśli dwie różne drogi prowadzą na inne wysokości wykresu, granica nie istnieje.
 

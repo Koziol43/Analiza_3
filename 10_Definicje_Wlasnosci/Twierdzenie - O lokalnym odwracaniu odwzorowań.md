@@ -55,10 +55,6 @@ powiązane:
 >   $$A^{-1} = \frac{1}{ad - bc} \begin{bmatrix} d & -b \\ -c & a \end{bmatrix}$$
 > - **Zastosowanie do całek:** odwzorowanie $g \in C^1(U)$ różnowartościowe z warunkiem $\det J_g(x) \neq 0$ jest lokalnym dyfeomorfizmem na każdym podzbiorze otwartym — to dokładnie założenie [[Twierdzenie - O zamianie zmiennych w całce wielokrotnej|twierdzenia o zamianie zmiennych]].
 
-> [!warning] Pułapki kolokwialne
-> - **Lokalność $\neq$ globalna różnowartościowość:** nawet jeśli $\det J_f(x) \neq 0$ w **każdym** punkcie dziedziny, odwzorowanie nie musi być globalnie różnowartościowe! Klasyczny kontrprzykład: $f(x, y) = (e^x \cos y, e^x \sin y)$ spełnia $\det J_f(x, y) = e^{2x} \neq 0$ wszędzie, ale $f(x, y + 2\pi) = f(x, y)$.
-> - **Punkt obliczania macierzy odwrotnej:** aby znaleźć $J_g(y_0)$, najpierw ustal punkt $x_0$ taki, że $f(x_0) = y_0$, policz $J_f(x_0)$, i dopiero tę macierz odwróć.
-
 > [!tip]- Po ludzku (intuicja)
 > W Analizie 1 funkcja gładka o niezerowej pochodnej $f'(x_0) \neq 0$ jest lokalnie monotoniczna, więc da się ją odwrócić. W wielu wymiarach tę samą rolę pełni niezerowy jakobian $\det J_f(x_0) \neq 0$: gwarantuje, że transformacja nie „spłaszcza” przestrzeni w pobliżu $x_0$, więc lokalnie można ją jednoznacznie cofnąć (odwrócić), a pochodną odwrotności jest po prostu macierz odwrotna $[J_f(x_0)]^{-1}$.
 

@@ -30,10 +30,6 @@ powiązane:
 > 2. **Ograniczoność:** sprawdź, czy istnieje $M > 0$ takie, że $\|x\| \leqslant M$ dla wszystkich $x \in D$ (lub wskaż ciąg o normie dążącej do $+\infty$).
 > 3. **Zwartość (Tw. Heinego-Borela w $\mathbb{R}^N$):** zbiór $D$ jest zwarty $\iff$ jest jednocześnie **domknięty i ograniczony**.
 
-> [!warning] Najczęstsze pułapki
-> - **Podpunkt d):** nierówność $2x \leqslant x^2 + y^2 \leqslant 4x$ uzupełnij do kwadratów: $(x - 1)^2 + y^2 \geqslant 1$ oraz $(x - 2)^2 + y^2 \leqslant 4$ (księżyc między dwoma kołami stycznymi w $(0, 0)$ — ograniczony i domknięty, więc zwarty!).
-> - **Podpunkt h):** mieszanka nierówności ostrej ($x^2 + y^2 < 4$) i nieostrej ($z \geqslant -3$) sprawia, że zbiór nie jest **ani otwarty, ani domknięty**!
-
 > [!example]- Rozwiązania szczegółowe dla wybranych podpunktów (b, c, f, h)
 > - **b)** $D = f^{-1}([1, 4])$ dla ciągłej funkcji $f(x, y) = x^2 + y^2$, więc $D$ jest **domknięty**. Ponieważ $\|P\| \leqslant 2$ dla $P \in D$, jest ograniczony $\implies$ **zwarty**. Nie jest otwarty: punkt $(1, 0) \in D$, ale żadna kula $B((1, 0), r)$ nie zawiera się w $D$.
 > - **c)** Przekrój zbiorów domkniętych $\{\lvert x \rvert \leqslant 1\}$ i $\{\lvert y \rvert \geqslant 2\}$ jest **domknięty**, lecz ciąg $(0, n) \in D$ ($n \geqslant 2$) ma normę $n \to +\infty$, więc $D$ jest nieograniczony $\implies$ **niezwarty** (i nieotwarty).

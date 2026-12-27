@@ -41,10 +41,6 @@ flowchart TD
 | **Ograniczona / potęga $n$** | Ograniczenie licznika | $\lvert \dfrac{\cos(n+1)}{n^2} \rvert \leqslant \dfrac{1}{n^2} \to 0$ |
 | **Logarytm o zmiennej<br/>podstawie lub wykładnicza** | Zamiana podstawy /<br/>hierarchia wzrostu | $\log_{n+1} 2 = \dfrac{\ln 2}{\ln(n+1)} \to 0$<br/>$\dfrac{a^n}{n^k} \to +\infty$ dla $a > 1$ |
 
-> [!warning] Pułapki kolokwialne
-> - Jeśli choć jedna współrzędna dąży do $+\infty$ lub $-\infty$ (jak w zad. 7c i 7d), cały ciąg w $\mathbb{R}^N$ jest **rozbieżny** — nie pisz, że granicą w $\mathbb{R}^2$ jest np. $(+\infty, +\infty)$.
-> - Przy ciągach typu $\sqrt[n]{7n^2 + 3n + 1}$ nie trzeba liczyć granicy z definicji — wystarczy oszacować od dołu przez $1$, a od góry przez $\sqrt[n]{11n^2} = \sqrt[n]{11}\cdot(\sqrt[n]{n})^2 \to 1$.
-
 > [!example]- Lista 1, zad. 7 – Rozwiązania wzorcowe (7b, 7d, 7e, 7f)
 > - **7b)** $(x_n, y_n) = \left(\sqrt[n]{7n^2 + 3n + 1}, \; \dfrac{\cos(n+1)}{n^2}\right)$:
 >   - $1 \leqslant \sqrt[n]{7n^2 + 3n + 1} \leqslant \sqrt[n]{7n^2 + 3n^2 + n^2} = \sqrt[n]{11}\cdot(\sqrt[n]{n})^2 \to 1 \cdot 1^2 = 1$,

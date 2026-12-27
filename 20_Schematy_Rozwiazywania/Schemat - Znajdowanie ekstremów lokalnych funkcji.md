@@ -41,11 +41,6 @@ flowchart TD
 > 4. **Kryterium Sylvestera:** dla każdego punktu stacjonarnego osobno oblicz minory wiodące $M_1, M_2$ (w 3D także $M_3 = \det H_f$) i oceń określoność macierzy.
 > 5. **Odpowiedź końcowa:** podaj współrzędne punktów, typ ekstremum oraz obliczoną **wartość** funkcji w każdym ekstremum.
 
-> [!warning] Pułapki kolokwialne
-> - **Dzielenie równania przez zmienną:** z równania $x^4 - x = 0$ zapisz $x(x^3 - 1) = 0$ (dwa rozwiązania: $x = 0$ oraz $x = 1$), zamiast dzielić przez $x$ i gubić punkt $(0, 0)$.
-> - **Funkcje z czynnikiem wykładniczym $e^{-(x^2+y^2)}$ (zad. 8d):** ponieważ $e^{-(x^2+y^2)} > 0$ dla wszystkich $(x, y) \in \mathbb{R}^2$, przy przyrównywaniu gradientu do zera możesz od razu wyłączyć $e^{-(x^2+y^2)}$ przed nawias i podzielić przez niego równania.
-> - **Błędna kolejność znaków w 3D (zad. 8g):** dla maksimum lokalnego w $\mathbb{R}^3$ musi zachodzić $M_1 < 0, \; M_2 > 0, \; M_3 < 0$. Jeśli wyjdzie $M_1 < 0, \; M_2 < 0, \; M_3 > 0$, macierz jest **nieokreślona** i ekstremum nie ma!
-
 > [!example]- Lista 2, zad. 8c i 8g – Rozwiązania wzorcowe (2D oraz 3D)
 > - **Zad. 8c) $f(x, y) = 3xy - x^3 - y^3$ ($U = \mathbb{R}^2$):**
 >   1. **Punkty stacjonarne:**

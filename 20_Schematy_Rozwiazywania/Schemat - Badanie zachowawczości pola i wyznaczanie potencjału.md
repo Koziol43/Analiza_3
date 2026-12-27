@@ -42,12 +42,6 @@ flowchart TD
 >    $$\frac{\partial \varphi}{\partial z} = R(x, y, z) \implies \text{wyznacz } C_2'(z) \implies C_2(z) = \int C_2'(z) \, dz + C$$
 > 4. **Kontrola:** sprawdź jawnie, czy $\nabla \varphi = (P, Q, R)$ (stałą $C \in \mathbb{R}$ można przyjąć równą $0$ przy liczeniu $\varphi(B) - \varphi(A)$).
 
-> [!warning] Pułapki w wyznaczaniu potencjału
-> - **Stała całkowania zależy od pozostałych zmiennych:** po całkowaniu po $x$ nie dopisuj liczby $C$, lecz funkcję $C_1(y, z)$ (w 2D: $C_1(y)$)!
-> - **Zniknięcie zmiennej $x$ w kroku 2 (i $x, y$ w kroku 3):** po przyrównaniu $\frac{\partial \varphi}{\partial y} = Q$ wszystkie wyrazy z $x$ **muszą się zredukować**! Jeśli $x$ nie znika, oznacza to błąd w rachunkach albo brak zachowawczości pola.
-> - **Alternatywa bez szukania potencjału (całkowanie po łamanej osiowej):** na obszarze gwiaździstym względem $(x_0, y_0, z_0)$ można scałkować pole od $(x_0, y_0, z_0)$ do $(x, y, z)$ po trzech odcinkach równoległych do osi:
->   $$\varphi(x, y, z) = \int_{x_0}^{x} P(t, y_0, z_0) \, dt + \int_{y_0}^{y} Q(x, t, z_0) \, dt + \int_{z_0}^{z} R(x, y, t) \, dt$$
-
 > [!tip]- Szybki test jednospójności dziedziny $U$
 >
 > | Dziedzina $U$ | Czy jest jednospójna? | Przykład |

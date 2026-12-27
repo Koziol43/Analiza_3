@@ -41,10 +41,6 @@ powiązane:
 | $N = 1$ (krzywa w $\mathbb{R}^M$) | $M \times 1$ *(kolumna)* | Wektor styczny (prędkości) $r'(t_0)$ |
 | $M = N$ (odwzorowanie kwadratowe) | $N \times N$ *(kwadratowa)* | Istnieje **jakobian** $\det J_f(x_0)$ |
 
-> [!warning] Pułapki kolokwialne
-> - **Kolejność wymiarów $M \times N$:** **wiersze** odpowiadają funkcjom składowym ($f_1, \dots, f_M$), a **kolumny** zmiennym ($x_1, \dots, x_N$). Transpozycja macierzy psuje mnożenie macierzy w regule łańcucha.
-> - **Macierz Jacobiego $\neq$ jakobian:** $J_f(x_0)$ to **macierz** wymiaru $M \times N$, natomiast **jakobian** to liczba $\det J_f(x_0)$, zdefiniowana wyłącznie dla $M = N$.
-
 > [!tip]- Po ludzku (intuicja)
 > Dla funkcji z $\mathbb{R}^N$ w $\mathbb{R}^M$ macierz Jacobiego $J_f(x_0)$ to najlepsze lokalne „przybliżenie liniowe” całego odwzorowania — po powiększeniu okolicy punktu $x_0$ pod mikroskopem nawet krzywoliniowa transformacja wygląda jak mnożenie przez stałą macierz $J_f(x_0)$. Jej wyznacznik (jakobian) mówi, ile razy ta transformacja rozciąga lub ściska małe pola i objętości.
 

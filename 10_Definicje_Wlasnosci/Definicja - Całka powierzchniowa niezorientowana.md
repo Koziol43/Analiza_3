@@ -38,11 +38,6 @@ powiązane:
 > - **Zapis elementu $dS$ przy użyciu współczynników I formy podstawowej ($E, F, G$):**
 >   $$\|\Phi_u \times \Phi_v\| = \sqrt{EG - F^2}, \qquad \text{gdzie } E = \|\Phi_u\|^2, \quad F = \langle \Phi_u, \Phi_v \rangle, \quad G = \|\Phi_v\|^2$$
 
-> [!warning] Pułapki egzaminacyjne
-> - **Dwie różne role $x, y, z$:** przed liczeniem całki podwójnej po $D$ musisz podstawić równanie powierzchni (np. $z = g(x, y)$) **również do funkcji podcałkowej** $f(x, y, z)$!
-> - **Powierzchnie pionowe (np. bok walca $x^2 + y^2 = R^2$):** nie da się zapisać płata walcowego jako wykresu $z = g(x, y)$ nad $OXY$! Wtedy użyj parametryzacji walcowej $\Phi(\alpha, z) = (R\cos\alpha, R\sin\alpha, z)$, dla której $\|\Phi_\alpha \times \Phi_z\| = R$, skąd $dS = R \, d\alpha \, dz$.
-> - **Rzut na inną płaszczyznę układu:** jeśli powierzchnia ma prosty zapis $x = g(y, z)$ lub $y = g(x, z)$, rzutuj ją odpowiednio na $OYZ$ lub $OXZ$ (wzór z pierwiastkiem jest w pełni symetryczny).
-
 > [!tip]- Po ludzku (intuicja)
 > To trójwymiarowy odpowiednik całki krzywoliniowej I rodzaju: zamiast cienkiego drutu mamy cienką zakrzywioną blachę (powłokę $\Sigma$) o zmiennej gęstości powierzchniowej $f(x, y, z)$. Dzielimy powłokę na małe płaskie kawałki o polu $dS$, mnożymy przez gęstość i sumujemy — dostajemy całkowitą masę blachy (a dla $f \equiv 1$ po prostu pole jej powierzchni), niezależnie od tego, z której strony na nią patrzymy.
 

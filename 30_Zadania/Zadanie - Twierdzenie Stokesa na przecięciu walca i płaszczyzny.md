@@ -24,10 +24,6 @@ powiązane:
 > - Parametryzacja elipsy w 3D wymagałaby podstawienia $z = 2 - 2\cos t - 2\sin t$ i żmudnego mnożenia funkcji trygonometrycznych.
 > - Rozpinając na krzywej $L$ płaski fragment płaszczyzny $\Sigma : z = 2 - x - y$ nad kołem $D = \{x^2 + y^2 \leqslant 4\}$, dostajemy **stały** wektor normalny i bardzo prostą całkę podwójną po kole!
 
-> [!warning] Pułapki z orientacją i rotacją
-> - **Zgodność orientacji (reguła prawej dłoni):** obieg $L$ przeciwnie do wskazówek zegara (patrząc z góry, z dodatniej półosi $OZ$) indukuje orientację płata $\Sigma$ **w górę** ($n_z > 0$). Dla wykresu $z = g(x, y)$ wektor $(-g_x, -g_y, 1)$ automatycznie wskazuje w górę ($+1 > 0$)!
-> - **Uważaj na znaki w rotacji:** $R = x - y$, $Q = z + x$, $P = y + z$ — policz każdą z trzech składowych powoli, aby nie pomylić znaku.
-
 > [!tip]- Wskazówka
 > Dla $F = (y + z, \; z + x, \; x - y)$ rotacja jest **wektorem stałym**, więc iloczyn skalarny $\langle \operatorname{rot} F, \vec{N} \rangle$ jest jedną liczbą stałą — całka podwójna redukuje się do pomnożenia tej stałej przez pole koła $\lvert D \rvert = 4\pi$!
 

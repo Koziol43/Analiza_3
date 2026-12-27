@@ -42,10 +42,6 @@ powiązane:
 > $$f(x_0 + h_1, y_0 + h_2) = f(x_0, y_0) + f_x h_1 + f_y h_2 + \frac{1}{2}\!\left(f_{xx} h_1^2 + 2 f_{xy} h_1 h_2 + f_{yy} h_2^2\right) + o(h_1^2 + h_2^2)$$
 > **Zastosowanie do ekstremów:** w punkcie stacjonarnym ($\nabla f(x_0) = \vec{0}$) znak przyrostu $f(x_0 + h) - f(x_0)$ dla małych $h$ jest wyznaczony przez znak formy kwadratowej $\frac{1}{2} h^T H_f(x_0) h$ — stąd bezpośrednio wynika warunek wystarczający istnienia [[Definicja - Ekstremum lokalne|ekstremum lokalnego]] (Kryterium Sylvestera)!
 
-> [!warning] Pułapki egzaminacyjne
-> - **Założenie o odcinku $[x_0, x_0 + h] \subseteq U$:** w wersji z resztą Lagrange'a cały odcinek łączący $x_0$ i $x_0 + h$ musi leżeć w dziedzinie $U$ (np. $U$ wypukły lub kula $B(x_0, r) \subseteq U$).
-> - **Czynnik $\frac{1}{k!}$ vs $\frac{1}{\alpha!}$:** w zapisie z różniczką $d^k f$ stoi $\frac{1}{k!}$ i wewnątrz pojawiają się współczynniki wielomianowe $\frac{k!}{\alpha!}$ (np. $2 f_{xy} h_1 h_2$), natomiast w zapisie wielowskaźnikowym $\sum_{|\alpha| \leqslant n} \frac{1}{\alpha!} D^\alpha f(x_0) h^\alpha$ czynnik $k!$ już się skrócił (więc przed $f_{xy} h_1 h_2$ stoi $\frac{1}{1!\cdot 1!} = 1$, a przed $f_{xx} h_1^2$ stoi $\frac{1}{2!} = \frac{1}{2}$).
-
 > [!tip]- Po ludzku (intuicja)
 > Wzór Taylora pozwala zastąpić skomplikowaną funkcję wielu zmiennych w okolicach punktu $x_0$ znacznie prostszym wielomianem: najpierw stałą (wysokość), potem płaszczyzną styczną (gradient), potem paraboloidą dopasowaną do krzywizny (macierz Hessa) i kolejnymi poprawkami wyższych rzędów. To właśnie z drugiego wyrazu Taylora wynika cały test na ekstrema lokalne.
 

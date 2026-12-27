@@ -56,10 +56,6 @@ powiązane:
 > - **Monotoniczność:** $f(x) \leqslant g(x)$ na $C \implies \int_C f(x)\,dx \leqslant \int_C g(x)\,dx$, w szczególności $\left\lvert \int_C f(x)\,dx \right\rvert \leqslant \int_C \lvert f(x) \rvert\,dx$.
 > - **Kostka zdegenerowana:** jeżeli dla pewnego $i$ zachodzi $a_i = b_i$, to $\lvert C \rvert = 0$ i całka po takiej kostce wynosi $0$.
 
-> [!warning] Pułapki kolokwialne
-> - **Ograniczoność funkcji jest konieczna:** w definicji całki Riemanna na kostce funkcja $f$ **musi być ograniczona** na $C$ (całki niewłaściwe wymagają osobnego przejścia granicznego).
-> - **Całkę na kostce liczymy iteracyjnie:** w praktyce nie budujemy sum Darboux — przechodzimy na całki iterowane z [[Twierdzenie - Fubiniego i Lebesgue'a o całkowalności|Twierdzenia Fubiniego]].
-
 > [!tip]- Po ludzku (intuicja)
 > Kostka $N$-wymiarowa to uogólnienie odcinka (1D), prostokąta (2D) i prostopadłościanu (3D) — najprostszy „klocek”, którego objętość liczy się mnożąc długości krawędzi. Całka Riemanna na kostce działa jak budowanie bryły pod wykresem $z = f(x, y)$ z coraz drobniejszych kolumn (sumy dolne od środka, sumy górne od zewnątrz): jeśli przy zagęszczaniu siatki oba przybliżenia spotkają się w jednej liczbie, funkcja jest całkowalna.
 

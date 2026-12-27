@@ -69,10 +69,6 @@ powiązane:
 >   - równoważnie: przeciwobraz $f^{-1}(F)$ każdego zbioru **domkniętego** $F \subseteq \mathbb{R}^M$ jest zbiorem **domkniętym** (w $D$).
 >   *(Praktyczne zastosowanie: zbiór $\{x : g(x) < c\} = g^{-1}((-\infty, c))$ jest otwarty, a $\{x : g(x) \leqslant c\} = g^{-1}((-\infty, c])$ i $\{x : g(x) = c\} = g^{-1}(\{c\})$ są domknięte dla ciągłej $g$.)*
 
-> [!warning] Pułapki kolokwialne
-> - **Różnica względem definicji granicy:** tutaj **znika** warunek $0 < \|P - P_0\|$, a ciągi bierzemy z całego $D$ (nie $D \setminus \{P_0\}$), bo punkt $P_0$ musi należeć do dziedziny i wykres trafia dokładnie w $f(P_0)$.
-> - **Ciągłość po współrzędnych $\not\implies$ ciągłość funkcji:** funkcja może być ciągła osobno względem $x$ i względem $y$, a mimo to być nieciągła w $\mathbb{R}^2$ (np. $\frac{xy}{x^2 + y^2}$ z wartością $0$ w $(0, 0)$).
-
 > [!tip]- Intuicja
 > W punkcie $P_0$ powierzchnia wykresu nie ma ani „dziury” (granica istnieje i jest równa $f(P_0)$), ani „uskoku” (wszystkie drogi prowadzą na tę samą wysokość $f(P_0)$) — mała zmiana punktu na wejściu daje małą zmianę wartości na wyjściu.
 

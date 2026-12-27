@@ -25,10 +25,6 @@ powiązane:
 > - **Zadanie 1:** funkcja $e^{x^2}$ nie ma elementarnej funkcji pierwotnej względem $x$ — musimy odczytać obszar $D$ z granic całkowania, opisać go jako obszar normalny względem $OX$ (zamiast $OY$) i skorzystać z [[Twierdzenie - Fubiniego i Lebesgue'a o całkowalności|Twierdzenia Fubiniego]].
 > - **Zadanie 2:** trójkąt $ABC$ nie jest prostokątem ani nie ma boków równoległych do osi — jest obszarem **regularnym**, który rozbijamy na dwa obszary normalne względem $OX$ w punkcie $x = 2$.
 
-> [!warning] Pułapki rachunkowe
-> - **Nie wolno zamienić tylko samych symboli granic** ($\int_0^1 \int_y^1 \neq \int_y^1 \int_0^1$) — granice całki zewnętrznej muszą być zawsze **stałymi liczbami**, więc obszar trzeba najpierw narysować i opisać na nowo!
-> - W trójkącie $ABC$ wyznacz dokładne równania wszystkich trzech boków i sprawdź, który bok leży wyżej na przedziale $[0, 2]$, a który na $[2, 4]$.
-
 > [!tip]- Wskazówka
 > W zadaniu 1 nierówności $0 \leqslant y \leqslant 1$ oraz $y \leqslant x \leqslant 1$ opisują trójkąt $0 \leqslant y \leqslant x \leqslant 1$. Po odwróceniu kolejności dostajesz $0 \leqslant x \leqslant 1$ oraz $0 \leqslant y \leqslant x$, dzięki czemu w całce zewnętrznej pojawi się czynnik $x \cdot e^{x^2}$!
 

@@ -37,11 +37,6 @@ flowchart TD
 | **2 zmienne** $f(x, y)$ | $2 \times 2$ | $H_f(x, y) = \begin{bmatrix} f_{xx} & f_{xy} \\ f_{yx} & f_{yy} \end{bmatrix}$ |
 | **3 zmienne** $f(x, y, z)$ | $3 \times 3$ | $H_f(x, y, z) = \begin{bmatrix} f_{xx} & f_{xy} & f_{xz} \\ f_{yx} & f_{yy} & f_{yz} \\ f_{zx} & f_{zy} & f_{zz} \end{bmatrix}$ |
 
-> [!warning] Pułapki kolokwialne
-> - **Upraszczaj przed drugim różniczkowaniem:** w zad. 7 ($\operatorname{arctg}\frac{x}{y}$) najpierw uprość $\frac{1}{1 + (x/y)^2} \cdot \frac{1}{y}$ do $\frac{y}{x^2 + y^2}$, zanim policzysz drugie pochodne — unikniesz piętrowych ułamków.
-> - **Podstawienie punktu $P_0$ dopiero na końcu:** nigdy nie wstawiaj współrzędnych punktu $(1, 1)$ przed policzeniem drugich pochodnych (wyjdzie macierz samych zer!).
-> - **Obowiązkowy test symetrii:** zawsze policz $f_{xy}$ i $f_{yx}$ niezależnie jako kontrolę obliczeń.
-
 > [!example]- Lista 2, zad. 7 – Wyznaczenie macierzy Hessa $f(x, y) = \operatorname{arctg}\dfrac{x}{y}$ w punkcie $(1, 1)$
 > 1. **Pochodne pierwszego rzędu (z uproszczeniem):**
 >    $$\frac{\partial f}{\partial x} = \frac{1}{1 + \left(\frac{x}{y}\right)^2} \cdot \frac{1}{y} = \frac{y^2}{x^2 + y^2} \cdot \frac{1}{y} = \frac{y}{x^2 + y^2}$$

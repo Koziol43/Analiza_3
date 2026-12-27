@@ -24,10 +24,6 @@ powiązane:
 > - Dla $g(x, y, z) \in C^2$ macierz Hessa ma wymiar $3 \times 3$ ($g_{xy} = g_{yx}$, $g_{xz} = g_{zx}$, $g_{yz} = g_{zy}$).
 > - W zadaniu o hesjan **w punkcie** $P_0$ najpierw wyznaczamy ogólne wzory na pochodne II rzędu, a dopiero na końcu podstawiamy współrzędne punktu $P_0$.
 
-> [!warning] Pułapki rachunkowe
-> - Nie podstawiaj współrzędnych punktu $(1, 1)$ przed wyznaczeniem pochodnych drugiego rzędu — zróżniczkowanie stałej dałoby same zera!
-> - Przy różniczkowaniu $\operatorname{arctg}\frac{x}{y}$ uprość ułamek $\dfrac{1}{1 + (x/y)^2} = \dfrac{y^2}{x^2 + y^2}$ przed liczeniem pochodnych II rzędu — oszczędza to mnóstwo błędów!
-
 > [!example]- Pełne rozwiązanie krok po kroku
 > **Zadanie 1:** $f(x, y) = \operatorname{arctg}\dfrac{x}{y}$ w punkcie $(1, 1)$ (dziedzina $y \neq 0$, w otoczeniu $(1, 1)$ funkcja jest klasy $C^\infty$):
 > 1. **Pochodne I rzędu:**

@@ -75,11 +75,6 @@ flowchart TD
 | Rodzina prostych równoległych | Stały przesuw dla stałego $\Delta c$ | **Płaszczyzna** lub **walec** |
 | Dwie rodziny hiperbol + krzyż $y = \pm x$ | Odsuwają się od środka | **Paraboloida hiperboliczna** („siodło”) |
 
-> [!warning] Pułapki kolokwialne
-> - **Pełny zakres parametru $c$:** w zad. 3e ($f(x, y) = -\sqrt{9 - y^2}$) samo $c \leqslant 0$ nie wystarczy — z warunku $y^2 = 9 - c^2 \geqslant 0$ wynika $c \in [-3, 0]$.
-> - **Powierzchnia dzwonowata ($z = \frac{1}{1 + x^2 + y^2}$, zad. 3d):** przyjmuje wyłącznie wartości z przedziału $(0, 1]$, więc wykres **nie dotyka** punktu $(0, 0, 0)$ i nie schodzi pod płaszczyznę $OXY$ — opada asymptotycznie do $z = 0$.
-> - **Styl rysowania poziomic:** w 2D poziomice rysuj **linią ciągłą** (przerywaną zostaw na wykluczone brzegi w zadaniach o dziedzinie) i zawsze podpisuj osie $x, y, z$.
-
 > [!tip]- Szybkie triki do szkicowania w 3D (płaszczyzna, dzwon, siodło)
 > - **Płaszczyzna ($z = x + y - 1$):** zamiast układać równoległe proste w 3D, wyznacz 3 punkty przecięcia z osiami: $(1, 0, 0)$, $(0, 1, 0)$ i $(0, 0, -1)$, a następnie połącz je w trójkąt.
 > - **Siodło ($z = x^2 - y^2$):** narysuj dwie główne parabole w $(0,0,0)$ — wzdłuż osi $x$ skierowaną w górę ($z = x^2$) oraz wzdłuż osi $y$ skierowaną w dół ($z = -y^2$) — a następnie połącz ich ramiona łukami równoległymi do drugiej paraboli.

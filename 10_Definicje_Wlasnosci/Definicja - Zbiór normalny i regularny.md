@@ -67,10 +67,6 @@ powiązane:
 > - **Addytywność na obszarze regularnym $D = D_1 \cup \dots \cup D_k$:** ponieważ części wspólne $D_i \cap D_j$ leżą na krzywych brzegowych (miary zero), zachodzi:
 >   $$\iint_D f(x, y)\,dx\,dy = \sum_{i=1}^{k} \iint_{D_i} f(x, y)\,dx\,dy$$
 
-> [!warning] Pułapki kolokwialne
-> - **Stałe granice zawsze w całce zewnętrznej:** w opisie normalnym względem $OX$ liczby $a, b$ dotyczą zmiennej $x$, a funkcje $\varphi(x), \psi(x)$ zmiennej $y$ — nigdy nie wstawiaj zmiennych do granic zewnętrznej całki!
-> - **Pierścień kołowy $1 \leqslant x^2 + y^2 \leqslant 4$:** nie jest zbiorem normalnym jako całość (pionowa prosta przecina go w dwóch rozłącznych odcinkach), ale jest **obszarem regularnym** (można go podzielić prostymi na 4 obszary normalne lub policzyć we współrzędnych biegunowych).
-
 > [!tip]- Po ludzku (intuicja)
 > Obszar **normalny** względem osi $OX$ to figura, przez którą każda pionowa kreska przechodzi dokładnie raz: wchodzi jedną „podłogą” $y = \varphi(x)$ i wychodzi jednym „sufitem” $y = \psi(x)$ bez żadnych wcięć po drodze. Jeśli figura ma bardziej skomplikowany kształt (np. pierścień albo serce), tniemy ją prostymi na kilka prostych kawałków normalnych — tak właśnie powstaje zbiór **regularny**.
 

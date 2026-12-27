@@ -49,10 +49,6 @@ powiązane:
 > - **Tożsamość polaryzacyjna:** $\langle x, y \rangle = \dfrac{\Vert{}x + y\Vert{}^2 - \Vert{}x - y\Vert{}^2}{4}$.
 > - **Nierówność Cauchy'ego-Schwarza:** $\vert{}\langle x, y \rangle\vert{} \leqslant \Vert{}x\Vert{} \cdot \Vert{}y\Vert{}$.
 
-> [!warning] Pułapki kolokwialne
-> - Pod znakiem sumy $\sum_{k=1}^N$ mnożymy konkretne **współrzędne** ($x_k y_k$), a nie cały wektor $y$ — pilnuj indeksów przy dowodzie rozdzielności.
-> - Wzór na $\cos \alpha$ wymaga założenia, że oba wektory są **niezerowe** ($\Vert{}x\Vert{} > 0, \; \Vert{}y\Vert{} > 0$).
-
 > [!tip]- Po ludzku (intuicja)
 > Iloczyn skalarny $\langle x, y \rangle$ mierzy, jak bardzo dwa wektory „współpracują” ze sobą kierunkowo: jest dodatni, gdy tworzą kąt ostry, równy $0$, gdy są prostopadłe, i ujemny, gdy wskazują w przeciwne strony. W fizyce to gotowy przepis na pracę siły działającej pod kątem, a w Analizie 3 — podstawa definicji gradientu i pochodnej kierunkowej.
 

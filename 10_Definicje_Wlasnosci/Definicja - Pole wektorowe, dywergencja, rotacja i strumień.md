@@ -48,11 +48,6 @@ powiązane:
 | **Rotacja** $\operatorname{rot} F$ | Wektor (3D) $\to$ Wektor (3D) | [[Twierdzenie - Stokesa]] i [[Twierdzenie - Greena]] |
 | **Dywergencja** $\operatorname{div} F$ | Wektor $\to$ Skalar | [[Twierdzenie - Gaussa-Ostrogradskiego]] |
 
-> [!warning] Pułapki egzaminacyjne
-> - **Typy wyników:** $\operatorname{div} F$ jest **liczbą (funkcją skalarną)**, a $\operatorname{rot} F$ jest **wektorem (polem wektorowym)** — nigdy nie zapisuj dywergencji w nawiasie jako wektora!
-> - **Znak środkowej składowej rotacji:** w rozwinięciu wyznacznika $3 \times 3$ względem pierwszego wiersza przy $\vec{j}$ stoi minus, więc druga współrzędna to $\dfrac{\partial P}{\partial z} - \dfrac{\partial R}{\partial x}$ (a nie odwrotnie!).
-> - **Wymiar dla rotacji:** klasyczna wektorowa rotacja $\operatorname{rot} F$ jest zdefiniowana w $\mathbb{R}^3$. Dla pola płaskiego $F = (P(x, y), Q(x, y))$ utożsamiamy je z $(P, Q, 0)$ i bierzemy trzecią składową $\dfrac{\partial Q}{\partial x} - \dfrac{\partial P}{\partial y}$ (tzw. rotacja skalarna z twierdzenia Greena).
-
 > [!tip]- Po ludzku (intuicja)
 > Wyobraź sobie pole wektorowe $F$ jako prąd płynącej wody w rzece: **dywergencja** ($\operatorname{div} F$) mówi, czy w danym punkcie jest źródełko dolewające wodę ($+$), czy odpływ ($-$); **rotacja** ($\operatorname{rot} F$) pokazuje, jak szybko i wokół jakiej osi kręciłoby się małe kółko młyńskie wrzucone w ten punkt; a **strumień** mierzy, ile litrów wody przepływa na sekundę przez ustawioną w nurcie siatkę.
 

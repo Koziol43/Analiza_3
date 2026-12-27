@@ -87,10 +87,6 @@ powiązane:
 > Jeśli $C = [a, b] \times [c, d]$, a funkcja podcałkowa jest iloczynem $f(x, y) = g(x)\cdot h(y)$, całka podwójna rozpada się na iloczyn dwóch całek pojedynczych:
 > $$\iint_{[a,b]\times[c,d]} g(x)h(y)\,dx\,dy = \left(\int_a^b g(x)\,dx\right)\cdot\left(\int_c^d h(y)\,dy\right)$$
 
-> [!warning] Pułapki kolokwialne
-> - **Założenie o ograniczoności funkcji:** samo założenie ciągłości $f$ na niezwartym zbiorze mierzalnym $A$ (np. $f(x) = \frac{1}{x}$ na $(0, 1)$) nie daje całkowalności — funkcja musi być **ciągła i ograniczona** na $A$.
-> - **Wewnętrzna zmienna znika po całkowaniu:** całka wewnętrzna $\int_{\varphi(x)}^{\psi(x)} f(x, y)\,dy$ traktuje $x$ jak **stały parametr** i daje wynik zależny wyłącznie od $x$ — po podstawieniu granic nie może zostać żadne $y$.
-
 > [!tip]- Po ludzku (intuicja)
 > **Twierdzenie Lebesgue'a** mówi, że całka Riemanna „wybacza” nieciągłości funkcji, o ile pojawiają się one tylko na cienkim zbiorze miary zero (np. wzdłuż kilku krzywych). **Twierdzenie Fubiniego** to z kolei zasada krojenia chleba na kromki: zamiast liczyć objętość całej bryły naraz, możesz pokroić ją na cienkie plastry wzdłuż osi $x$, policzyć pole każdego plastra (całka wewnętrzna po $y$), a potem zsumować wszystkie plastry (całka zewnętrzna po $x$).
 

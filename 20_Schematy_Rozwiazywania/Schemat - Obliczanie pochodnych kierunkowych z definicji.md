@@ -38,11 +38,6 @@ flowchart TD
 | **Z definicji** | $\dfrac{\partial f}{\partial h}(P_0) = \lim_{t \to 0} \dfrac{f(P_0 + th) - f(P_0)}{t}$ | Gdy polecenie mówi *„zbadać istnienie”*<br/>lub w punktach „ostrych”/klamrowych |
 | **Przez gradient**<br/>*(pochodną w punkcie)* | $\dfrac{\partial f}{\partial h}(P_0) = f'(P_0)(h) = \langle \nabla f(P_0), \, h \rangle$ | Gdy polecenie mówi *„wykorzystując pochodną<br/>w punkcie”* i funkcja jest klasy $C^1$ |
 
-> [!warning] Pułapki kolokwialne
-> - **Uzasadnienie różniczkowalności w metodzie przez gradient:** przed użyciem wzoru $\langle \nabla f(P_0), h \rangle$ napisz jedno zdanie, że pochodne cząstkowe są ciągłe w otoczeniu $P_0$ ($f \in C^1$), więc $f$ jest różniczkowalna w $P_0$.
-> - **Wyrażenie $\sqrt{t^2} = \lvert t \rvert$:** w definicji przy pierwiastkach (jak w zad. 1b) nigdy nie upraszczaj $\sqrt{t^2}$ do $t$ — rozbij granicę na $t \to 0^+$ i $t \to 0^-$.
-> - **Długość wektora $h$:** na Listach 2 (zad. 1a) liczymy bezpośrednio dla podanego wektora $h = (3, 2)$ bez dzielenia przez $\lVert h \rVert$ (w zad. 6a i 6b wektory $h$ mają już długość $1$).
-
 > [!example]- Lista 2, zad. 1 – Z definicji (1a i 1b)
 > - **1a) $f(x, y) = x^2 + xy + y^2$, $(x_0, y_0) = (1, 1)$, $h = (3, 2)$:**
 >   1. $f(1, 1) = 3$.

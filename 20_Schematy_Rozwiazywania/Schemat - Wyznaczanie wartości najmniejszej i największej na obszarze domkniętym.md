@@ -55,11 +55,6 @@ flowchart TD
 > 3. **Krawędzie brzegu $\partial D$:** każdy gładki bok (np. odcinek $y = 9 - x$ dla $x \in (0, 9)$) podstaw do $f(x, y)$, sprowadzając zadanie do funkcji jednej zmiennej $g_k(t)$, i znajdź miejsca zerowe $g'_k(t) = 0$ wewnątrz przedziału.
 > 4. **Wierzchołki i tabela porównawcza:** dopisz wszystkie wierzchołki obszaru $D$, oblicz wartości $f$ dla wszystkich kandydatów z kroków 2–4 i wskaż maksimum oraz minimum globalne.
 
-> [!warning] Pułapki kolokwialne
-> - **Romb $\lvert x \rvert + \lvert y \rvert \leqslant 4$ (zad. 9c):** brzeg ma **cztery** osobne odcinki ($y = 4 - x$ w I ćw., $y = 4 + x$ w II ćw., $y = -4 - x$ w III ćw., $y = x - 4$ w IV ćw.) oraz **cztery** wierzchołki: $(4, 0), (-4, 0), (0, 4), (0, -4)$ — nie wolno rozpatrzyć tylko jednej ćwiartki!
-> - **Odrzucanie punktów z krawędzi:** jeśli z równania $g'_k(t) = 0$ wyjdzie wartość $t$ leżąca poza przedziałem danej krawędzi (np. $x = 12$ dla krawędzi $x \in [0, 9]$), odrzuć ten punkt.
-> - **Wartość funkcji w odpowiedzi:** zawsze podaj nie tylko punkty $(x, y)$, ale także same wartości $f_{\min}$ i $f_{\max}$.
-
 > [!example]- Lista 2, zad. 9a – Pełne rozwiązanie krok po kroku
 > **Polecenie:** Wyznaczyć wartość najmniejszą i największą funkcji $f(x, y) = 2 + 2x + 4y - x^2 - y^2$ na trójkącie $D$ ograniczonym prostymi $x = 0$, $y = 0$, $y = 9 - x$.
 >

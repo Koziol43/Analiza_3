@@ -68,10 +68,6 @@ powiązane:
 >   - **wewnętrzna (ujemna):** wektor $\vec{n}$ skierowany do wnętrza bryły.
 > - **Orientacja indukowana brzegu $\partial \Sigma$:** brzeg płata zorientowanego jest zorientowany **zgodnie (dodatnio)** z wektorem $\vec{n}$, jeżeli obserwator idący wzdłuż $\partial \Sigma$ z głową w kierunku $\vec{n}$ ma płat $\Sigma$ po swojej **lewej** stronie (reguła prawej dłoni: kciuk = $\vec{n}$, palce = kierunek $\partial \Sigma$).
 
-> [!warning] Pułapki egzaminacyjne
-> - **Powierzchnie nieorientowalne:** nie każda powierzchnia w $\mathbb{R}^3$ daje się zorientować! Klasycznym przykładem powierzchni **jednostronnej (nieorientowalnej)** jest **wstęga Möbiusa** (przesuwając w sposób ciągły wektor normalny wzdłuż pętli środkowej, wracamy do punktu startowego z przeciwnym wektorem $-\vec{n}$).
-> - **Znak przy wykresie $z = g(x, y)$:** dla parametryzacji $\Phi(x, y) = (x, y, g(x, y))$ wektor $\Phi_x \times \Phi_y = (-g_x, -g_y, 1)$ ma trzecią współrzędną równą $+1 > 0$, więc wskazuje zawsze **w górę** (w stronę dodatniej półosi $OZ$). Jeśli zadanie wymaga orientacji **w dół** (np. dolna podstawa bryły lub wewnętrzna strona paraboloidy), musisz użyć wektora przeciwnego $(g_x, g_y, -1)$!
-
 > [!tip]- Po ludzku (intuicja)
 > Płat regularny to gładki, elastyczny „arkusz papieru” $D$ wygięty w przestrzeni 3D bez zagnieceń i załamań (warunek $\Phi_u \times \Phi_v \neq \vec{0}$ gwarantuje, że w każdym punkcie istnieje jednoznaczna płaszczyzna styczna). Orientacja powierzchni to po prostu ustalenie, którą jej stronę uznajemy za „górę / zewnątrz” (pomalowaną na jeden kolor), a którą za „dół / wewnątrz” — na wstędze Möbiusa nie da się tego zrobić bez przeskoku.
 

@@ -42,10 +42,6 @@ flowchart TD
 > 2. **Krok 2 (badanie w punkcie sklejenia $P_0 \in S$):** oblicz granicę $\lim_{(x, y) \to P_0} f(x, y)$ (metodami ze schematu granic) i zestaw ją z wartością $f(P_0)$.
 > 3. **Krok 3 (pełny wniosek końcowy):** zawsze podaj jednoznacznie **cały zbiór**, w którym funkcja jest ciągła (np. $\mathbb{R}^2$ albo $\mathbb{R}^2 \setminus \{(0, 0)\}$).
 
-> [!warning] Pułapki kolokwialne
-> - **Nie pomijaj obszaru poza $(0, 0)$:** samo policzenie granicy w $(0, 0)$ daje tylko połowę rozwiązania — zawsze w jednym zdaniu uzasadnij ciągłość w pozostałej części dziedziny.
-> - **Sklejenie na całej prostej (np. $x = 0$, zad. 10d):** funkcja nie musi być nieciągła na całej prostej! Sprawdź, dla jakich punktów $(0, y_0)$ granice z obu stron są równe wartości funkcji (w zad. 10d równanie $\lvert y_0 \rvert = 2$ daje ciągłość w dwóch punktach: $(0, 2)$ i $(0, -2)$).
-
 > [!tip]- Jak nie pomylić się przy granicy na prostej $y = x$
 > Gdy wzór zawiera różnicę $x - y$ (jak w zad. 10b), wprowadź nową zmienną $t = x - y$. Gdy $(x, y) \to (x_0, x_0)$ przy $x \neq y$, wtedy $t \to 0$ ($t \neq 0$) i wielowymiarowa granica sprowadza się do zwykłej granicy jednej zmiennej $\lim_{t \to 0}$.
 

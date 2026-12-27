@@ -25,10 +25,6 @@ powiązane:
 >   1. **Metoda podstawienia** (wyznacz $z = 6 - 3x - 2y$ i szukaj minimum bezwarunkowego na $\mathbb{R}^2$).
 >   2. **Mnożniki Lagrange'a** dla $F(x, y, z) = x^2 + y^2 + z^2$ przy warunku $g(x, y, z) = 3x + 2y + z - 6 = 0$.
 
-> [!warning] Pułapki kolokwialne
-> - **Uzasadnienie minimum globalnego (dziedzina nieograniczona $\mathbb{R}^2$):** płaszczyzna $3x + 2y + z = 6$ nie jest zwarta, więc nie można użyć wprost Twierdzenia Weierstrassa na całym $\mathbb{R}^2$. Pokaż w jednym zdaniu, że poza kołem $x^2 + y^2 \leqslant 36$ zachodzi $f(x, y) \geqslant x^2 + y^2 > 36 = f(0, 0)$, więc minimum globalne musi leżeć wewnątrz zwartego koła $\overline{B}(0, 6)$.
-> - **Współrzędna $z$ w odpowiedzi:** po wyznaczeniu $(x_0, y_0)$ nie zapomnij doliczyć $z_0 = 6 - 3x_0 - 2y_0$.
-
 > [!tip]- Szybka kontrola geometryczna (rzut ortogonalny na płaszczyznę)
 > Odcinek łączący $(0, 0, 0)$ z najbliższym punktem $P_0$ płaszczyzny $3x + 2y + z = 6$ jest prostopadły do tej płaszczyzny, więc wektor $\vec{OP_0}$ jest równoległy do wektora normalnego $\vec{n} = (3, 2, 1)$:
 > $$P_0 = (3t, 2t, t) \implies 3(3t) + 2(2t) + t = 6 \implies 14t = 6 \implies t = \frac{3}{7}$$

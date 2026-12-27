@@ -27,10 +27,6 @@ powiązane:
 > 1. $F \in C^1(\mathbb{R}^3)$ i dziedzina $U = \mathbb{R}^3$ jest **obszarem jednospójnym**,
 > 2. $\operatorname{rot} F \equiv \vec{0}$ na całym $\mathbb{R}^3$.
 
-> [!warning] Pułapki w wyznaczaniu potencjału 3D
-> - Po scałkowaniu $\varphi_x = P$ po $x$ dopisz funkcję **dwóch zmiennych** $C_1(y, z)$, a dopiero po kroku z $y$ funkcję jednej zmiennej $C_2(z)$ — nigdy nie traktuj ich od razu jak stałej liczbowej!
-> - Zawsze na końcu zróżniczkuj wyznaczone $\varphi$ po $x, y, z$ i sprawdź, czy $\nabla \varphi = F$.
-
 > [!tip]- Wskazówka
 > Zwróć uwagę na symetrię par wyrazów: $2xy$ z $x^2$ pochodzi z $x^2 y$; $z^2\cos x$ z $2z\sin x$ pochodzi z $z^2\sin x$; $3y^2 z$ z $y^3$ pochodzi z $y^3 z$.
 

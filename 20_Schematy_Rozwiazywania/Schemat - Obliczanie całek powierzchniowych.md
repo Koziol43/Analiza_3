@@ -43,11 +43,6 @@ flowchart TD
 | **2. Czynnik geometryczny** | Mnożysz przez $\|\vec{N}\| = \sqrt{1 + g_x^2 + g_y^2}$ | Liczysz iloczyn skalarny $\pm\langle F, \vec{N} \rangle$ (bez pierwiastka!) |
 | **3. Kontrola znaku** | Zawsze znak **$+$** | **$+$** gdy $\vec{N}$ zgodny z $\vec{n}$, **$-$** gdy przeciwny |
 
-> [!warning] Najczęstsze błędy
-> - **Brak sprawdzenia orientacji w całce II rodzaju:** dla płata $z = g(x, y)$ wektor $(-g_x, -g_y, 1)$ jest ZAWSZE skierowany **w górę**. Dla orientacji w dół (np. dolna półsfera lub dolna strona paraboloidy) koniecznie zmień znak na $(g_x, g_y, -1)$.
-> - **Użycie wzoru $z = g(x, y)$ do płata niejednoznacznego (np. całej sfery):** równanie $x^2 + y^2 + z^2 = R^2$ rozpada się na dwie półsfery ($z = +\sqrt{\dots}$ i $z = -\sqrt{\dots}$) — zamiast dzielić, użyj parametryzacji sferycznej!
-> - **Zapomnienie o granicach rzutu $D$:** rzut $D$ płata na $OXY$ wyznaczasz z równań brzegowych (np. przecięcia stożka $z = \sqrt{x^2 + y^2}$ z płaszczyzną $z = 2$ daje koło $x^2 + y^2 \leqslant 4$).
-
 > [!tip]- Szybki trik dla kuli / sfery w całce II rodzaju
 > Na sferze o środku w $(0, 0, 0)$ i promieniu $R$ zewnętrzny jednostkowy wektor normalny to po prostu:
 > $$\vec{n} = \frac{1}{R}(x, y, z)$$

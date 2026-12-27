@@ -34,12 +34,6 @@ powiązane:
 > - **Reguła liczenia ze wzorów:** licząc $\dfrac{\partial f}{\partial x_i}$, traktujesz wszystkie pozostałe zmienne jak **stałe parametry** i stosujesz zwykłe wzory z Analizy 1.
 > - **Funkcja „piętrowa” $x^{y^z}$:** zapisz ją jako $e^{y^z \ln x}$, aby bezbłędnie zastosować regułę łańcucha dla każdej zmiennej.
 
-> [!warning] Pułapki kolokwialne
-> - **Niezależność istnienia pochodnych:** jeśli $\frac{\partial f}{\partial x}(0, 0)$ nie istnieje, to w zadaniu o pochodne cząstkowe **nadal musisz odnieść się do $\frac{\partial f}{\partial y}(0, 0)$** (przy symetrii wystarczy jedno zdanie powołania się na symetrię).
-> - **Brak kwadratu w symbolu II rzędu:** zawsze pisz $\dfrac{\partial^2 f}{\partial x \partial y}$ (z dwójką w liczniku), nigdy $\dfrac{\partial f}{\partial x \partial y}$.
-> - **Unikaj reguły de l'Hospitala w liczeniu z definicji:** np. dla $f(x, y) = \frac{y}{x}$ w $(1, 1)$ sprowadź ułamek do wspólnego mianownika zamiast używać de l'Hospitala (unikasz błędnego koła).
-> - **Funkcje klamrowe (np. zad. 3g):** w punkcie sklejenia $(0, 0)$ pochodną cząstkową wolno policzyć **wyłącznie z definicji**, a poza $(0, 0)$ ze wzorów — odpowiedź końcową zapisz w klamrze.
-
 > [!tip]- Intuicja
 > Pochodna cząstkowa $\frac{\partial f}{\partial x}(x_0, y_0)$ to zwykłe nachylenie stycznej do krzywej powstałej z przecięcia wykresu powierzchni pionową płaszczyzną $y = y_0$ (równoległą do osi $OX$).
 

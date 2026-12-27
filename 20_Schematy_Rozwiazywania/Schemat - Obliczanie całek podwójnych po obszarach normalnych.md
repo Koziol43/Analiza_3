@@ -36,13 +36,6 @@ flowchart TD
 > 3. **Zapis nierówności i całki iterowanej:** do całki zewnętrznej wpisz **stałe** granice liczbowe, a do wewnętrznej — wzory krzywych (od dolnej do górnej lub od lewej do prawej).
 > 4. **Obliczenie od środka na zewnątrz:** najpierw wyznacz całkę wewnętrzną (traktując drugą zmienną jak stałą), uprość wynik i scałkuj po zmiennej zewnętrznej.
 
-> [!warning] Pułapki kolokwialne
-> - **Mylenie normalności względem $OX$ z normalnością względem $OY$:**
->   - całka $\int_a^b dx \int_{\varphi(x)}^{\psi(x)} dy$ odpowiada normalności względem **$OX$** (stałe granice ma $x$),
->   - całka $\int_c^d dy \int_{\alpha(y)}^{\beta(y)} dx$ odpowiada normalności względem **$OY$** (stałe granice ma $y$).
-> - **Symetria obszaru i parzystość funkcji (oszczędność czasu):** jeśli obszar $D$ jest symetryczny względem osi $OY$ (czyli dla każdego $(x, y) \in D$ także $(-x, y) \in D$), a funkcja podcałkowa jest **nieparzysta** względem $x$ (tzn. $f(-x, y) = -f(x, y)$), to jej całka po $D$ od razu wynosi **$0$**!
-> - **Znane pole geometryczne:** całka $\int_{-R}^R \sqrt{R^2 - x^2}\,dx$ to pole półkola o promieniu $R$, czyli $\frac{1}{2}\pi R^2$ — nie musisz liczyć jej podstawieniem trygonometrycznym, o ile powołasz się na interpretację geometryczną pola koła.
-
 > [!example]- Przykład z wykładu – Całka podwójna po górnym półkolu
 > **Polecenie:** Obliczyć $\iint_D (3x + 2y)\,dx\,dy$ na obszarze $D = \{(x, y) \in \mathbb{R}^2 : y \geqslant 0, \; x^2 + y^2 \leqslant 1\}$.
 >

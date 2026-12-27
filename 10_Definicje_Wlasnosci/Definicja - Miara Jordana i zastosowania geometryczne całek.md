@@ -63,10 +63,6 @@ powiązane:
 > - **Niezmienniczość względem brzegu:** zmiana obszaru o zbiór miary Jordana zero (np. włączenie lub wyłączenie brzegu) nie zmienia wartości miary Jordana.
 > - **Stożek $z^2 = x^2 + y^2$ (Lista 3, zad. 8):** rozdzielamy na górną powłokę $z = \sqrt{x^2 + y^2}$ (gdzie $f_x^2 + f_y^2 = \frac{x^2 + y^2}{x^2 + y^2} = 1$, więc element powierzchni to $\sqrt{2}\,dx\,dy$) oraz dolną $z = -\sqrt{x^2 + y^2}$.
 
-> [!warning] Pułapki kolokwialne
-> - **Nie myl objętości bryły z polem powierzchni:** objętość liczymy z całki $\iiint_W 1\,dx\,dy\,dz$ (lub $\iint (\varphi_2 - \varphi_1)\,dx\,dy$), natomiast pole powierzchni — z całki $\iint_D \sqrt{1 + f_x^2 + f_y^2}\,dx\,dy$.
-> - **Wykres podany w innej postaci niż $z = f(x, y)$:** jeśli powierzchnia jest zadana w postaci $z^2 = x^2 + y^2$, najpierw wyznacz jawną funkcję $z = f(x, y)$ (zwracając uwagę na przedział $z$, np. $z \in [1, 5]$ w zad. 8).
-
 > [!tip]- Intuicja
 > Dzieląc obszar lub bryłę na nieskończenie małe kosteczki o wymiarach $dx\,dy$ lub $dx\,dy\,dz$, całka z funkcji stałej $1$ po prostu **zlicza** ich łączną miarę (pole lub objętość), a pierwiastek $\sqrt{1 + f_x^2 + f_y^2}$ uwzględnia pochylenie powierzchni w obu kierunkach.
 

@@ -26,10 +26,6 @@ powiązane:
 > - **Dziedzina otwarta (trójkąt w $\mathbb{R}^2$):** z nierówności trójkąta każdy z czynników jest ostro dodatni ($p - a > 0$, $p - b > 0$, $a + b - p > 0$):
 >   $$D = \{(a, b) \in \mathbb{R}^2 : a < p, \; b < p, \; a + b > p\}$$
 
-> [!warning] Pułapki kolokwialne
-> - **Nie rozpisuj iloczynu $(p - a)(p - b)(a + b - p)$ na wielomian sześciu wyrazów:** liczenie pochodnych wprost ze wzoru na pochodną iloczynu daje od razu postać czynnikową $(p - b)(2p - 2a - b) = 0$, z której natychmiast odczytujesz rozwiązanie.
-> - **Uzasadnienie maksimum globalnego:** domknij trójkąt $D$ do zbioru zwartego $\overline{D} = \{a \leqslant p, \; b \leqslant p, \; a + b \geqslant p\}$ — na całym brzegu $\partial \overline{D}$ (trójkąt zdegenerowany) zachodzi $f = 0$, a we wnętrzu $f > 0$.
-
 > [!tip]- Dwa krótsze sposoby (AM-GM oraz skrót z Twierdzenia Weierstrassa)
 > - **Skrót bez macierzy Hessa (Tw. Weierstrassa):** na zwartym trójkącie $\overline{D}$ ciągła funkcja $f$ osiąga wartość największą; ponieważ $f = 0$ na całym brzegu i $f > 0$ we wnętrzu, maksimum globalne musi leżeć w jedynym punkcie stacjonarnym $P_0 = \left(\frac{2}{3}p, \frac{2}{3}p\right)$.
 > - **Nierówność AM-GM (3 linijki):** dla dodatnich liczb $p - a, p - b, p - c$ o sumie $(p - a) + (p - b) + (p - c) = 3p - 2p = p$ zachodzi:

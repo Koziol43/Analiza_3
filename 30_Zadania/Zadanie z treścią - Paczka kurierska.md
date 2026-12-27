@@ -24,11 +24,6 @@ powiązane:
 >   $$V(x, y) = xy\left(\frac{135}{2} - x - y\right), \qquad D = \left\{(x, y) \in \mathbb{R}^2 : x > 0, \; y > 0, \; x + y < \frac{135}{2}\right\}$$
 > - **Dlaczego $4x + 4y + 4z < 270$ nie da większej objętości?** Jeśli suma krawędzi wynosi $S < 270$, to wydłużając dowolny bok (np. $z$), ściśle zwiększamy objętość $V = xyz$ — zatem maksimum dla wszystkich dopuszczanych paczek ($S \leqslant 270$) musi zostać osiągnięte na granicy $S = 270$.
 
-> [!warning] Pułapki kolokwialne
-> - **4 krawędzie każdego wymiaru:** najczęstszy błąd to zapisanie $x + y + z = 270$ zamiast $4(x + y + z) = 270$.
-> - **Brak kwadratu w symbolach pochodnych mieszanych:** pisz $\dfrac{\partial^2 V}{\partial x \partial y}$, nigdy $\dfrac{\partial V}{\partial x \partial y}$.
-> - **Uzasadnienie maksimum globalnego (druga część polecenia):** nie kończ zadania na kryterium Sylvestera! Domknij trójkąt $D$ do zbioru zwartego $\overline{D}$ i pokaż, że na całym brzegu $\partial D$ objętość wynosi $0$, a wewnątrz jest dodatnia.
-
 > [!tip]- Skrót bez macierzy Hessa (Twierdzenie Weierstrassa)
 > Rozważ funkcję $V(x, y) = xy\left(\frac{135}{2} - x - y\right)$ na domkniętym trójkącie $\overline{D} = \{x \geqslant 0, \; y \geqslant 0, \; x + y \leqslant \frac{135}{2}\}$. Ponieważ $\overline{D}$ jest zwarty, a wielomian $V$ ciągły, z Twierdzenia Weierstrassa osiąga na $\overline{D}$ wartość największą. Na całym brzegu $\partial D$ mamy $V = 0$, a we wnętrzu $V > 0$, więc maksimum globalne musi leżeć we wnętrzu — a jedynym punktem stacjonarnym w $D$ jest $\left(\frac{45}{2}, \frac{45}{2}\right)$.
 

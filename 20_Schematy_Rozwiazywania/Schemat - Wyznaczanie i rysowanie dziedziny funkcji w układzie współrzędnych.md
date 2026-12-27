@@ -68,12 +68,6 @@ flowchart TD
 | $<, \; >$ | Nie należy do dziedziny | **Linia przerywana** |
 | $\neq$ *(pojedyncza krzywa lub punkt)* | Wykluczony z dziedziny | **Linia przerywana** / **puste kółko** |
 
-> [!warning] Pułapki kolokwialne
-> - **Mnożenie nierówności przez zmienną:** przy $\dfrac{y}{x} \leqslant 1$ (zad. 2c) nie mnożymy stronami przez $x$ bez rozbicia na dwa przypadki: $x > 0$ (bez zmiany znaku: $0 \leqslant y \leqslant x$) oraz $x < 0$ (odwrócenie znaków: $x \leqslant y \leqslant 0$).
-> - **Logarytm w mianowniku:** przy $\dfrac{1}{\ln(1 - x^2 - y^2)}$ (zad. 2b) poza $1 - x^2 - y^2 > 0$ trzeba wykluczyć $\ln(\dots) = 0 \iff 1 - x^2 - y^2 = 1 \iff (x, y) \neq (0, 0)$.
-> - **Puste kółko na ciągłej prostej:** w zad. 2c proste $y = 0$ oraz $y = x$ rysujesz **linią ciągłą**, ale punkt $(0, 0)$ musi mieć wyraźne **puste kółko** (bo $x \neq 0$).
-> - **Pierwiastek parzystego stopnia w mianowniku:** dla $\dfrac{1}{\sqrt[4]{3 - x^2}}$ (zad. 2d) warunek od razu zaostrza się do $3 - x^2 > 0$.
-
 > [!tip]- Szybki test punktu (jak wybrać właściwą stronę krzywej)
 > Jeśli nie masz pewności, którą stronę krzywej zakreskować (np. wnętrze czy zewnętrze paraboli $y \geqslant x^2$), wybierz jeden prosty punkt leżący poza brzegiem — najlepiej $(0, 0)$ lub $(0, 1)$ — i podstaw do nierówności:
 > - wychodzi **prawda** (np. $1 \geqslant 0^2$) $\implies$ zakreskuj stronę zawierającą ten punkt,

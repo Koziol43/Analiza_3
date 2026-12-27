@@ -71,14 +71,6 @@ flowchart TD
 > - **Nieograniczony:** wskaż ciąg $(x_n) \subset D$ spełniający $\lim_{n \to \infty} \|x_n\| = +\infty$.
 > - **Zwarty:** $D$ jest zwarty $\iff$ $D$ jest jednocześnie **domknięty i ograniczony**.
 
-> [!warning] Pułapki kolokwialne
-> - **Przejście graniczne zachowuje wyłącznie nierówności nieostre:**
->   $$\forall_n \; a_n \geqslant a \implies \lim_{n \to \infty} a_n \geqslant a \qquad \text{(oraz analogicznie dla } \leqslant\text{)}$$
->   Nierówność ostra ($a_n > a$) w granicy może zamienić się w równość (np. $\frac{1}{n} > 0$, ale $\lim \frac{1}{n} = 0$).
-> - Przy dowodzeniu domkniętości z porównaniem dwóch zmiennych (np. $y_n \leqslant x_n$) przenieś zmienne na jedną stronę ($y_n - x_n \leqslant 0$), aby wprost zastosować własność granicy ciągu $a_n = y_n - x_n$.
-> - Przy obalaniu otwartości zawsze sprawdź **oba** warunki dla punktu $\tilde{x}$: że leży w kuli ($\|\tilde{x} - x_0\| < r$, np. $\frac{r}{2} < r$) oraz że łamie konkretny warunek definicji $D$.
-> - Przy obalaniu domkniętości upewnij się, że **wszystkie** wyrazy ciągu $(x_n)$ należą do $D$ (nie tylko od pewnego $n$, albo jawnie napisz dla $n \geqslant n_0$).
-
 > [!tip]- Metoda alternatywna: przeciwobrazy funkcji ciągłych (szybki skrót)
 > Jeśli prowadzący dopuszcza metody topologiczne zamiast definicji kuli/ciągowej:
 > - Dla ciągłej funkcji $f: \mathbb{R}^N \to \mathbb{R}$ przeciwobraz zbioru otwartego $f^{-1}(U)$ jest **otwarty**, a domkniętego $f^{-1}(F)$ jest **domknięty**.

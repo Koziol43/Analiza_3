@@ -23,11 +23,6 @@ powiązane:
 | $\log_a A$ ($a > 0, a \neq 1$) | $A > 0$ | Linia przerywana |
 | $\arcsin A, \; \arccos A$ | $-1 \leqslant A \leqslant 1$ | Linie ciągłe |
 
-> [!warning] Pułapki kolokwialne
-> - **Logarytm w mianowniku** $\dfrac{1}{\ln A}$: poza $A > 0$ musisz wykluczyć $\ln A = 0 \iff A = 1$ (np. wykluczenie punktu $(0, 0)$ przy $\ln(1 - x^2 - y^2)$).
-> - **Nierówność wymierna** $\dfrac{y}{x} \leqslant 1$: nie mnóż przez $x$ bez rozbicia na dwa przypadki: $x > 0$ (bez zmiany znaku) oraz $x < 0$ (odwrócenie znaku nierówności).
-> - **Punkty wykluczone na brzegu ciągłym:** jeśli prosta należy do dziedziny (linia ciągła), ale pojedynczy punkt z niej odpada (np. $(0, 0)$ z warunku $x \neq 0$), zaznacz go wyraźnym **pustym kółkiem**.
-
 > [!tip]- Intuicja
 > Dziedzina $D_f \subseteq \mathbb{R}^2$ to „cień” (rzut) całego wykresu powierzchni $z = f(x, y)$ na płaszczyznę $OXY$ — zbiór tych punktów podłogi, nad lub pod którymi w ogóle istnieje wykres.
 

@@ -68,11 +68,6 @@ powiązane:
 | **Zgodna** (ten sam zwrot) | $\varphi'(\tau) > 0$ | Wartość bez zmian: $+I$ |
 | **Przeciwna** (odwrócony zwrot $-L$) | $\varphi'(\tau) < 0$ | Zmiana znaku: $-I$ |
 
-> [!warning] Pułapki egzaminacyjne
-> - **Kierunek całkowania ma znaczenie:** w całce II rodzaju granice całki $[a, b]$ wyznacza kierunek przebiegania krzywej (od $t_{\text{start}}$ do $t_{\text{koniec}}$). Jeśli np. okrąg jest skierowany **zgodnie ze wskazówkami zegara**, to w parametryzacji $(\cos t, \sin t)$ całkujesz od $t = 2\pi$ do $t = 0$ (albo parametryzujesz jako $(\cos(-t), \sin(-t)) = (\cos t, -\sin t)$ dla $t \in [0, 2\pi]$).
-> - **Krzywa zamknięta $\oint_L$:** domyślnie orientacja dodatnia krzywej zamkniętej płaskiej oznacza ruch **przeciwny do ruchu wskazówek zegara** (obszar po lewej stronie).
-> - **Brak modułu przy pochodnej:** w całce II rodzaju wchodzi wektor $\gamma'(t)$ (wraz ze znakami pochodnych $x'(t), y'(t), z'(t)$), a **nie** jego długość $\|\gamma'(t)\|$.
-
 > [!tip]- Po ludzku (intuicja)
 > Całka krzywoliniowa II rodzaju mierzy **pracę**, jaką wykonuje pole sił $F$ (np. wiatr lub grawitacja), gdy przesuwasz obiekt wzdłuż skierowanej trasy $L$ z punktu $A$ do $B$. Jeśli pole pomaga Ci iść naprzód, praca jest dodatnia; jeśli zawrócisz i pójdziesz pod wiatr tą samą trasą w przeciwną stronę ($-L$), dokładnie ta sama praca zmienia znak na przeciwny.
 

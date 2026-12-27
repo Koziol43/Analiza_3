@@ -33,11 +33,6 @@ powiązane:
 > 1. **punktach stacjonarnych** wewnątrz zbioru ($x \in \operatorname{int} D$, $\nabla f(x) = \vec{0}$),
 > 2. **punktach brzegu** $\partial D$ (wewnątrz gładkich ścian/krawędzi oraz w **wierzchołkach**).
 
-> [!warning] Pułapki kolokwialne
-> - **Nie licz macierzy Hessa dla kandydatów z wnętrza $\operatorname{int} D$:** przy szukaniu wartości najmniejszej i największej na zbiorze zwartym wystarczy zebrać **wszystkich** kandydatów (z wnętrza, z wnętrza krawędzi i z wierzchołków), policzyć wartość $f$ w każdym z nich i wybrać najmniejszą oraz największą liczbę.
-> - **Odrzucaj punkty spoza $\operatorname{int} D$:** jeśli z układu $\nabla f = \vec{0}$ wyjdzie punkt leżący poza badanym obszarem $D$, nie wpisuj go na listę kandydatów!
-> - **Dziedzina otwarta lub nieograniczona:** twierdzenie Weierstrassa nie działa wprost na zbiorach otwartych (np. zad. 11 i 14) ani nieograniczonych (zad. 12) — tam trzeba domknąć zbiór i zbadać zachowanie funkcji na brzegu lub w nieskończoności.
-
 > [!tip]- Po ludzku (intuicja)
 > Twierdzenie Weierstrassa to gwarancja istnienia szczytu i doliny: jeśli chodzisz po zamkniętym, skończonym kawałku terenu (zbiór zwarty) bez przepaści i skoków wysokości (funkcja ciągła), to na pewno istnieje punkt najwyższy i najniższy — może on leżeć albo na pagórku w środku (gdzie gradient znika), albo dokładnie na ogrodzeniu (brzegu) terenu.
 

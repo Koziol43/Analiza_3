@@ -35,10 +35,6 @@ powiązane:
 >   $$\lvert x_k \rvert \leqslant \|x\| \leqslant \sum_{i=1}^{N} \lvert x_i \rvert \leqslant \sqrt{N} \cdot \max_{1 \leqslant i \leqslant N} \lvert x_i \rvert$$
 > - **Zupełność przestrzeni $\mathbb{R}^N$:** każdy ciąg Cauchy'ego w $\mathbb{R}^N$ jest zbieżny do granicy w $\mathbb{R}^N$ (wynika z zupełności $\mathbb{R}$ i zbieżności po współrzędnych).
 
-> [!warning] Pułapki egzaminacyjne
-> - **Punkt vs wektor:** w Analizie 3 elementy $\mathbb{R}^N$ traktujemy zamiennie jako punkty (np. $P_0 = (x_0, y_0)$) oraz wektory wodzące (np. kierunek $h \in \mathbb{R}^N$ w pochodnej kierunkowej) — rozróżniaj rolę punktu zaczepienia od wektora przyrostu $h$.
-> - **Równoważność norm w $\mathbb{R}^N$:** na przestrzeni skończenie wymiarowej $\mathbb{R}^N$ wszystkie normy (np. euklidesowa $\|x\|_2$, taksówkowa $\|x\|_1 = \sum |x_i|$, maksimum $\|x\|_\infty = \max |x_i|$) generują tę samą zbieżność i te same zbiory otwarte/domknięte/zwarte, lecz tylko norma euklidesowa pochodzi od standardowego iloczynu skalarnego (spełnia tożsamość równoległoboku).
-
 > [!tip]- Po ludzku (intuicja)
 > Przestrzeń $\mathbb{R}^N$ to po prostu nasza zwykła płaszczyzna ($N = 2$) lub przestrzeń 3D ($N = 3$) uogólniona na dowolną liczbę $N$ współrzędnych. Dodając iloczyn skalarny i normę, zyskujemy w niej „linijkę” (odległość między punktami) oraz „kątomierz” (kąt między wektorami), dzięki czemu można badać granice, ciągłość i pochodne w wielu wymiarach.
 

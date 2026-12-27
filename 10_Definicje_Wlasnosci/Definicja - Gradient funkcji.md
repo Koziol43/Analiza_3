@@ -54,10 +54,6 @@ powiązane:
 > - **Prostopadłość do poziomicy:** wektor $\nabla f(x_0)$ jest **ortogonalny** do przestrzeni stycznej do poziomicy (hiperpowierzchni) $\{x \in U : f(x) = f(x_0)\}$ w punkcie $x_0$.
 > - **Punkty stacjonarne (krytyczne):** warunek konieczny istnienia ekstremum lokalnego to $\nabla f(x_0) = 0$.
 
-> [!warning] Pułapki kolokwialne
-> - **Wymiar gradientu:** dla funkcji dwóch zmiennych $f(x, y)$ gradient $\nabla f(x_0, y_0)$ jest wektorem w **$\mathbb{R}^2$** (leży na płaszczyźnie $OXY$), a nie wektorem 3D na wykresie.
-> - **Kiedy wolno użyć $\langle \nabla f(x_0), h \rangle$:** wyłącznie wtedy, gdy funkcja jest **różniczkowalna** w $x_0$ (np. klasy $C^1$ w otoczeniu $x_0$) — samo istnienie gradientu nie wystarcza.
-
 > [!tip]- Po ludzku (intuicja)
 > Wyobraź sobie, że stoisz na zboczu góry opisanej wysokością $z = f(x, y)$: gradient $\nabla f(x_0, y_0)$ to strzałka narysowana na mapie (na płaszczyźnie $OXY$), która wskazuje kierunek **najbardziej stromego podejścia pod górę**, a jej długość mówi, jak bardzo jest stromo. Zawsze ustawia się dokładnie pod kątem prostym do linii poziomicy (ścieżki idącej na stałej wysokości).
 

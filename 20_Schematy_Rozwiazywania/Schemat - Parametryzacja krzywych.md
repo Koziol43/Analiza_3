@@ -53,10 +53,6 @@ powiązane:
 > 2. **Dobierz równania $r(t)$** z tabeli powyżej (przy szkieletowaniu gotowej parametryzacji wyeliminuj $t$, aby odczytać równanie kartezjańskie).
 > 3. **Wyznacz dokładny przedział parametru $t$** i sprawdź punkty końcowe (zaznacz strzałką kierunek wzrostu $t$, czyli orientację krzywej).
 
-> [!warning] Pułapki kolokwialne
-> - Zamiana $\cos t$ z $\sin t$ (np. $r(t) = (2\sin t, 2\cos t)$ z zad. 4b) nadal daje ten sam okrąg, ale **zmienia punkt startowy** na $(0, 2)$ oraz **zwrot ruchu** na zgodny ze wskazówkami zegara.
-> - Jeśli obie współrzędne są funkcjami liniowymi $t$, krzywa jest **odcinkiem** — wystarczy policzyć wyłącznie oba końce przedziału i połączyć je prostą ze strzałką.
-
 > [!example]- Lista 1, zad. 4 i 5 – Rozwiązania wzorcowe
 > - **Zad. 5a (odcinek od $(1, 1)$ do $(3, 4)$):**
 >   $$r(t) = (1, 1) + t(3 - 1, 4 - 1) = (1 + 2t, \; 1 + 3t), \quad t \in [0, 1]$$

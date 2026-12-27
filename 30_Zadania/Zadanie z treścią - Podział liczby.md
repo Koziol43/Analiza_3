@@ -25,10 +25,6 @@ powiązane:
 >   $$D = \{(x, y, z) \in \mathbb{R}^3 : x \geqslant 0, \; y \geqslant 0, \; z \geqslant 0, \; x + y + z \leqslant 8\}$$
 > - **Gwarancja istnienia minimum globalnego:** zbiór $D$ jest domknięty i ograniczony (zwarty), a wielomian $f$ jest ciągły — z [[Definicja - Wartość najmniejsza i największa funkcji na zbiorze|Twierdzenia Weierstrassa]] $f$ osiąga na $D$ swoją wartość najmniejszą.
 
-> [!warning] Pułapki kolokwialne
-> - **Nie zapominaj o warunku nieujemności ($x, y, z, t \geqslant 0$):** formalnie ogranicza on dziedzinę do zwartego czworościanu $D$ (a nie całego $\mathbb{R}^3$), dzięki czemu samo wykazanie minimum lokalnego nie wystarcza bez uzasadnienia minimum globalnego (lub porównania z brzegiem).
-> - **Odpowiedź ma podać wszystkie cztery liczby**, a nie tylko $(x, y, z) = (2, 2, 2)$ — dopisz jawnie $t = 2$ oraz najmniejszą wartość sumy kwadratów ($16$).
-
 > [!tip]- Szybki skrót bez rachunku różniczkowego (nierówność między średnimi)
 > Z nierówności między średnią kwadratową a arytmetyczną dla liczb $x, y, z, t$:
 > $$\sqrt{\frac{x^2 + y^2 + z^2 + t^2}{4}} \geqslant \frac{x + y + z + t}{4} = \frac{8}{4} = 2 \implies x^2 + y^2 + z^2 + t^2 \geqslant 16$$

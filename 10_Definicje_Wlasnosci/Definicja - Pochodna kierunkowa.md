@@ -48,11 +48,6 @@ powiązane:
 >   $$\frac{\partial f}{\partial h}(x_0) = f'(x_0)(h) = \langle \nabla f(x_0), \, h \rangle$$
 > - **Przypadek szczególny:** dla $i$-tego wersora bazy kanonicznej $h = e_i$ pochodna kierunkowa redukuje się do [[Definicja - Pochodna cząstkowa|pochodnej cząstkowej]] $\dfrac{\partial f}{\partial x_i}(x_0)$.
 
-> [!warning] Pułapki kolokwialne
-> - **Granica musi być skończona i obustronna:** dla $t \to 0^+$ i $t \to 0^-$ muszą wyjść równe liczby rzeczywiste (granica $\pm\infty$ oznacza **brak** pochodnej).
-> - **Konwencja długości wektora $h$:** niektóre podręczniki wymagają $\Vert{}h\Vert{} = 1$. Na zadaniach z Listy 2 (np. zad. 1a dla $h = (3, 2)$) liczymy wprost dla podanego $h$ — jeśli prowadzący wymaga unormowania, podstaw $\hat{h} = \dfrac{h}{\Vert{}h\Vert{}}$.
-> - **Implikacja tylko w jedną stronę:** istnienie pochodnych kierunkowych we wszystkich kierunkach **nie implikuje** różniczkowalności (ani nawet ciągłości) funkcji w punkcie $x_0$.
-
 > [!tip]- Intuicja
 > Pochodna kierunkowa mierzy tempo zmiany (nachylenie stycznej) funkcji $f$ w momencie, gdy stoimy w punkcie $x_0$ i poruszamy się po prostej wyznaczonej przez wektor $h$.
 

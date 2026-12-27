@@ -37,12 +37,6 @@ flowchart TD
 | **Objętość bryły $V \subset \mathbb{R}^3$** | $\iiint_V 1\,dx\,dy\,dz$<br/>*(lub $\iint_{D_{xy}} (\varphi_2 - \varphi_1)\,dx\,dy$)* | Gdy przekrój lub rzut to koło $\implies$ **walcowe**;<br/>gdy kula/wycinek kuli $\implies$ **sferyczne** |
 | **Pole powierzchni $S$** | $\iint_D \sqrt{1 + f_x^2 + f_y^2}\,dx\,dy$ | Gdy rzut $D$ na $OXY$ lub podcałkowy pierwiastek<br/>upraszczają się w biegunowych |
 
-> [!warning] Pułapki kolokwialne
-> - **Wyznaczanie $r(\alpha)$ z równania okręgu (Wykład 3):** dla okręgu $x^2 + y^2 - 2y = 0$ podstaw $x = r\cos\alpha$, $y = r\sin\alpha$:
->   $$r^2 - 2r\sin\alpha = 0 \implies r(r - 2\sin\alpha) = 0 \implies r = 2\sin\alpha \quad (r > 0)$$
->   i zawsze sprawdź, dla jakich kątów $\alpha$ otrzymane $r(\alpha) \geqslant 0$.
-> - **Rozcinanie obszaru kątowego na mniejsze kawałki:** jeśli obszar leży w wielu ćwiartkach z różnymi granicami promienia lub funkcji, podziel go na obszary o rozłącznych wnętrzach i zsumuj całki.
-
 > [!tip]- Szybki skrót przy wyznaczaniu kąta $\alpha$ dla $y \geqslant \lvert x \rvert$
 > - W I ćwiartce ($x \geqslant 0, \; y \geqslant 0$): $y \geqslant x \implies \sin\alpha \geqslant \cos\alpha \implies \alpha \in \left[\frac{\pi}{4}, \frac{\pi}{2}\right]$.
 > - W II ćwiartce ($x \leqslant 0, \; y \geqslant 0$): $y \geqslant -x \implies \sin\alpha \geqslant -\cos\alpha \implies \alpha \in \left[\frac{\pi}{2}, \frac{3\pi}{4}\right]$.

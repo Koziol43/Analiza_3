@@ -27,9 +27,6 @@ powiązane:
 > - **Odległość euklidesowa (metryka):** $d(x, y) = \Vert{}x - y\Vert{} = \sqrt{\sum_{i=1}^N (x_i - y_i)^2}$.
 > - **Unormowanie wektora ($x \neq 0$):** wektor jednostkowy (wersor) o tym samym zwrocie to $\hat{x} = \dfrac{x}{\Vert{}x\Vert{}}$ (wówczas $\Vert{}\hat{x}\Vert{} = 1$).
 
-> [!warning] Pułapki kolokwialne
-> - Przy wyciąganiu skalara $a$ sprzed normy zawsze zostawiaj **wartość bezwzględną**: $\sqrt{a^2} = \vert{}a\vert{}$, a nie $a$. Zapis $\Vert{}ax\Vert{} = a\Vert{}x\Vert{}$ jest błędny dla $a < 0$.
-
 > [!tip]- Po ludzku (intuicja)
 > Norma $\|x\|$ to nic innego jak zwykła geometryczna długość strzałki (wektora) z twierdzenia Pitagorasa. Trzy aksjomaty normy mówią zdroworozsądkowo: długość jest zawsze nieujemna i zeruje się tylko dla punktu, rozciągnięcie wektora $a$ razy wydłuża go $|a|$ razy, a droga na wprost jest zawsze nie dłuższa niż z przesiadką (nierówność trójkąta).
 

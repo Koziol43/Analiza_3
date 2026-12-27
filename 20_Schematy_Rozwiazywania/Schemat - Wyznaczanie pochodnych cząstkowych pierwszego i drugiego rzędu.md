@@ -38,12 +38,6 @@ flowchart TD
 | **$e^{g(x,y,z)} \cdot \sin h(x,y,z)$** *(zad. 3e)* | Iloczyn dwóch funkcji zależnych od $x$ | $(e^g)'_x \sin h \mathbf{+} e^g (\sin h)'_x$ *(plus w środku!)* |
 | **$x^{y^z}$** *(zad. 3f)* | Po $x$: potęgowa $x^\alpha$<br/>Po $y, z$: wykładnicza $a^{u(y,z)}$ | $\left(x^{y^z}\right)'_x = y^z x^{y^z - 1}$<br/>$\left(x^{y^z}\right)'_y = x^{y^z} \ln x \cdot z y^{z-1}$<br/>$\left(x^{y^z}\right)'_z = x^{y^z} \ln x \cdot y^z \ln y$ |
 
-> [!warning] Pułapki kolokwialne (z Twoich ćwiczeń)
-> - **Niezależność pochodnych w punkcie (zad. 2b):** jeśli $\frac{\partial f}{\partial x}(0, 0)$ nie istnieje, w zadaniu o pochodne cząstkowe **musisz również odnieść się do $\frac{\partial f}{\partial y}(0, 0)$** (wystarczy jedno zdanie z powołaniem na symetrię wzoru).
-> - **Zakaz de l'Hospitala w prostych definicjach (zad. 2c):** przy $f(x, y) = \frac{y}{x}$ w $(1, 1)$ sprowadź licznik $\frac{1}{x} - 1$ do wspólnego mianownika i skróć $(x - 1)$, zamiast używać de l'Hospitala.
-> - **Pełna odpowiedź dla funkcji klamrowej (zad. 3g):** samo policzenie pochodnej w $(0, 0)$ z definicji to połowa zadania — policz także pochodne ze wzorów dla $(x, y) \neq (0, 0)$ i zapisz odpowiedź końcową w klamrze.
-> - **Wykładnik przy $x \to 0$ w $e^{-1/x^2}$:** gdy $x \to 0$, wykładnik $-\frac{1}{x^2} \to -\infty$, więc $e^{-1/x^2} \to 0$ (nie $1$!). Symbol $\left[\frac{0}{0}\right]$ w $\lim_{x \to 0} \frac{e^{-1/x^2}}{x}$ rozwiąż podstawieniem $t = \frac{1}{x} \to \pm\infty$ i regułą de l'Hospitala.
-
 > [!example]- Lista 2, zad. 2b, 3c, 3g – Kluczowe rozwiązania krok po kroku
 > - **Zad. 2b) $f(x, y) = \sqrt{x^2 + y^2}$ w $(0, 0)$:**
 >   $$\frac{\partial f}{\partial x}(0, 0) = \lim_{x \to 0} \frac{\sqrt{x^2} - 0}{x} = \lim_{x \to 0} \frac{\lvert x \rvert}{x} \implies \text{nie istnieje } (1 \neq -1)$$
