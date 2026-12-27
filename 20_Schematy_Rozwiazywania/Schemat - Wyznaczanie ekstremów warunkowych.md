@@ -16,10 +16,10 @@ powiązane:
 ```mermaid
 flowchart TD
     A["Sprawdź, czy warunek $$g(x) = \vec{0}$$<br/>pozwala wyznaczyć zmienną (np. $$y = \frac{5}{3}x$$)"] --> B{"Da się łatwo podstawić<br/>(np. zad. 13a)?"}
-    B -->|Tak| C["Podstaw do $$f$$ i rozwiąż jako<br/>ekstremum bezwarunkowe 1 zmiennej"]
-    B -->|Nie| D["1. Sprawdź rangę $$\operatorname{rk}(J_g(x)) = M$$<br/>(punkty nieregularne zbadaj osobno)"]
-    D --> E["2. Zbuduj $$L(x, \lambda) = f(x) + \sum \lambda_k g_k(x)$$<br/>i rozwiąż $$\nabla_x L = \vec{0}, \; g(x) = \vec{0}$$"]
-    E --> F{"3. Jak najprościej rozstrzygnąć<br/>typ ekstremum?"}
+    B -->|"Tak"| C["Podstaw do $$f$$ i rozwiąż jako<br/>ekstremum bezwarunkowe 1 zmiennej"]
+    B -->|"Nie"| D["Krok 1: Sprawdź rangę $$\operatorname{rk}(J_g(x)) = M$$<br/>(punkty nieregularne zbadaj osobno)"]
+    D --> E["Krok 2: Zbuduj $$L(x, \lambda) = f(x) + \sum \lambda_k g_k(x)$$<br/>i rozwiąż $$\nabla_x L = \vec{0},\, g(x) = \vec{0}$$"]
+    E --> F{"Krok 3: Jak najprościej rozstrzygnąć<br/>typ ekstremum?"}
     F -->|"Zbiór $$H$$ jest ZWARTY<br/>(okrąg, sfera, elipsoida)"| G["SKRÓT (Tw. Weierstrassa):<br/>porównaj wartości $$f$$ w kandydatach<br/>($$\max$$ i $$\min$$ globalne = lokalne)"]
     F -->|"Zbiór $$H$$ nieograniczony lub<br/>wymagany dowód lokalny"| H["Zbadaj znak formy $$h^T H_{xx} L(x_0, \lambda) h$$<br/>dla $$h \neq \vec{0}$$ z przestrzeni stycznej<br/>$$J_g(x_0) \cdot h = \vec{0}$$"]
 ```

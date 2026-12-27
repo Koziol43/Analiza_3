@@ -20,8 +20,8 @@ flowchart TD
     B --> C["Oblicz pochodne II rzędu<br/>i zbuduj ogólną macierz $$H_f(x)$$"]
     C --> D["Dla każdego punktu $$P_k \in U$$<br/>podstaw współrzędne do $$H_f(P_k)$$"]
     D --> E{"Policz minory wiodące<br/>$$M_1, M_2, \dots, M_N$$"}
-    E -->|"Wszystkie $$> 0$$"| F["MINIMUM lokalne właściwe"]
-    E -->|"Naprzemiennie od $$-$$:<br/>$$M_1 < 0, M_2 > 0, \dots$$"| G["MAKSIMUM lokalne właściwe"]
+    E -->|"Wszystkie $$\gt 0$$"| F["MINIMUM lokalne właściwe"]
+    E -->|"Naprzemiennie od $$-$$:<br/>$$M_1 \lt 0,\, M_2 \gt 0,\, \dots$$"| G["MAKSIMUM lokalne właściwe"]
     E -->|"Znaki inne i wszystkie $$\neq 0$$"| H["BRAK ekstremum<br/>(punkt siodłowy)"]
     E -->|"Którykolwiek $$M_i = 0$$"| I["Nierozstrzygalne!<br/>Zbadaj znak $$f(x) - f(P_k)$$<br/>z definicji w otoczeniu $$P_k$$"]
 ```

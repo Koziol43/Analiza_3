@@ -19,10 +19,10 @@ powiązane:
 
 ```mermaid
 flowchart TD
-    A["Rozbij ciąg na osobne współrzędne:<br/>$$x_n, \; y_n, \; z_n, \dots$$"] --> B["Oblicz osobno granice<br/>$$\lim_{n \to \infty} x_n, \; \lim_{n \to \infty} y_n, \dots$$"]
+    A["Rozbij ciąg na osobne współrzędne:<br/>$$x_n,\, y_n,\, z_n, \dots$$"] --> B["Oblicz osobno granice<br/>$$\lim_{n \to \infty} x_n,\, \lim_{n \to \infty} y_n, \dots$$"]
     B --> C{"Czy KAŻDA współrzędna ma<br/>skończoną granicę w $$\mathbb{R}$$?"}
-    C -->|Tak| D["Ciąg JEST ZBIEŻNY<br/>do wektora granic<br/>$$(g_1, g_2, \dots, g_N)$$"]
-    C -->|Nie| E["Ciąg JEST ROZBIEŻNY<br/>(wystarczy 1 rozbieżna<br/>współrzędna)"]
+    C -->|"Tak"| D["Ciąg JEST ZBIEŻNY<br/>do wektora granic<br/>$$(g_1, g_2, \dots, g_N)$$"]
+    C -->|"Nie"| E["Ciąg JEST ROZBIEŻNY<br/>(wystarczy 1 rozbieżna<br/>współrzędna)"]
 ```
 
 > [!info] Szybki zestaw narzędzi z Analizy 1

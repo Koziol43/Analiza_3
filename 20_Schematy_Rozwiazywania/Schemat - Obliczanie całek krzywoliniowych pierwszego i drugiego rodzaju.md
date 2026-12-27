@@ -18,11 +18,11 @@ powiązane:
 ```mermaid
 flowchart TD
     A["Rozpoznaj rodzaj całki:<br/>$$ds$$ (I rodzaju) czy $$P\,dx + Q\,dy + R\,dz$$ (II rodzaju)?"] --> B{"Który rodzaj całki?"}
-    B -->|"I rodzaju (skalarna, $$ds$$)"| C["1. Sprawdź czy krzywa jest kawałkami gładka<br/>2. Sparametryzuj $$\gamma(t), \; t \in [a, b]$$ ($$a \leqslant b$$)<br/>3. Policz $$ds = \|\gamma'(t)\|\,dt$$<br/>4. Oblicz $$\int_a^b f(\gamma(t))\|\gamma'(t)\|\,dt$$"]
+    B -->|"I rodzaju (skalarna, $$ds$$)"| C["Krok 1: Sprawdź czy krzywa jest kawałkami gładka<br/>Krok 2: Sparametryzuj $$\gamma(t),\, a \leqslant t \leqslant b$$<br/>Krok 3: Policz $$ds = \Vert \gamma'(t) \Vert\,dt$$<br/>Krok 4: Oblicz $$\int_a^b f(\gamma(t))\,\Vert \gamma'(t) \Vert\,dt$$"]
     B -->|"II rodzaju (wektorowa)"| D{"Czy pole $$F$$ jest zachowawcze<br/>($$\operatorname{rot} F = \vec{0}$$ na obszarze jednospójnym)?"}
-    D -->|"Tak"| E["SKRÓT: wyznacz potencjał $$\varphi$$<br/>i policz $$\varphi(B) - \varphi(A)$$<br/>(dla pętli zamkniętej wynik = $$0$$)"]
+    D -->|"Tak"| E["SKRÓT: wyznacz potencjał $$\varphi$$<br/>i policz $$\varphi(B) - \varphi(A)$$<br/>(dla pętli zamkniętej wynik $$= 0$$)"]
     D -->|"Nie, ale krzywa $$L$$ jest ZAMKNIĘTA"| F["Sprawdź twierdzenie Greena (2D)<br/>lub twierdzenie Stokesa (3D)"]
-    D -->|"Nie (krzywa otwarta lub prosta)"| G["1. Sparametryzuj $$\gamma(t)$$ ZGODNIE z kierunkiem $$L$$<br/>2. Podstaw $$x(t), y(t), z(t)$$ i $$dx = x'(t)\,dt$$ itp.<br/>3. Oblicz $$\int_{t_{\text{start}}}^{t_{\text{koniec}}} \langle F(\gamma(t)), \gamma'(t) \rangle\,dt$$"]
+    D -->|"Nie (krzywa otwarta lub prosta)"| G["Krok 1: Sparametryzuj $$\gamma(t)$$ ZGODNIE z kierunkiem $$L$$<br/>Krok 2: Podstaw $$x(t), y(t), z(t)$$ i $$dx = x'(t)\,dt$$ itp.<br/>Krok 3: Oblicz $$\int_a^b \langle F(\gamma(t)), \gamma'(t) \rangle\,dt$$"]
 ```
 
 > [!abstract] Porównanie obu rodzajów całek krzywoliniowych

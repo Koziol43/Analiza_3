@@ -15,9 +15,9 @@ powiązane:
 
 ```mermaid
 flowchart TD
-    A["Naszkicuj obszar $$D$$ i sprawdź<br/>założenia Tw. Weierstrassa<br/>($$D$$ zwarty, $$f$$ ciągła)"] --> B["1. WNĘTRZE $$\operatorname{int} D$$:<br/>rozwiąż $$\nabla f(x,y) = \vec{0}$$<br/>i odrzuć punkty spoza $$\operatorname{int} D$$"]
-    B --> C["2. GŁADKIE KRAWĘDZIE BRZEGU:<br/>sparametryzuj każdy odcinek/łuk<br/>do funkcji 1 zmiennej $$g_k(t)$$"]
-    C --> D["3. WIERZCHOŁKI BRZEGU:<br/>wypisz wszystkie punkty<br/>załamania brzegu"]
+    A["Naszkicuj obszar $$D$$ i sprawdź<br/>założenia Tw. Weierstrassa<br/>($$D$$ zwarty, $$f$$ ciągła)"] --> B["Krok 1: WNĘTRZE $$\operatorname{int} D$$<br/>rozwiąż $$\nabla f(x,y) = \vec{0}$$<br/>i odrzuć punkty spoza $$\operatorname{int} D$$"]
+    B --> C["Krok 2: GŁADKIE KRAWĘDZIE BRZEGU<br/>sparametryzuj każdy odcinek/łuk<br/>do funkcji 1 zmiennej $$g_k(t)$$"]
+    C --> D["Krok 3: WIERZCHOŁKI BRZEGU<br/>wypisz wszystkie punkty<br/>załamania brzegu"]
     D --> E["Oblicz wartości $$f$$ we WSZYSTKICH<br/>zebranych kandydatach<br/>i wybierz $$\min$$ oraz $$\max$$"]
 ```
 

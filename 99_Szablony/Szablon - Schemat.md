@@ -11,9 +11,9 @@ powiązane:
 
 ```mermaid
 flowchart TD
-    A["Krok 1: $$...$$"] --> B{"Warunek $$...$$?"}
-    B -->|Tak| C["Gałąź A"]
-    B -->|Nie| D["Gałąź B"]
+    A["Krok 1: $$f(x) = 0$$"] --> B{"Warunek $$x \gt 0$$?"}
+    B -->|"Tak"| C["Gałąź A"]
+    B -->|"Nie"| D["Gałąź B"]
 ```
 
 > [!abstract] Krok po kroku

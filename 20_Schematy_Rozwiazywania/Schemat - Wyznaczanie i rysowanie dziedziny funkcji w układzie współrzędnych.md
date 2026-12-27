@@ -17,8 +17,8 @@ powiązane:
 flowchart TD
     A["Wypisz wszystkie założenia<br/>ze wzoru funkcji $$f(x, y)$$"] --> B["Rozwiąż układ nierówności<br/>i zapisz zbiór $$D_f \subseteq \mathbb{R}^2$$"]
     B --> C{"Jakiego typu jest<br/>nierówność na brzegu?"}
-    C -->|"$$\leqslant, \; \geqslant$$"| D["Narysuj brzeg<br/>LINIĄ CIĄGŁĄ"]
-    C -->|"$$<, \; >, \; \neq$$"| E["Narysuj brzeg<br/>LINIĄ PRZERYWANĄ"]
+    C -->|"$$\leqslant,\, \geqslant$$"| D["Narysuj brzeg<br/>LINIĄ CIĄGŁĄ"]
+    C -->|"$$\lt,\, \gt,\, \neq$$"| E["Narysuj brzeg<br/>LINIĄ PRZERYWANĄ"]
     D --> F["Wyklucz pojedyncze punkty<br/>pustym kółkiem i zakreskuj<br/>obszar (test punktu)"]
     E --> F
 ```

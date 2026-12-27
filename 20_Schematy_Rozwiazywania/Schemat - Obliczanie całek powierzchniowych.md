@@ -18,13 +18,13 @@ powiązane:
 ```mermaid
 flowchart TD
     A["Rozpoznaj rodzaj całki:<br/>niezorientowana ($$dS$$) czy zorientowana ($$\langle F, \vec{n}\rangle\,dS$$)?"] --> B{"Czy to całka ZORIENTOWANA<br/>po powierzchni ZAMKNIĘTEJ?"}
-    B -->|Tak| C["SKRÓT: zastosuj twierdzenie<br/>Gaussa-Ostrogradskiego<br/>$$\iiint_V \operatorname{div} F\,dV$$"]
-    B -->|Nie| D{"Jak zadany jest płat $$\Sigma$$?"}
-    D -->|"Wykres $$z = g(x, y)$$<br/>nad obszarem $$D \subseteq OXY$$"| E["Wektor normalny w górę:<br/>$$\vec{N} = (-g_x, -g_y, 1)$$<br/>$$\|\vec{N}\| = \sqrt{1 + g_x^2 + g_y^2}$$"]
-    D -->|"Walec / sfera / płat<br/>parametryczny $$\Phi(u, v)$$ "| F["Policz $$\Phi_u, \; \Phi_v$$<br/>i wektor normalny<br/>$$\vec{N} = \Phi_u \times \Phi_v$$"]
+    B -->|"Tak"| C["SKRÓT: zastosuj twierdzenie<br/>Gaussa-Ostrogradskiego<br/>$$\iiint_V \operatorname{div} F\,dV$$"]
+    B -->|"Nie"| D{"Jak zadany jest płat $$\Sigma$$?"}
+    D -->|"Wykres $$z = g(x, y)$$<br/>nad obszarem $$D \subseteq OXY$$"| E["Wektor normalny w górę:<br/>$$\vec{N} = (-g_x, -g_y, 1)$$<br/>$$\Vert \vec{N} \Vert = \sqrt{1 + g_x^2 + g_y^2}$$"]
+    D -->|"Walec / sfera / płat<br/>parametryczny $$\Phi(u, v)$$"| F["Policz $$\Phi_u,\, \Phi_v$$<br/>i wektor normalny<br/>$$\vec{N} = \Phi_u \times \Phi_v$$"]
     E --> G{"Niezorientowana czy zorientowana?"}
     F --> G
-    G -->|"Niezorientowana (I rodzaju)"| H["$$\iint_D f(\Phi)\,\|\vec{N}\|\,du\,dv$$"]
+    G -->|"Niezorientowana (I rodzaju)"| H["$$\iint_D f(\Phi)\,\Vert \vec{N} \Vert\,du\,dv$$"]
     G -->|"Zorientowana (II rodzaju)"| I["Sprawdź zwrot $$\vec{N}$$ w punkcie testowym!<br/>$$\pm\iint_D \langle F(\Phi), \vec{N} \rangle\,du\,dv$$"]
 ```
 

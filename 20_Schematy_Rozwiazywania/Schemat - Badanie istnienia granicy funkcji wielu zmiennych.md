@@ -16,12 +16,12 @@ powiązane:
 ```mermaid
 flowchart TD
     A["Granica $$\lim_{(x,y) \to P_0} f(x,y)$$"] --> B{"Czy podstawienie $$P_0$$<br/>daje wynik skończony?"}
-    B -->|Tak| C["Skorzystaj z ciągłości<br/>funkcji elementarnej"]
-    B -->|"Nie (np. $$\left[\frac{0}{0}\right]$$)"| D{"Czy we wzorze jest<br/>$$\sqrt{A} - B$$?"}
-    D -->|Tak| E["Pomnóż licznik i mianownik<br/>przez sprzężenie $$\sqrt{A} + B$$"]
-    D -->|Nie| F{"Porównaj stopnie<br/>$$\deg L$$ i $$\deg M$$"}
+    B -->|"Tak"| C["Skorzystaj z ciągłości<br/>funkcji elementarnej"]
+    B -->|"Nie, np. $$\frac{0}{0}$$"| D{"Czy we wzorze jest<br/>$$\sqrt{A} - B$$?"}
+    D -->|"Tak"| E["Pomnóż licznik i mianownik<br/>przez sprzężenie $$\sqrt{A} + B$$"]
+    D -->|"Nie"| F{"Porównaj stopnie<br/>$$\deg L$$ i $$\deg M$$"}
     E --> F
-    F -->|"$$\deg L > \deg M$$ lub<br/>$$0 \cdot \text{ograniczona}$$"| G["Podejrzenie: ISTNIEJE ($$=0$$)<br/>Udowodnij: Tw. o 3 funkcjach<br/>lub współrzędne biegunowe"]
+    F -->|"$$\deg L \gt \deg M$$ lub<br/>$$0 \cdot \text{ograniczona}$$"| G["Podejrzenie: ISTNIEJE ($$= 0$$)<br/>Udowodnij: Tw. o 3 funkcjach<br/>lub współrzędne biegunowe"]
     F -->|"$$\deg L \leqslant \deg M$$"| H["Podejrzenie: NIE ISTNIEJE<br/>Obal z def. Heinego<br/>(dwa ciągi $$P_n, Q_n \to P_0$$)"]
 ```
 

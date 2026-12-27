@@ -17,10 +17,10 @@ powiązane:
 flowchart TD
     A["Polecenie: policz $$\frac{\partial f}{\partial h}(P_0)$$"] --> B{"Czy treść wymaga definicji<br/>lub $$P_0$$ jest podejrzany?"}
     B -->|"Tak (np. zad. 1)"| C["Użyj DEFINICJI:<br/>$$\lim_{t \to 0} \frac{f(P_0 + th) - f(P_0)}{t}$$"]
-    B -->|"Nie, w otoczeniu $$P_0$$<br/>zachodzi $$f \in C^1$$ (np. zad. 6)"| D["Użyj POCHODNEJ W PUNKCIE:<br/>1. Uzasadnij $$f \in C^1$$<br/>2. Policz $$\nabla f(P_0)$$<br/>3. Policz $$\langle \nabla f(P_0), h \rangle$$"]
+    B -->|"Nie, w otoczeniu $$P_0$$<br/>zachodzi $$f \in C^1$$ (np. zad. 6)"| D["Użyj POCHODNEJ W PUNKCIE:<br/>Krok 1: Uzasadnij $$f \in C^1$$<br/>Krok 2: Policz $$\nabla f(P_0)$$<br/>Krok 3: Policz $$\langle \nabla f(P_0), h \rangle$$"]
     C --> E{"Czy granice dla $$t \to 0^+$$<br/>i $$t \to 0^-$$ są równe i skończone?"}
-    E -->|Tak| F["Pochodna istnieje<br/>i wynosi $$L \in \mathbb{R}$$"]
-    E -->|Nie| G["Pochodna kierunkowa<br/>NIE ISTNIEJE"]
+    E -->|"Tak"| F["Pochodna istnieje<br/>i wynosi $$L \in \mathbb{R}$$"]
+    E -->|"Nie"| G["Pochodna kierunkowa<br/>NIE ISTNIEJE"]
 ```
 
 > [!abstract] Porównanie dwóch metod (Lista 2, zad. 1 vs zad. 6)

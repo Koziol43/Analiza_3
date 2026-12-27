@@ -17,10 +17,10 @@ powiązane:
 ```mermaid
 flowchart TD
     A["Rozpoznaj obszar i funkcję<br/>podcałkową (2D lub 3D)"] --> B{"Czy to 2D czy 3D?"}
-    B -->|2D| C["Biegunowe:<br/>$$x = r\cos\alpha, \; y = r\sin\alpha$$<br/>jakobian: $$r$$"]
-    B -->|3D| D{"Która geometria dominuje?"}
+    B -->|"2D"| C["Biegunowe:<br/>$$x = r\cos\alpha,\, y = r\sin\alpha$$<br/>jakobian: $$r$$"]
+    B -->|"3D"| D{"Która geometria dominuje?"}
     D -->|"Kula / wycinek kuli<br/>($$x^2 + y^2 + z^2 \leqslant R^2$$)"| E["Sferyczne:<br/>jakobian $$r^2\cos\theta$$<br/>(lub $$r^2\sin\theta$$)"]
-    D -->|"Walec / stożek /<br/>paraboloida obrotowa"| F["Walcowe:<br/>$$x = r\cos\alpha, \; y = r\sin\alpha, \; z = z$$<br/>jakobian: $$r$$"]
+    D -->|"Walec / stożek /<br/>paraboloida obrotowa"| F["Walcowe:<br/>$$x = r\cos\alpha,\, y = r\sin\alpha,\, z = z$$<br/>jakobian: $$r$$"]
     C --> G["Wyznacz zakres kątów i $$r$$ (ew. $$z$$)<br/>i oblicz całkę iterowaną"]
     E --> G
     F --> G

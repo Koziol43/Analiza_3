@@ -18,9 +18,9 @@ powiązane:
 ```mermaid
 flowchart TD
     A["Przeczytaj treść: pole 2D, objętość 3D<br/>czy pole powierzchni?"] --> B{"Który obiekt<br/>geometryczny?"}
-    B -->|Pole obszaru 2D| C["Oblicz<br/>$$\iint_D 1\,dx\,dy$$<br/>(często w biegunowych)"]
-    B -->|Objętość bryły 3D| D["Oblicz $$\iiint_V 1\,dx\,dy\,dz$$<br/>lub $$\iint_{D_{xy}} (\varphi_2 - \varphi_1)\,dx\,dy$$"]
-    B -->|"Pole powierzchni z = f(x,y)"| E["Policz $$f_x, f_y$$ i oblicz<br/>$$\iint_D \sqrt{1 + f_x^2 + f_y^2}\,dx\,dy$$"]
+    B -->|"Pole obszaru 2D"| C["Oblicz<br/>$$\iint_D 1\,dx\,dy$$<br/>(często w biegunowych)"]
+    B -->|"Objętość bryły 3D"| D["Oblicz $$\iiint_V 1\,dx\,dy\,dz$$<br/>lub $$\iint_{D_{xy}} (\varphi_2 - \varphi_1)\,dx\,dy$$"]
+    B -->|"Pole powierzchni $$z = f(x, y)$$"| E["Policz $$f_x, f_y$$ i oblicz<br/>$$\iint_D \sqrt{1 + f_x^2 + f_y^2}\,dx\,dy$$"]
 ```
 
 > [!abstract] Dobieranie zmiennych przy polach i objętościach

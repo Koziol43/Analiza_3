@@ -15,14 +15,14 @@ powiązane:
 ```mermaid
 flowchart TD
     A["Zbiór $$D \subseteq \mathbb{R}^N$$:<br/>sprawdź nierówności i naszkicuj brzeg"] --> B{"Jakie są znaki<br/>nierówności?"}
-    B -->|Same ostre| C["OTWARTY (z definicji kuli)<br/>Weź $$x_0 \in D$$, policz $$d_i > 0$$<br/>i ustaw $$r = \frac{1}{2}\min\{d_i\}$$"]
-    B -->|Same nieostre lub równość| D["DOMKNIĘTY (ciągowo)<br/>Weź zbieżny $$(x_n) \subset D$$,<br/>przejdź z granicą w nierównościach"]
-    B -->|Mieszane| E["Ani otwarty, ani domknięty<br/>Obal: punkt brzegu + kula<br/>oraz ciąg z $$D$$ do $$x_0 \notin D$$"]
+    B -->|"Same ostre"| C["OTWARTY (z definicji kuli)<br/>Weź $$x_0 \in D$$, policz $$d_i \gt 0$$<br/>i ustaw $$r = \frac{1}{2}\min(d_i)$$"]
+    B -->|"Same nieostre lub równość"| D["DOMKNIĘTY (ciągowo)<br/>Weź zbieżny $$(x_n) \subset D$$,<br/>przejdź z granicą w nierównościach"]
+    B -->|"Mieszane"| E["Ani otwarty, ani domknięty<br/>Obal: punkt brzegu + kula<br/>oraz ciąg z $$D$$ do $$x_0 \notin D$$"]
     C --> F["Obal domkniętość ciągiem<br/>$$\implies$$ NIEZWARTY"]
     E --> F
-    D --> G{"Czy istnieje $$R > 0$$:<br/>$$\Vert{}x\Vert{} \leqslant R$$ na $$D$$?"}
-    G -->|Tak| H["ZWARTY<br/>(Tw. Heinego-Borela)"]
-    G -->|Nie| I["Nieograniczony i niezwarty<br/>Wskaż $$(x_n) \subset D$$:<br/>$$\Vert{}x_n\Vert{} \to +\infty$$"]
+    D --> G{"Czy istnieje $$R \gt 0$$:<br/>$$\Vert x \Vert \leqslant R$$ na $$D$$?"}
+    G -->|"Tak"| H["ZWARTY<br/>(Tw. Heinego-Borela)"]
+    G -->|"Nie"| I["Nieograniczony i niezwarty<br/>Wskaż $$(x_n) \subset D$$:<br/>$$\Vert x_n \Vert \to +\infty$$"]
 ```
 
 <svg viewBox="0 0 380 185" style="max-width: 100%; height: auto; display: block; margin: 0.5rem auto;">
